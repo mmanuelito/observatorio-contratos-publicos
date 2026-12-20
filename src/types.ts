@@ -219,7 +219,10 @@ export interface LoadedYearBucket {
   year: number;
   contracts: PublicContract[];
   totalRemote: number;
+  /** true enquanto houver páginas por carregar (os totais do ano são parciais) */
   isTruncated: boolean;
+  /** Próxima página a pedir ao servidor; null quando o ano está completo */
+  nextPage: number | null;
   maxContracts: number;
   loadedAt: string;
 }

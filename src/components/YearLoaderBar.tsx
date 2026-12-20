@@ -10,6 +10,7 @@ interface YearLoaderBarProps {
   onSelectYearFilter: (yr: string) => void;
   onLoadYear: (year: number) => void;
   onRemoveYear: (year: number) => void;
+  onContinueYear: (year: number) => void;
   isCsvMode: boolean;
 }
 
@@ -21,6 +22,7 @@ export const YearLoaderBar: React.FC<YearLoaderBarProps> = ({
   onSelectYearFilter,
   onLoadYear,
   onRemoveYear,
+  onContinueYear,
   isCsvMode,
 }) => {
   const [olderYear, setOlderYear] = useState<string>('');
@@ -45,14 +47,21 @@ export const YearLoaderBar: React.FC<YearLoaderBarProps> = ({
     if (!loadedYears[y]) olderOptions.push(y);
   }
 
-  const truncatedBuckets = loadedList.filter((b) => b.isTruncated);
+  // Anos ainda incompletos: ou estão a carregar o resto em segundo plano, ou pararam a meio
+  const fillingBuckets = loadedList.filter(
+    (b) => b.isTruncated && loadingYears.includes(b.year)
+  );
+  const stalledBuckets = loadedList.filter(
+    (b) => b.isTruncated && !loadingYears.includes(b.year)
+  );
+  const fmt = (n: number) => n.toLocaleString('pt-PT');
 
   return (
     <div className="card-surface rounded-2xl px-4 py-3.5 sm:px-5 space-y-3 font-sans">
       <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         {/* Left: Loaded Years (click to view specific year or all loaded) */}
         <div className="flex flex-wrap items-center gap-2 min-w-0">
-          <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500 font-display shrink-0">
+          <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500 font-display shrink-0">
             <Calendar className="w-3.5 h-3.5 text-indigo-600" />
             <span>Anos carregados</span>
           </span>
@@ -96,15 +105,19 @@ export const YearLoaderBar: React.FC<YearLoaderBarProps> = ({
                   className="inline-flex items-center gap-1.5 pl-2.5 pr-2 py-1 cursor-pointer"
                   title={
                     bucket.isTruncated
-                      ? `Mostrando os ${bucket.contracts.length} contratos mais recentes de ${bucket.totalRemote} registados em ${bucket.year}`
+                      ? `${bucket.contracts.length} de ${bucket.totalRemote} contratos de ${bucket.year} carregados (total parcial)`
                       : `${bucket.contracts.length} contratos carregados em ${bucket.year}`
                   }
                 >
-                  <Check className="w-3 h-3 shrink-0" />
+                  {bucket.isTruncated && loadingYears.includes(bucket.year) ? (
+                    <Loader2 className="w-3 h-3 shrink-0 animate-spin" />
+                  ) : (
+                    <Check className="w-3 h-3 shrink-0" />
+                  )}
                   <span className="font-mono">{bucket.year}</span>
                   {isCurrent && (
                     <span
-                      className={`text-[9px] uppercase font-bold px-1 rounded ${
+                      className={`text-xs uppercase font-bold px-1 rounded ${
                         isSelected
                           ? 'bg-white/20 text-white'
                           : 'bg-indigo-200/70 text-indigo-800'
@@ -114,7 +127,7 @@ export const YearLoaderBar: React.FC<YearLoaderBarProps> = ({
                     </span>
                   )}
                   <span
-                    className={`text-[10px] font-mono tabular-nums ${
+                    className={`text-xs font-mono tabular-nums ${
                       isSelected ? 'text-indigo-100' : 'text-indigo-600/80'
                     }`}
                   >
@@ -142,8 +155,8 @@ export const YearLoaderBar: React.FC<YearLoaderBarProps> = ({
         </div>
 
         {/* Right: Quick buttons to pull previous years */}
-        <div className="flex flex-wrap items-center gap-1.5 shrink-0">
-          <span className="text-[11px] font-medium text-slate-400 mr-0.5">
+        <div className="flex flex-nowrap sm:flex-wrap items-center gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar sm:shrink-0">
+          <span className="text-xs font-medium text-slate-500 mr-0.5 shrink-0 whitespace-nowrap">
             Puxar anteriores:
           </span>
 
@@ -155,13 +168,13 @@ export const YearLoaderBar: React.FC<YearLoaderBarProps> = ({
                 type="button"
                 disabled={isLoading}
                 onClick={() => onLoadYear(yr)}
-                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold font-mono bg-white text-slate-600 border border-dashed border-slate-300 hover:border-indigo-400 hover:text-indigo-700 hover:bg-indigo-50/50 disabled:opacity-60 transition-all cursor-pointer"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold font-mono bg-white text-slate-600 border border-dashed border-slate-300 hover:border-indigo-400 hover:text-indigo-700 hover:bg-indigo-50/50 disabled:opacity-60 transition-all cursor-pointer shrink-0"
                 title={`Carregar contratos de ${yr}`}
               >
                 {isLoading ? (
                   <Loader2 className="w-3 h-3 animate-spin text-indigo-600" />
                 ) : (
-                  <Plus className="w-3 h-3 text-slate-400" />
+                  <Plus className="w-3 h-3 text-slate-500" />
                 )}
                 <span>{yr}</span>
               </button>
@@ -179,7 +192,7 @@ export const YearLoaderBar: React.FC<YearLoaderBarProps> = ({
                 }
               }}
               aria-label="Selecionar outro ano anterior"
-              className="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-slate-50 border border-slate-200 text-slate-600 hover:border-indigo-300 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 cursor-pointer"
+              className="px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-50 border border-slate-200 text-slate-600 hover:border-indigo-300 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 cursor-pointer shrink-0"
             >
               <option value="">Outro ano…</option>
               {olderOptions.map((y) => (
@@ -192,19 +205,52 @@ export const YearLoaderBar: React.FC<YearLoaderBarProps> = ({
         </div>
       </div>
 
-      {/* Gentle truncation notice for high-volume entities (e.g. Lisboa, Hospitals) */}
-      {truncatedBuckets.length > 0 && (
-        <div className="flex items-start gap-2 text-[11px] text-amber-800 bg-amber-50/90 border border-amber-200/70 rounded-xl px-3 py-2">
-          <AlertTriangle className="w-3.5 h-3.5 text-amber-600 shrink-0 mt-0.5" />
+      {/* Progresso: os restantes contratos do ano continuam a chegar em segundo plano */}
+      {fillingBuckets.length > 0 && (
+        <div
+          role="status"
+          className="flex items-start gap-2 text-xs text-indigo-800 bg-indigo-50/80 border border-indigo-200/70 rounded-xl px-3 py-2"
+        >
+          <Loader2 className="w-3.5 h-3.5 text-indigo-600 shrink-0 mt-0.5 animate-spin" />
           <span>
-            {truncatedBuckets
-              .map(
-                (b) =>
-                  `${b.year}: carregados os ${b.contracts.length} contratos mais recentes de ${b.totalRemote.toLocaleString('pt-PT')} no total`
-              )
-              .join(' · ')}{' '}
-            (limite por ano para respeitar a cadência da API Aberta).
+            A carregar os restantes contratos —{' '}
+            {fillingBuckets
+              .map((b) => `${b.year}: ${fmt(b.contracts.length)} de ${fmt(b.totalRemote)}`)
+              .join(' · ')}
+            . Os totais são parciais até terminar.
           </span>
+        </div>
+      )}
+
+      {/* Anos que ficaram incompletos (entidades muito grandes ou falha a meio) */}
+      {stalledBuckets.length > 0 && (
+        <div className="flex flex-col sm:flex-row sm:items-center gap-2 text-xs text-amber-800 bg-amber-50/90 border border-amber-200/70 rounded-xl px-3 py-2">
+          <div className="flex items-start gap-2 flex-1 min-w-0">
+            <AlertTriangle className="w-3.5 h-3.5 text-amber-600 shrink-0 mt-0.5" />
+            <span>
+              Totais parciais —{' '}
+              {stalledBuckets
+                .map(
+                  (b) =>
+                    `${b.year}: ${fmt(b.contracts.length)} de ${fmt(b.totalRemote)} contratos (os mais recentes)`
+                )
+                .join(' · ')}
+              .
+            </span>
+          </div>
+          <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+            {stalledBuckets.map((b) => (
+              <button
+                key={b.year}
+                type="button"
+                onClick={() => onContinueYear(b.year)}
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full font-semibold bg-amber-600 text-white hover:bg-amber-700 transition-colors cursor-pointer"
+              >
+                <Plus className="w-3 h-3" />
+                <span>Carregar o resto de {b.year}</span>
+              </button>
+            ))}
+          </div>
         </div>
       )}
     </div>

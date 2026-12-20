@@ -7,6 +7,4750 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500051070</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506901173</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506415082</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504828576</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508481287</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501617582</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503933813</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501294104</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- Município de Abrantes -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502661038</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Águeda -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501090436</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Aguiar da Beira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506809307</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alandroal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506772527</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Albergaria-a-Velha -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506783146</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Albufeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503539473</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alcácer do Sal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502150319</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alcanena -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500745773</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alcobaça -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506874249</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alcochete -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506788490</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alcoutim -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506772446</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alenquer -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501305734</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alijó -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506859487</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Aljezur -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505932512</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Aljustrel -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501122486</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Almada -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500051054</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Almeida -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506625419</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Almeirim -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501273433</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Almodôvar -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506816184</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alpiarça -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501133097</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alter do Chão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501132872</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alvaiázere -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506605949</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Alvito -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501288120</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Amadora -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505456010</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Amarante -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501102752</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Amares -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506797627</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Anadia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501294163</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ansião -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506605930</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Arcos de Valdevez -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505211696</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Arganil -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506833232</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Armamar -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506843190</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Arouca -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506808122</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Arraiolos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501258027</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Arronches -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501155996</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Arruda dos Vinhos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505307685</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Aveiro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505931192</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Avis -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502789824</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Azambuja -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506821480</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Baião -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506854299</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Barcelos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505584760</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Barrancos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501081216</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Barreiro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506673626</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Batalha -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501290206</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Beja -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504884620</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Belmonte -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506695956</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Benavente -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506676056</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Bombarral -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506800580</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Borba -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503956546</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Boticas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506886964</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Municipio de Bragança -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506215547</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Cabeceiras de Basto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505330334</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Cadaval -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505763621</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município das Caldas da Rainha -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501222634</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Câmara de Lobos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511233620</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Caminha -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500843139</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Campo Maior -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501175229</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Cantanhede -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506087000</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Carrazeda de Ansiães -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506666018</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Carregal do Sal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506684920</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Cartaxo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506780902</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Cascais -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505187531</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Castelo Branco -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501143530</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Castelo de Paiva -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502678917</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Castelo de Vide -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506796035</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Castro Daire -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506716210</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Castro Marim -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506801969</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Castro Verde -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501135960</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Celorico da Beira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506849635</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Celorico de Basto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506884929</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Chamusca -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501305564</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Chaves -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501205551</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Cinfães -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506693651</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Condeixa-a-Nova -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501275380</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Constância -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506826546</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Coruche -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506722422</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Corvo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512065837</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Covilhã -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505330768</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Crato -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506659968</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Elvas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501272968</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Entroncamento -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501120149</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Espinho -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501158740</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Esposende -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506617599</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Estarreja -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501190082</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Estremoz -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506556590</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Fafe -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506841561</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Faro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506579425</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Felgueiras -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501091823</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ferreira do Alentejo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501227490</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ferreira do Zêzere -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501216839</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Figueira da Foz -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501305580</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Figueira de Castelo Rodrigo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505987449</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Figueiró dos Vinhos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506546381</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Fornos de Algodres -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505592959</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Freixo de Espada à Cinta -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506884937</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Fronteira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501162941</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Funchal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511217315</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Fundão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506215695</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Gavião -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506865517</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Góis -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506613399</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Golegã -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506563774</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Gondomar -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506848957</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Gouveia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506510476</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Grândola -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506823318</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Guarda -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501131140</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Guimarães -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505948605</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Horta -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512073821</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Idanha-a-Nova -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501121030</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ílhavo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506920887</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Lagoa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506804240</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Lagoa (Açores) -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512074410</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Lagos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505170876</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Lajes das Flores -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512074836</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município das Lajes do Pico -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512074143</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Lamego -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506572218</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Leiria -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505181266</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Loulé -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502098139</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Loures -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501294996</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Lourinhã -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502177101</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Lousã -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501121528</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Lousada -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505279460</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mação -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506814343</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Macedo de Cavaleiros -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506697339</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Machico -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511239440</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Madalena -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512070946</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mafra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502177080</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Maia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505387131</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mangualde -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501262997</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Manteigas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506632946</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Marco de Canaveses -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501073655</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Marinha Grande -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505776758</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Marvão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501170162</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Mealhada -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506792382</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mêda -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505161974</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Melgaço -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505592940</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mértola -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503279765</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mesão Frio -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506840328</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506724530</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Miranda do Corvo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506624200</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Miranda do Douro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506806898</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mirandela -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506881784</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mogadouro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506851168</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Moimenta da Beira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506664686</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Moita -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506791220</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Monção -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501937471</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Monchique -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506826961</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mondim de Basto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506967107</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Monforte -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506873412</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Montalegre -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506149811</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Montemor-o-Novo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506609553</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Montemor-o-Velho -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501272976</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Montijo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502834846</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mortágua -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506855368</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Moura -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502174153</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Mourão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501206639</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Murça -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506862763</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Murtosa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506791238</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Nazaré -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507012100</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Nelas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506834166</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Nisa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506612287</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Nordeste -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512042659</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Óbidos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506802698</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Odemira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505311313</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Odivelas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504293125</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Oeiras -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500745943</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Oleiros -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506824152</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Olhão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506321894</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Municipio de Oliveira de Azeméis -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506302970</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Oliveira de Frades -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501306234</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Oliveira do Bairro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501128840</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Oliveira do Hospital -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506818829</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ourém -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501280740</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ourique -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506876330</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ovar -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501306269</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Paços de Ferreira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502173297</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Palmela -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506187543</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Pampilhosa da Serra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506811883</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Paredes -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506656128</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Paredes de Coura -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506632938</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Pedrogão Grande -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507011937</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Penacova -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506657957</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Penafiel -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501073663</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Penalva do Castelo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506792404</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Penamacor -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506192164</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Penedono -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506651541</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Penela -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506778037</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Peniche -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506812820</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Peso da Régua -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506829260</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Pinhel -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506787249</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Pombal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506334562</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ponta Delgada -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512012814</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ponta do Sol -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511235461</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ponte da Barca -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505676770</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ponte de Lima -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506811913</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ponte de Sor -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506806456</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Portalegre -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501143718</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Portel -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506196445</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Portimão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505309939</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Porto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501306099</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Porto de Mós -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505586401</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Porto Moniz -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511239068</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Porto Santo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511236425</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Póvoa de Lanhoso -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506632920</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Póvoa de Varzim -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506741400</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Povoação -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512065047</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Praia da Vitória -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512044023</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Proença-a-Nova -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505377802</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Redondo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501834117</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Reguengos de Monsaraz -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507040589</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Resende -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506349381</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Ribeira Brava -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511236417</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Ribeira de Pena -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506818098</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Ribeira Grande -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512013241</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Rio Maior -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505656000</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Sabrosa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506824942</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Sabugal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506811662</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Salvaterra de Magos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506755150</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Santa Comba Dão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506637441</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Santa Cruz -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511244681</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Santa Cruz da Graciosa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512069760</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Santa Cruz das Flores -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512079110</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Santa Maria da Feira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501157280</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Santa Marta de Penaguião -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506829138</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Santana -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511239980</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Santarém -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505941350</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Santiago do Cacém -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502130040</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Santo Tirso -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501306870</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de São Brás de Alportel -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503219924</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de São João da Madeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506538575</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de São João da Pesqueira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506892646</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de São Pedro do Sul -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506785815</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de São Roque do Pico -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512074771</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de São Vicente -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511240112</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Sardoal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501181857</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Sátão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506882713</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Seia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506676170</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município do Seixal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506173968</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Sernancelhe -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506852032</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Serpa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501112049</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Sertã -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506963837</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Sesimbra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501144218</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Sever do Vouga -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502704977</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Silves -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506818837</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Sines -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502563010</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Sintra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500051062</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Sobral de Monte Agraço -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505410850</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Soure -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507103742</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Sousel -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506809560</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Tábua -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506806944</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Tabuaço -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506601455</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Tarouca -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506753905</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Tavira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501067191</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Terras de Bouro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506907619</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Tomar -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506738914</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Tondela -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506822680</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Torre de Moncorvo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501121536</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Torres Novas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506608972</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Torres Vedras -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502173653</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Trancoso -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501143726</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município da Trofa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504296434</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vagos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506912833</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vale de Cambra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506735524</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Valença -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506728897</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Valongo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501138960</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Valpaços -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506874320</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Velas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512075506</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vendas Novas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501177256</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Viana do Alentejo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506151174</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Viana do Castelo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506037258</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vidigueira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501143734</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vieira do Minho -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506659682</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila de Rei -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506932273</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila do Bispo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506730573</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila do Conde -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505804786</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila do Porto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512063770</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Flor -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506696464</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Franca de Xira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506614913</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Franca do Campo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512043701</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Nova da Barquinha -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506899250</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Nova de Cerveira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506896625</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Nova de Famalicão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506663264</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Nova de Foz Côa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506829197</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Nova de Gaia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505335018</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Nova de Paiva -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506809323</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Nova de Poiares -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505371600</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Pouca de Aguiar -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506810267</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Real -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506359670</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Real de Santo António -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506833224</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Velha de Ródão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506642798</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Verde -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506641376</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vila Viçosa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506613461</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vimioso -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506627888</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vinhais -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501156003</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Viseu -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506697320</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vizela -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505985217</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Município de Vouzela -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506770664</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Saúde: A ARCIAL - Associação para Recuperação de Cidadãos Inadaptados de Oliveira do Hospital -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500980896</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Agência para o Desenvolvimento Integrado de Tábua e Oliveira do Hospital -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/513151630</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: B'ACIS - Associação Ciência, Inovação e Saúde - Braga -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/515225983</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Direção Regional da Saúde -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600087174</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Direção-Geral da Saúde -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600037100</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Hospital de Santo Espírito da Ilha Terceira, EPER -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512105030</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Hospital do Divino Espírito Santo de Ponta Delgada, EPER -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512103097</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: I3S - Instituto De Investigação e Inovação em Saúde da Universidade do Porto - Associação -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/515769053</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600037002</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Secretaria-Geral do Ministério da Saúde -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600080684</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Serviço de Saúde da Região Autónoma da Madeira, EPERAM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511228848</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Serviços Partilhados do Ministério da Saúde, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509540716</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: ULSLA - Unidade Local Saúde Litoral Alentejano -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510445152</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde Barcelos/Esposende, E.P.E. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506361381</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde da Guarda, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508752000</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde da Lezíria, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506361462</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde da Região de Aveiro, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510123210</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde da Região de Leiria, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509822932</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde de Almada-Seixal, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506361470</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde de Amadora/Sintra, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503035416</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde de Braga, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/515545180</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: UNIDADE LOCAL DE SAÚDE DE CASTELO BRANCO, E.P.E. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509309844</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde de Coimbra, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510103448</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde de Gaia/Espinho, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508142156</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde de Lisboa Ocidental, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507618319</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde de Loures-Odivelas, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/516726862</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde de Santo António, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/517392259</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde de São José, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508080142</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde de Trás-os-Montes e Alto Douro, E. P. E. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508100496</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde de Viseu Dão-Lafões, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509822940</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde do Alentejo Central, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508085888</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde do Algarve, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510745997</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde do Alto Alentejo, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508094461</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde do Alto Ave, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508080827</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde do Alto Minho, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508786193</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde do Baixo Alentejo, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508754275</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde do Médio Ave, E.P.E. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508093937</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde do Médio Tejo, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506361608</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde do Nordeste, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509932584</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde do Oeste, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/514993871</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde do Tâmega e Sousa, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508318262</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Saúde: Unidade Local de Saúde Póvoa de Varzim/Vila do Conde, E. P. E. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508741823</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas António Nobre, Porto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600084213</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas Coimbra Centro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600085660</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas da Batalha -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600078108</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Aljustrel -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600081710</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Amares -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600085481</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Ansião -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600077705</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Aveiro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600074633</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Bemposta, Portimão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600084124</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Castro Daire -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600075389</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Constância -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600080420</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Esgueira, Aveiro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600076164</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Lousada -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600085180</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Mangualde -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600084248</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Monserrate, Viana do Castelo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600073041</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Sátão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600076776</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Souselo, Cinfães -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600076075</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Valongo do Vouga, Águeda -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600078051</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Vieira de Leiria, Marinha Grande -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600076270</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Vila Nova de Paiva -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600084280</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Vila Nova de Poiares -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600074994</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas de Vouzela e Campia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600077330</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas do Bonfim, Portalegre -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600085422</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas do Fundão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600085511</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas do Viso, Porto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600079090</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas Dr. Serafim Leite, São João da Madeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600085856</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas Francisco de Arruda, Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600080129</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas Infante D. Henrique, Repeses, Viseu -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600075796</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas João Silva Correia, São João da Madeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600085767</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas Linda-a-Velha e Queijas, Oeiras -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600085279</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas Marcelino Mesquita do Cartaxo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600079791</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas Marinha Grande Nascente -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600075761</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas Marinha Grande Poente -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600076768</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas Padre Benjamim Salgado, Vila Nova de Famalicão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600085554</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas São Martinho do Porto, Alcobaça -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600079805</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Agrupamento de Escolas Vieira Araújo, Vieira do Minho -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600080439</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Alsud - Cooperativa de Ensino e Formação Profissional do Alengarve, C. I. P. R. L. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507624645</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Associação Universidade - Empresa para o Desenvolvimento - TecMinho -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502585757</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Escola Artística do Conservatório de Música do Porto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600023451</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Escola Básica e Secundária Com Pré-Escolar e Creche do Porto Moniz -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/671000926</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Escola de Hotelaria e Turismo da Madeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/671001337</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Escola Profissional D. Mariana Seixas, Lda -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504649752</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Escola Secundária Afonso Lopes Vieira, Leiria -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600000788</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Escola Secundária Camilo Castelo Branco, Vila Real -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600016536</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Escola Secundária Francisco Rodrigues Lobo, Leiria -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600005224</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Escola Superior de Enfermagem da Universidade de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508310350</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: EsproMinho - Escola Profissional do Minho, Lda -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504731475</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Faculdade de Arquitetura -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502784083</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Faculdade de Belas-Artes -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504035541</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Faculdade de Ciências -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502618418</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Faculdade de Direito da Universidade de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502736208</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Faculdade de Farmácia da Universidade de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502659807</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Faculdade de Letras -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502657456</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Faculdade de Medicina Universidade de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502662875</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Faculdade de Medicina Veterinária -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502286326</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Faculdade de Motricidade Humana -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501621288</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Faculdade de Psicologia da Universidade de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600083861</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: INSTITUTO POLITÉCNICO DE BEJA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680038671</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Instituto Superior de Ciências Sociais e Políticas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600019152</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Instituto Superior de Engenharia de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600016234</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Instituto Superior de Engenharia do Porto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501540709</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Instituto Superior Técnico -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501507930</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Instituto Vaz Serra, Sociedade de Ensino, Cultura e Recreio, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501536965</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: IPC-ISCAC - Instituto Superior de Contabilidade e Administração de Coimbra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600027350</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: ISEG - Instituto Superior de Economia e Gestão -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502488603</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviço de Ação Social Escolar da Universidade Politécnica de Viseu -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600044742</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social da Universidade da Beira Interior -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600017982</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social da Universidade de Coimbra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600038106</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social da Universidade de Trás-os-Montes e Alto Douro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600039366</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social da Universidade do Minho -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680047360</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social da Universidade Politécnica de Beja -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600040925</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social da Universidade Politécnica de Coimbra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600052737</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social da Universidade Politécnica de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600037274</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social da Universidade Politécnica de Portalegre -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600058832</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social do Instituto Politécnico da Guarda -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600043010</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social do Instituto Politécnico de Santarém -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600043045</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social do Instituto Politécnico de Tomar -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600052338</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social do Instituto Politécnico do Porto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600054110</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social Escolar da Universidade de Leiria e Oeste -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600041581</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Serviços de Ação Social Escolar da Universidade Politécnica de Viana do Castelo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600041212</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade Aberta -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502110660</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade da Beira Interior -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502083514</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade da Madeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680041982</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade de Aveiro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501461108</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade de Évora -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501201920</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade de Leiria e Oeste -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506971244</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510739024</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade de Trás-os-Montes e Alto Douro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501345361</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade do Algarve -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505387271</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade do Minho -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502011378</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade do Porto - Faculdade de Psicologia e de Ciências da Educação (FPCEUP) -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501413197</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade dos Açores -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512017050</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade Nova de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501559094</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade Politécnica de Bragança -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600013758</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade Politécnica de Castelo Branco -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504152980</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade Politécnica de Portalegre -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600028348</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade Politécnica de Santarém - Serviços Centrais -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501403906</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade Politécnica de Setúbal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503720364</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade Politécnica de Viana do Castelo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503761877</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade Politécnica de Viseu -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680033548</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Educação: Universidade Técnica do Porto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503606251</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: A. R. M. - Águas e Resíduos da Madeira, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509574513</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: ADC - Águas da Covilhã -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507611977</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: AdRA - Águas da Região de Aveiro, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509107630</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: AgdA - Águas Públicas do Alentejo, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509133843</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: AGERE – Emp. Águas, Efluentes e Resíduos de Braga -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504807692</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas de Gaia, EM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504763202</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas de Santo André, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505600005</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas do Algarve, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505176300</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas do Alto Alentejo, EIM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/516160893</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas do Centro Litoral, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/513606181</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas do Douro e Paiva, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/514310774</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas do Interior - Norte, EIM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/515684473</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas do Norte, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/513606084</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas do Tejo Atlântico, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/514387130</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas do Vale do Tejo, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/513606130</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas e Energia do Porto E.M -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507718666</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas Públicas da Serra da Estrela, EIM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/515957631</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Águas Públicas em Altitude - Serviços Intermunicipalizados, APAL-SIM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600088006</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Ambiolhão - Empresa Municipal de Ambiente de Olhão, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509680780</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: APA - Administração do Porto de Aveiro, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501431535</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: APL - Administração do Porto de Lisboa, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501202021</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: AQUANENA - Empresa Municipal de Águas e Saneamento de Alcanena, EM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/515194212</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: AR - Águas do Ribatejo, EIM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508345464</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: AS - Empresa das Águas de Santarém, EM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508114381</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: BRAGAHABIT - Empresa Municipal de Habitação de Braga, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504537784</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Cascais Dinâmica - Gestão de Economia, Turismo e Empreendorismo, EM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503589780</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Companhia Carris de Ferro de Lisboa, EM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500595313</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: CP - Comboios de Portugal, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500498601</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: EGEAC - Empresa de Gestão de Equipamentos e Animação Cultural, EM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503584215</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: EMAC - Empresa Municipal de Ambiente de Cascais, E. M., S. A. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507396081</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: EMARP - Empresa Municipal de Águas e Resíduos de Portimão, EM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505322730</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Emas Empresa Municipal de Água e Saneamento de Beja Em -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505991527</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: EMEL - Empresa Municipal de Mobilidade e Estacionamento de Lisboa, EM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503311332</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: EMES - Empresa Municipal de Estacionamento de Sintra, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504610163</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Empresa Metropolitana de Estacionamento da Maia, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504830783</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: EPAL - Empresa Portuguesa das Águas Livres, S.A -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500906840</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Fagar - Faro, Gestão de Águas e Resíduos, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507142217</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Faz Cultura - Empresa Municipal de Cultura de Braga, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500463964</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Feira Viva - Cultura e Desporto, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505120151</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: FESNIMA, Empresa Municipal de Olhão, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504667521</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Gabinete do Ministro das Infraestruturas e Habitação -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600087883</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Gabinete do Secretário de Estado das Infraestruturas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600087816</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: GIATUL - Atividades Lúdicas, Infraestruturas e Rodovias, EM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506874915</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Inframoura - Empresa de Infraestruturas de Vilamoura, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504915266</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Infraquinta - Empresa de Infraestruturas da Quinta do Lago, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503830704</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana EM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507023129</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Matosinhoshabit-MH, Empresa Municipal de Habitação de Matosinhos, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504597221</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Metro do Porto, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503278602</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: MS - Matosinhos Sport - Empresa Municipal de Gestão e Equipamentos Desportivos e de Lazer, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506197174</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Naturtejo Empresa de Turismo, EIM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506836860</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Porto Vivo, SRU - Sociedade de Reabilitação Urbana do Porto, EM, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506866432</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Secretaria Regional de Equipamentos e Infraestruturas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/671001329</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Serviços Intermunicipalizados de Águas e Resíduos dos Municípios de Loures e Odivelas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680009671</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Serviços Municipalizados de Águas e Saneamento de Mafra - SMAS de Mafra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600087247</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Serviços Municipalizados de Transportes Urbanos de Coimbra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680015965</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: STCP Serviços - Transportes Urbanos, Consultoria e Participações, Unipessoal, Lda -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505246473</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Superintendência do Material - Direção de Infraestruturas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600012662</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Taviraverde, Empresa Municipal de Ambiente, E.M. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507236335</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: TML - Transportes Metropolitanos de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/516150359</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: TMP - Transportes Metropolitanos do Porto, EMT, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/518522458</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Empresa Pública: Varzim Lazer - Empresa Municipal de Gestão de Equipamentos Desportivos e de Lazer, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504841700</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Ação Governativa - Gabinete do Secretária de Estado da Segurança Social -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600084639</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Assembleia da República -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600054128</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Autoridade Nacional de Emergência e Proteção Civil -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600082490</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Autoridade Tributária e Aduaneira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600084779</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral da Administração da Justiça -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600072525</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral da Administração e do Emprego Público -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600025420</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral da Agricultura e Desenvolvimento Rural -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600082440</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral da Economia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600088146</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral da Política de Justiça -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600082571</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral das Artes -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600082733</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral das Autarquias Locais -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600035972</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral de Energia e Geologia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600076610</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral de Estudos, Planeamento e Avaliação -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600088227</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral de Política de Defesa Nacional -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600065790</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral de Recursos da Defesa Nacional -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086640</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600084973</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral de Reinserção e Serviços Prisionais -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600085171</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral do Consumidor -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600083950</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral do Livro, dos Arquivos e das Bibliotecas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600084892</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Direção-Geral do Tribunal de Contas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600018709</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Estado Maior da Força Aérea -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600010686</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Estado-Maior do Exército -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600021610</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Gabinete da Ministra do Trabalho, Solidariedade e Segurança Social -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600084620</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Guarda Nacional Republicana -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600008878</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Inspeção-Geral do Ministério do Trabalho, Solidariedade e Segurança Social -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600061329</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: INSTICOOP - Instituto Internacional Cooperativo de Formação Profissional, CRL -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509082629</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto da Conservação da Natureza e das Florestas, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510342647</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto da Segurança Social dos Açores, IPRA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510928897</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto da Segurança Social, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505305500</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto de Ação Social das Forças Armadas, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500746427</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto de Gestão de Fundos de Capitalização da Segurança Social, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504863797</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto de Gestão Financeira da Segurança Social, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500715505</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto de Segurança Social da Madeira, IP-RAM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510474314</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto do Cinema e do Audiovisual, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504289616</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto do Turismo de Portugal, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508666236</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto do Vinho, do Bordado e do Artesanato da Madeira, IP-RAM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511270305</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto dos Registos e do Notariado, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508184258</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto dos Vinhos do Douro e do Porto, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501176080</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto Nacional da Propriedade Industrial, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600017583</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto Nacional de Investigação Agrária e Veterinária, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510345271</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto Português de Oncologia de Coimbra Francisco Gentil, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506361438</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto Português de Oncologia de Lisboa Francisco Gentil, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506361616</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto Português de Oncologia do Porto Francisco Gentil, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506362299</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Instituto Social Cristão Pina Ferraz -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500904740</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: ISCTE - Instituto Universitário de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501510184</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Polícia de Segurança Pública -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600006662</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Secretaria-Geral da Presidência da República -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600000869</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Secretaria-Geral do Ministério da Administração Interna -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600014665</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Secretaria-Geral do Ministério da Defesa Nacional -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600032205</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Secretaria-Geral do Ministério do Trabalho, Solidariedade e Segurança Social -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600081966</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Secretaria-Geral do Ministério dos Negócios Estrangeiros -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600014576</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Serviços Sociais da Guarda Nacional Republicana -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501433813</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Supremo Tribunal de Justiça -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600019039</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Constitucional -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600014193</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal da Relação de Coimbra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600008690</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca da Guarda -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086429</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca de Aveiro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086470</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca de Beja -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086356</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca de Braga -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680012087</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca de Bragança -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086488</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca de Évora -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086496</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca de Lisboa Norte -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086585</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca de Portalegre -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086399</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca de Santarém -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086410</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca de Viana do Castelo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086526</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca de Vila Real -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086534</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca de Viseu -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086550</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca do Porto Este -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086500</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Justiça / Estado: Tribunal Judicial da Comarca dos Açores -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086542</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Agência de Inovação e Modernização da Região Autónoma da Madeira, IP-RAM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/517252481</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Agência para a Modernização Administrativa e Qualidade do Serviço ao Cidadão - RIAC -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512105413</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Agência Portuguesa do Ambiente, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510306624</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Ágora - Cultura e Desporto do Porto, E.M., S.A. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507718640</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: APRAM - Administração dos Portos da Região Autónoma da Madeira, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511137753</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: APS - Administração dos Portos de Sines e do Algarve, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501208950</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: APSS - Administração dos Portos de Setúbal e Sesimbra, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502256869</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Área Metropolitana de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502826126</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Área Metropolitana do Porto -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502823305</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Assembleia Legislativa da Região Autónoma da Madeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/671000624</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Banco de Portugal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500792771</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Banco Português de Fomento, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503271055</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Casa Pia de Lisboa, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501390642</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Centro Ciência Viva de Bragança -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507010035</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Centro Ciência Viva do Algarve -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504556487</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Centro de Emprego e Formação Profissional de Setúbal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501442600</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Centro de Formação Profissional da Indústria do Calçado -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/900106590</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Centro de Formação Profissional da Reparação Automóvel -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501926895</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Centro de Formação Profissional para o Sector Alimentar -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506024717</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: CERCIPORTALEGRE - Cooperativa de Educação e Reabilitação de Cidadãos com Incapacidades de Portalegre CRL -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501086889</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: CI-AMAL - Comunidade Intermunicipal do Algarve -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502971096</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: CICCOPN - Centro de Formação Profissional da Indústria da Construção Civil e Obras Públicas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503716391</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: CIM do Ave - Comunidade Intermunicipal do Ave -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508887780</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: CIMAC - Comunidade Intermunicipal do Alentejo Central -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509364390</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: CIMAL - Comunidade Intermunicipal do Alentejo Litoral -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509075541</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: CIMBAL - Comunidade Intermunicipal do Baixo Alentejo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509761534</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: CIMRL - Comunidade Intermunicipal da Região de Leiria -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508035546</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: CINDOR - Centro de Formação Profissional da Indústria de Ourivesaria e Relojoaria -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501965750</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Cinemateca Portuguesa - Museu do Cinema, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501603409</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Colégio Rainha D. Leonor, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507207416</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/517622610</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comissão de Coordenação e Desenvolvimento Regional do Alentejo, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/517699044</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comissão de Coordenação e Desenvolvimento Regional do Algarve, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/517638827</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comissão de Coordenação e Desenvolvimento Regional do Centro, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/517638754</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comissão de Coordenação e Desenvolvimento Regional do Norte, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/517713233</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal da Beira Baixa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508831725</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal da Lezíria do Tejo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508787033</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal da Região de Aveiro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508771935</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal da Região de Coimbra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508354617</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal das Beiras e Serra da Estrela -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/513025766</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal das Terras de Trás-os-Montes -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510957544</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal do Alto Alentejo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509020690</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal do Alto Minho -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508754496</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal do Alto Tâmega e Barroso -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510957579</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal do Cávado -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508779472</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal do Douro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508779200</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal do Médio Tejo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502106506</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal do Oeste -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502266694</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal do Tâmega e Sousa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508889910</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Comunidade Intermunicipal Viseu Dão Lafões -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508047790</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Confederação Portuguesa de Economia Social - CPES -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/514884398</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Cruz Vermelha Portuguesa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500745749</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: CTP - Confederação do Turismo Portugal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503449997</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Direção Regional de Qualificação Profissional e Emprego -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600087131</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Direção Regional dos Recursos Florestais e Ordenamento Territorial -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600087123</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: EDA - Electricidade dos Açores, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512012032</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: EEM - Empresa de Electricidade da Madeira, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511010435</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: ENATUR - Empresa Nacional de Turismo, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500792933</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: ENERAREA - Agência Regional de Energia e Ambiente do Interior -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505799618</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Entidade de Serviços Partilhados da Administração Pública, IP -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510342191</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Entidade Regional de Turismo do Centro de Portugal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508808324</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Entidade Reguladora para a Comunicação Social -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600081052</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Estrutura de Missão «Recuperar Portugal» -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600087590</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: GEBALIS - Gestão do Arrendamento da Habitação Municipal de Lisboa, E.M., S.A. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503541567</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Imprensa Nacional - Casa da Moeda, S.A. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500792887</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Inspeção-Geral de Finanças -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600019608</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Lotaçor - Serviço de Lotas dos Açores, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512013322</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: MARÉ - Mercado Abastecedor da Região de Évora, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/503298484</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Metropolitano de Lisboa, EPE -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500192855</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: MPE - Madeira Parques Empresariais, Sociedade Gestora, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511201419</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Ponta do Oeste - Sociedade de Promoção e Desenvolvimento da Zona Oeste da Madeira, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511146507</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Portos dos Açores, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512077843</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Rádio e Televisão de Portugal, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500225680</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Região de Turismo do Algarve -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508789230</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: SDNM - Sociedade de Desenvolvimento do Norte da Madeira, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511200889</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Secretaria Regional da Agricultura e Alimentação -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600085902</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Secretaria Regional da Juventude, Habitação e Emprego -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600087549</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Secretaria Regional das Finanças -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/671001310</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Secretaria Regional das Finanças, Planeamento e Administração Pública -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/672002728</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Secretaria Regional de Agricultura e Pescas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/671001299</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Secretaria Regional de Economia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600088154</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Secretaria Regional de Educação, Ciência e Tecnologia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/671000497</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Secretaria Regional de Inclusão, Trabalho e Juventude -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/671001302</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Secretaria Regional de Turismo, Ambiente e Cultura -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/671000527</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Secretaria Regional do Ambiente e Ação Climática -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600087018</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Secretaria-Geral do Governo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600088103</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Serviço de Utilização Comum dos Hospitais -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500900469</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Serviços Intermunicipalizados de Água e Saneamento dos Municípios de Oeiras e Amadora -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680015019</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Serviços Municipalizados de Água e Saneamento de Almada -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680017763</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Serviços Municipalizados de Água e Saneamento de Sintra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680000054</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Serviços Municipalizados de Água e Saneamento de Viseu -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680020063</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Serviços Municipalizados de Castelo Branco -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680017640</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Serviços Municipalizados de Setúbal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680033629</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: SIMARSUL - Saneamento da Península de Setúbal, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/514385901</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: SIMDOURO - Saneamento do Grande Porto, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/514310103</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Sociedade de Desenvolvimento do Porto Santo, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511131879</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Teatro Municipal de Faro - Serviços Municipalizados -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600086305</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: TTSL - Transtejo Soflusa, SA -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500723770</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Turismo do Alentejo, ERT -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508817897</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Turismo do Porto e Norte de Portugal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508905435</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Entidade Pública: Viverfundão - Promoção e Gestão das Condições Estruturais e Infraestruturais para o Concelho do Fundão, E. M. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507197895</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: ACIFF - Associação Comercial e Industrial da Figueira da Foz, Associação Empresarial Regional -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501083928</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: ACISJM - Associação Comercial e Industrial de São João da Madeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/514176717</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: ACSIA - Associação Comercial, de Serviços e Industrial de Alcobaça e Região de Leiria -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500832676</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: AEVA - Associação para a Educação e Valorização da Região de Aveiro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504688880</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: APPACDM de Coimbra - Ass. Portuguesa P. Amigos do Cidadão Deficiente Mental -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504646729</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: APPACDM DE LISBOA - Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504646788</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: APPACDM do Porto - Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504646842</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Comercial e Industrial do Funchal - Câmara de Comércio e Indústria da Madeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511015356</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Comercial, Industrial e Serviços de Bragança -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501136401</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação de Municípios da Região de Setúbal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501380574</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação de Municípios para a Gestão Sustentável de Resíduos do Grande Porto - LIPOR -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501394192</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação de Promoção da Região Autónoma da Madeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/511236077</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Évora 2027 -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/518013588</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária Bombeiros Voluntários Bombarral -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501412662</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária de Bombeiros Voluntários de Alcabideche -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501063692</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária de Bombeiros Voluntários de Alcobaça -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501068295</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária de Bombeiros Voluntários de Celorico da Beira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501600930</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária de Bombeiros Voluntários de Chamusca -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501094342</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária de Bombeiros Voluntários de Melo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501108661</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária de Matosinhos e Leça da Palmeira (Bombeiros Voluntários) -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501165371</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária dos Bombeiros Voluntários da Lixa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501110950</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária dos Bombeiros Voluntários da Póvoa de Lanhoso -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501316280</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária dos Bombeiros Voluntários de Alcoutim -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501646981</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária dos Bombeiros Voluntários de Borba -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501092005</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária dos Bombeiros Voluntários de Ermesinde -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501141197</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária dos Bombeiros Voluntários de Vila Nova de Tazem -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501174656</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária dos Bombeiros Voluntários do Concelho de Penedono -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501069208</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Humanitária dos Bombeiros Voluntários Pinhelenses -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501423931</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Porto Digital -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506838730</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Associação Portuguesa de Pais e Amigos do Cidadão Deficiente Mental de Viseu -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504646923</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: CATAA - Associação Centro de Apoio Tecnológico Agro-Alimentar de Castelo Branco -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/509528678</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Centro de Artes do Espectáculo de Viseu, Associação Cultural e Pedagógica -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504570870</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Centro Social e Paroquial de Pombal -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502855762</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Côa Parque - Fundação para a Salvaguarda e Valorização do Vale do Côa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510058086</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Inova Ria - Associação de Empresas para uma Rede de Inovação em Aveiro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506668339</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Irmandade da Santa Casa da Misericórdia de Riba de Ave -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500746656</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: NERA - Associação Empresarial da Região do Algarve -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502280328</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: NERE - Núcleo Empresarial da Região de Évora - Associação Empresarial -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502280298</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia da Horta -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512009597</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia da Madalena do Pico -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512016089</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia da Vila de Santa Cruz da Graciosa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512012121</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia das Lajes das Flores -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512059926</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Alenquer -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500852227</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Aljustrel -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500852103</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Alvaiázere -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500868506</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Amarante -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500843082</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Anadia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501229574</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Ansião -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501854991</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Arcos de Valdevez -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500835918</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Arganil -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501157654</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Arraiolos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500852480</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Arronches -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/502091231</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Arruda dos Vinhos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501110186</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Baião -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501082247</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500745471</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Mortágua -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501103546</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Ribeira de Pena -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501404007</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de S. Brás de Alportel -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501461906</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Santiago do Cacém -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501111867</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de São João da Madeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500846693</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de São Roque do Pico -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512010862</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Vieira do Minho -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/500956383</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia de Vila Franca do Campo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/512015490</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: Santa Casa da Misericórdia do Bom Jesus de Matosinhos -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/501065695</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Social / IPSS: São Mamede Solidário - Associação Social e Cultural -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/517254395</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia da Marinha Grande -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506849023</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Areeiro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510832873</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Arroios (Lisboa) -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510832890</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Benfica -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506602222</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Campo de Ourique -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510856888</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Loulé (São Sebastião) -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/508169305</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Monte Redondo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/519050312</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Odivelas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506605752</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Parque das Nações -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510878393</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Santa Maria Maior (Lisboa) -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510857043</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Santiago de Besteiros -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506931340</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Santo António (Lisboa) -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510833594</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de São Domingos de Benfica -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505203731</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de São João da Madeira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506992969</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de São Vicente -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510833632</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Vieira de Leiria -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506855031</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia de Viseu -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510841287</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: Freguesia do Beato -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/507401778</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Aguiar da Beira e Coruche -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510833942</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Alto do Seixalinho, Santo André e Verderena -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510834264</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Alverca do Ribatejo e Sobralinho -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510834302</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Carvoeira e Carmões -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510835775</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Cascais e Estoril -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510835791</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Castro Laboreiro e Lamas de Mouro -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510835899</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Charneca de Caparica e Sobreda -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510836054</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Évora (São Mamede, Sé, São Pedro e Santo Antão) -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510836674</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Faro (Sé e São Pedro) -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510836704</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Grândola e Santa Margarida da Serra -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510837255</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Mação, Penhascoso e Aboboreira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510837654</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Nogueira, Fraião e Lamaçães -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510838260</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Olaia e Paço -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510838340</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Poceirão e Marateca -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510838812</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510838855</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Ramada e Caneças -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510839088</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Santa Iria de Azóia, São João da Talha e Bobadela -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510839533</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Santa Maria da Feira, Travanca, Sanfins e Espargo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510839550</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Santo António dos Cavaleiros e Frielas -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510839665</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Setúbal (São Julião, Nossa Senhora da Anunciada e Santa Maria da Graça) -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510840175</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Sintra (Santa Maria e São Miguel, São Martinho e São Pedro de Penaferrim) -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510840230</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Freguesia: União das Freguesias de Vila Nova de Famalicão e Calendário -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/510841090</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Município: CASFIG - Coordenação de Âmbito Social e Financeiro das Habitações do Município de Guimarães, E.M., Unipessoal, Lda. -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/504885855</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Município: CMPH - DomusSocial - Empresa de Habitação e Manutenção do Município do Porto, EM -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/505037700</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Município: Serviços Municipalizados da Câmara Municipal de Abrantes -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680017542</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Município: Serviços Municipalizados da Câmara Municipal de Torres Vedras -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680015973</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Município: Serviços Municipalizados de Água e Saneamento da Câmara Municipal das Caldas da Rainha -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680001069</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Município: Serviços Municipalizados de Água e Saneamento da Câmara Municipal de Vila Franca de Xira -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680021892</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Município: Serviços Municipalizados de Água e Saneamento do Município do Montijo -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680047930</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Município: Serviços Municipalizados de Água e Transportes da Câmara Municipal de Portalegre -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680031065</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Município: Serviços Municipalizados de Águas e Saneamento do Município de Paredes -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/600087689</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Município: Serviços Municipalizados de Eletricidade, Água e Saneamento da Câmara Municipal da Maia -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/680015124</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Município: Serviços Sociais da Câmara Municipal de Lisboa -->
+  <url>
+    <loc>https://observatorio-contratos-publicos.vercel.app/entidade/506812782</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://observatorio-contratos-publicos.vercel.app/llms.txt</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>

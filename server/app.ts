@@ -17,8 +17,11 @@ import {
 const API_ABERTA_ROOT = "https://api.apiaberta.pt/v1";
 const API_ABERTA_BASE = `${API_ABERTA_ROOT}/base`;
 const PAGE_LIMIT = 100;
-const DEFAULT_MAX_PAGES = 5; // Até 500 contratos por pedido/ano
-const ABSOLUTE_MAX_PAGES = 8; // Até 800 contratos quando pedido explicitamente
+const DEFAULT_MAX_PAGES = 5; // Até 500 contratos por bloco
+const ABSOLUTE_MAX_PAGES = 8; // Até 800 contratos por bloco quando pedido explicitamente
+const MAX_START_PAGE = 1000; // Limite defensivo para o parâmetro `page`
+// CDN da Vercel: 30 min frescos, depois serve a cópia antiga enquanto revalida (dados mudam 1x/dia)
+const LIST_CDN_CACHE_CONTROL = "public, max-age=0, s-maxage=1800, stale-while-revalidate=21600";
 const LIST_CACHE_TTL_MS = 30 * 60 * 1000; // 30 minutos
 const SEARCH_CACHE_TTL_MS = 30 * 60 * 1000; // 30 minutos
 const DETAIL_CACHE_TTL_MS = 60 * 60 * 1000; // 60 minutos
@@ -29,10 +32,15 @@ interface CacheEntry<T> {
   data: T;
 }
 
-const listCache = new Map<
-  string,
-  CacheEntry<{ contracts: any[]; totalRemote: number; isTruncated: boolean }>
->();
+interface ContractListChunk {
+  contracts: any[];
+  totalRemote: number;
+  totalPages: number;
+  nextPage: number | null;
+  entityName: string | null;
+}
+
+const listCache = new Map<string, CacheEntry<ContractListChunk>>();
 const searchCache = new Map<string, CacheEntry<EntitySearchResult[]>>();
 const detailCache = new Map<string, CacheEntry<any>>();
 const nifProfileCache = new Map<string, CacheEntry<any>>();
@@ -291,9 +299,10 @@ export function createApiApp() {
             parameters: [
               { name: "nif", in: "query", required: true, schema: { type: "string", pattern: "^\\d{9}$" } },
               { name: "year", in: "query", required: false, schema: { type: "string", example: "2026" } },
-              { name: "maxPages", in: "query", required: false, schema: { type: "integer", minimum: 1, maximum: 8, default: 5 } },
+              { name: "page", in: "query", required: false, schema: { type: "integer", minimum: 1, default: 1 }, description: "Página inicial do bloco (100 contratos por página). Use o valor de nextPage da resposta anterior para continuar." },
+              { name: "maxPages", in: "query", required: false, schema: { type: "integer", minimum: 1, maximum: 8, default: 5 }, description: "Número de páginas devolvidas por bloco." },
             ],
-            responses: { "200": { description: "Lista de contratos e metadados de paginação" } },
+            responses: { "200": { description: "Bloco de contratos e metadados de paginação (totalRemote, totalPages, nextPage). nextPage é null quando o ano está completo." } },
           },
         },
         "/api/base-gov/contract/{id}": {
@@ -759,6 +768,8 @@ export function createApiApp() {
   });
 
   // ── Endpoint principal: NIF + ano → Contratos (via API Aberta) ──
+  // Devolve um bloco de páginas a partir de `page`. Enquanto `nextPage` não for null,
+  // o cliente pode pedir o bloco seguinte até ter o ano completo.
   app.get("/api/base-gov", async (req, res) => {
     const nif = typeof req.query.nif === "string" ? req.query.nif.trim() : "";
     const defaultYear = String(new Date().getFullYear());
@@ -768,6 +779,11 @@ export function createApiApp() {
     const maxPages = Math.min(
       Math.max(Number.isFinite(maxPagesParam) ? Math.floor(maxPagesParam) : DEFAULT_MAX_PAGES, 1),
       ABSOLUTE_MAX_PAGES
+    );
+    const startPageParam = Number(req.query.page ?? 1);
+    const startPage = Math.min(
+      Math.max(Number.isFinite(startPageParam) ? Math.floor(startPageParam) : 1, 1),
+      MAX_START_PAGE
     );
 
     if (!nif || !/^\d{9}$/.test(nif)) {
@@ -780,60 +796,71 @@ export function createApiApp() {
       return;
     }
 
-    const cacheKey = `${nif}|${yearParam || "all"}|${maxPages}`;
-    const cached = listCache.get(cacheKey);
-    if (cached && cached.expiresAt > Date.now()) {
+    const sendChunk = (chunk: ContractListChunk, cacheState: "HIT" | "MISS") => {
       const entityMeta = entityRegistry.getByNif(nif);
-      res.setHeader("X-Data-Cache", "HIT");
+      // Os dados de origem só mudam uma vez por dia: deixa a CDN servir pedidos repetidos.
+      res.setHeader("Cache-Control", LIST_CDN_CACHE_CONTROL);
+      res.setHeader("X-Data-Cache", cacheState);
       res.setHeader("X-Data-Source", "apiaberta.pt");
-      res.setHeader("X-Total-Count", String(cached.data.totalRemote));
-      res.setHeader("X-Returned-Count", String(cached.data.contracts.length));
+      res.setHeader("X-Total-Count", String(chunk.totalRemote));
+      res.setHeader("X-Returned-Count", String(chunk.contracts.length));
 
       if (req.query.format === "array") {
-        res.json(cached.data.contracts);
+        res.json(chunk.contracts);
         return;
       }
       res.json({
         entity: {
           nif,
-          name: entityMeta?.name || `Entidade NIF ${nif}`,
-          category: entityMeta?.category || "Entidade Pública",
+          name: entityMeta?.name || chunk.entityName || `Entidade NIF ${nif}`,
+          category: entityMeta?.category || inferEntityCategory(chunk.entityName || ""),
           district: entityMeta?.district || null,
         },
         year: yearParam ? Number(yearParam) : null,
-        totalRemote: cached.data.totalRemote,
-        returnedCount: cached.data.contracts.length,
-        isTruncated: cached.data.isTruncated,
+        totalRemote: chunk.totalRemote,
+        returnedCount: chunk.contracts.length,
+        page: startPage,
+        totalPages: chunk.totalPages,
+        nextPage: chunk.nextPage,
+        isTruncated: chunk.nextPage !== null,
         maxContracts: maxPages * PAGE_LIMIT,
-        cached: true,
-        contracts: cached.data.contracts,
+        cached: cacheState === "HIT",
+        contracts: chunk.contracts,
       });
+    };
+
+    const cacheKey = `${nif}|${yearParam || "all"}|${startPage}|${maxPages}`;
+    const cached = listCache.get(cacheKey);
+    if (cached && cached.expiresAt > Date.now()) {
+      sendChunk(cached.data, "HIT");
       return;
     }
 
     try {
-      const allContracts = new Map<string, any>();
-      const entityNameVariants: string[] = [];
-      let totalRemote = 0;
-      let totalPages = 1;
-
-      for (let page = 1; page <= maxPages && page <= totalPages; page++) {
+      const fetchPage = (page: number): Promise<any> => {
         const params = new URLSearchParams({
           nif,
           limit: String(PAGE_LIMIT),
           page: String(page),
         });
         if (yearParam) params.set("year", yearParam);
+        return fetchJson(`${API_ABERTA_BASE}/contracts?${params.toString()}`);
+      };
 
-        const payload: any = await fetchJson(
-          `${API_ABERTA_BASE}/contracts?${params.toString()}`
-        );
-        totalRemote = Number(payload.total ?? totalRemote);
-        totalPages = Number(payload.pages ?? totalPages);
+      // A primeira página do bloco diz-nos quantas páginas existem; as restantes vão em paralelo.
+      const firstPayload: any = await fetchPage(startPage);
+      const totalRemote = Number(firstPayload?.total ?? 0);
+      const totalPages = Math.max(Number(firstPayload?.pages ?? 1), 1);
+      const lastPage = Math.min(startPage + maxPages - 1, totalPages);
 
-        const items = Array.isArray(payload.data) ? payload.data : [];
-        if (items.length === 0) break;
+      const restPages: number[] = [];
+      for (let page = startPage + 1; page <= lastPage; page++) restPages.push(page);
+      const restPayloads = await Promise.all(restPages.map((page) => fetchPage(page)));
 
+      const allContracts = new Map<string, any>();
+      const entityNameVariants: string[] = [];
+      for (const payload of [firstPayload, ...restPayloads]) {
+        const items = Array.isArray(payload?.data) ? payload.data : [];
         for (const item of items) {
           const parsedEnt = splitEntityString(item.contractingEntity);
           if (parsedEnt && parsedEnt.nif === nif) {
@@ -846,45 +873,23 @@ export function createApiApp() {
         }
       }
 
-      const result = Array.from(allContracts.values());
-
-      if (entityNameVariants.length > 0) {
-        entityRegistry.record(nif, pickBestDisplayName(entityNameVariants), result.length);
+      const contracts = Array.from(allContracts.values());
+      const entityName =
+        entityNameVariants.length > 0 ? pickBestDisplayName(entityNameVariants) : null;
+      if (entityName) {
+        entityRegistry.record(nif, entityName, contracts.length);
       }
 
-      const isTruncated = totalPages > maxPages;
-
-      listCache.set(cacheKey, {
-        expiresAt: Date.now() + LIST_CACHE_TTL_MS,
-        data: { contracts: result, totalRemote, isTruncated },
-      });
-
-      const entityMeta = entityRegistry.getByNif(nif);
-      res.setHeader("X-Data-Cache", "MISS");
-      res.setHeader("X-Data-Source", "apiaberta.pt");
-      res.setHeader("X-Total-Count", String(totalRemote));
-      res.setHeader("X-Returned-Count", String(result.length));
-
-      if (req.query.format === "array") {
-        res.json(result);
-        return;
-      }
-
-      res.json({
-        entity: {
-          nif,
-          name: entityMeta?.name || pickBestDisplayName(entityNameVariants) || `Entidade NIF ${nif}`,
-          category: entityMeta?.category || "Entidade Pública",
-          district: entityMeta?.district || null,
-        },
-        year: yearParam ? Number(yearParam) : null,
+      const chunk: ContractListChunk = {
+        contracts,
         totalRemote,
-        returnedCount: result.length,
-        isTruncated,
-        maxContracts: maxPages * PAGE_LIMIT,
-        cached: false,
-        contracts: result,
-      });
+        totalPages,
+        nextPage: lastPage < totalPages ? lastPage + 1 : null,
+        entityName,
+      };
+
+      listCache.set(cacheKey, { expiresAt: Date.now() + LIST_CACHE_TTL_MS, data: chunk });
+      sendChunk(chunk, "MISS");
     } catch (error: any) {
       console.error("[apiaberta] Erro na consulta:", error.message);
       res.status(error.status === 429 ? 429 : 502).json({

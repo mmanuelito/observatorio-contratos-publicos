@@ -49,7 +49,7 @@ export const TermsModal: React.FC<TermsModalProps> = ({ isOpen, onClose }) => {
               >
                 Termos de Uso e Isenção de Responsabilidade
               </h2>
-              <p className="text-[11px] text-slate-300 mt-0.5">
+              <p className="text-xs text-slate-300 mt-0.5">
                 Observatório de Contratos Públicos · Última atualização: dezembro de 2026
               </p>
             </div>

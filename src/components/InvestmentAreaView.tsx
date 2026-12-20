@@ -124,7 +124,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
             />
             {item.area}
           </p>
-          <p className="text-slate-400 text-[11px] mb-2 leading-relaxed">{item.desc}</p>
+          <p className="text-slate-400 text-xs mb-2 leading-relaxed">{item.desc}</p>
           <div className="space-y-1 pt-2 border-t border-slate-800 font-mono tabular-nums">
             <p className="flex justify-between gap-4 text-emerald-400">
               <span className="text-slate-400 font-sans">Investimento:</span>
@@ -185,7 +185,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
       {/* 1. Executive Strip */}
       <div className="bg-gradient-to-r from-indigo-50/90 via-white to-teal-50/60 border border-indigo-200/60 rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div className="space-y-1 max-w-2xl">
-          <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-indigo-700 font-display">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-indigo-700 font-display">
             <Layers className="w-4 h-4" />
             <span>Análise por Área de Investimento</span>
           </div>
@@ -196,24 +196,24 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
 
         <div className="flex items-center gap-5 shrink-0 font-mono tabular-nums text-xs">
           <div>
-            <span className="text-[10px] uppercase tracking-wider text-slate-400 font-display font-bold block">
+            <span className="text-xs uppercase tracking-wider text-slate-500 font-display font-bold block">
               Área Principal
             </span>
             <span className="font-bold text-slate-900">
               {topArea ? topArea.shortLabel : '—'}
             </span>
-            <span className="text-[10px] text-indigo-700 font-semibold block">
+            <span className="text-xs text-indigo-700 font-semibold block">
               {topArea ? `${topArea.pct.toFixed(1)}% do total` : ''}
             </span>
           </div>
           <div className="h-9 w-px bg-slate-200" />
           <div>
-            <span className="text-[10px] uppercase tracking-wider text-slate-400 font-display font-bold block">
+            <span className="text-xs uppercase tracking-wider text-slate-500 font-display font-bold block">
               Áreas Ativas
             </span>
             <span className="font-bold text-slate-900 text-base">
               {stats.areasAtivas}
-              <span className="text-xs text-slate-400 font-normal"> / 10</span>
+              <span className="text-xs text-slate-500 font-normal"> / 10</span>
             </span>
           </div>
         </div>
@@ -242,7 +242,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                   <h5 className="text-xs font-extrabold text-slate-900 font-display leading-snug">
                     {meta.shortLabel}
                   </h5>
-                  <span className="text-[10px] font-mono text-slate-400 tabular-nums">
+                  <span className="text-xs font-mono text-slate-500 tabular-nums">
                     {item.count} {item.count === 1 ? 'contrato' : 'contratos'}
                   </span>
                 </div>
@@ -272,7 +272,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                     }}
                   />
                 </div>
-                <div className="flex items-center justify-between text-[10px] font-mono text-slate-500 mt-1.5 tabular-nums">
+                <div className="flex items-center justify-between text-xs font-mono text-slate-500 mt-1.5 tabular-nums">
                   <span>{item.pct.toFixed(1)}%</span>
                   <span>Méd. {formatEuro(item.media)}</span>
                 </div>
@@ -310,7 +310,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                   key={key}
                   type="button"
                   onClick={() => setCompareMetric(key)}
-                  className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer ${
+                  className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                     compareMetric === key
                       ? 'bg-white text-indigo-700 shadow-xs'
                       : 'text-slate-500 hover:text-slate-800'
@@ -332,7 +332,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                 <XAxis
                   dataKey="shortLabel"
                   stroke="#475569"
-                  fontSize={10}
+                  fontSize={12}
                   fontWeight={600}
                   tickLine={false}
                   axisLine={false}
@@ -343,7 +343,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                 />
                 <YAxis
                   stroke="#94a3b8"
-                  fontSize={11}
+                  fontSize={12}
                   tickLine={false}
                   axisLine={false}
                   allowDecimals={compareMetric !== 'count'}
@@ -392,7 +392,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                 <XAxis
                   type="number"
                   stroke="#94a3b8"
-                  fontSize={10}
+                  fontSize={12}
                   tickLine={false}
                   axisLine={false}
                   tickFormatter={formatAxisEuro}
@@ -401,7 +401,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                   type="category"
                   dataKey="shortLabel"
                   stroke="#475569"
-                  fontSize={11}
+                  fontSize={12}
                   fontWeight={500}
                   tickLine={false}
                   axisLine={false}
@@ -411,7 +411,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                 <Legend
                   iconType="circle"
                   iconSize={8}
-                  wrapperStyle={{ fontSize: '10px', paddingTop: '6px' }}
+                  wrapperStyle={{ fontSize: '12px', paddingTop: '6px' }}
                 />
                 {(Object.keys(PROC_COLORS) as Array<keyof typeof PROC_COLORS>).map(
                   (procKey, idx, arr) => (
@@ -462,7 +462,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                 />
                 <YAxis
                   stroke="#94a3b8"
-                  fontSize={11}
+                  fontSize={12}
                   tickLine={false}
                   axisLine={false}
                   tickFormatter={formatAxisEuro}
@@ -472,7 +472,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                 <Legend
                   iconType="circle"
                   iconSize={8}
-                  wrapperStyle={{ fontSize: '11px', paddingTop: '8px' }}
+                  wrapperStyle={{ fontSize: '12px', paddingTop: '8px' }}
                 />
                 {top5Areas.map((area, i) => (
                   <Bar
@@ -550,7 +550,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                 <XAxis
                   dataKey="mes"
                   stroke="#94a3b8"
-                  fontSize={11}
+                  fontSize={12}
                   tickLine={false}
                   axisLine={false}
                   dy={6}
@@ -559,7 +559,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                 />
                 <YAxis
                   stroke="#94a3b8"
-                  fontSize={11}
+                  fontSize={12}
                   tickLine={false}
                   axisLine={false}
                   tickFormatter={formatAxisEuro}
@@ -569,7 +569,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                 <Legend
                   iconType="circle"
                   iconSize={8}
-                  wrapperStyle={{ fontSize: '11px', paddingTop: '8px' }}
+                  wrapperStyle={{ fontSize: '12px', paddingTop: '8px' }}
                 />
                 {top5Areas.map((area, i) => (
                   <Bar
@@ -623,7 +623,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                 className="p-3.5 sm:px-4 bg-white hover:bg-slate-50/90 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3 cursor-pointer"
               >
                 <div className="min-w-0 flex-1 space-y-1">
-                  <div className="flex flex-wrap items-center gap-2 text-[10px] font-mono text-slate-400">
+                  <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-slate-500">
                     <span>{c.dataCelebracao || c.dataPublicacao || '—'}</span>
                     <span className="text-slate-300">·</span>
                     <span className="font-sans text-slate-500">{c.procedimento}</span>
@@ -636,7 +636,7 @@ export const InvestmentAreaView: React.FC<InvestmentAreaViewProps> = ({
                   <span className="text-sm font-bold text-slate-900">
                     {formatEuro(c.precoContratual)}
                   </span>
-                  <span className="text-[10px] text-slate-400 block truncate max-w-[190px]">
+                  <span className="text-xs text-slate-500 block truncate max-w-[190px]">
                     {c.adjudicataria.replace(/\(\d+\)/, '').trim()}
                   </span>
                 </div>

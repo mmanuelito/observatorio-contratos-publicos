@@ -93,19 +93,19 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
         <div className="card-surface rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between mb-4">
-              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider font-display">
+              <span className="text-xs font-bold text-slate-500 uppercase tracking-wider font-display">
                 Modalidades de Contratação
               </span>
               {directCountPct > 70 ? (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-200/70 px-2.5 py-0.5 rounded-full">
+                <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-200/70 px-2.5 py-0.5 rounded-full">
                   <ShieldAlert className="w-3 h-3" /> Risco Elevado
                 </span>
               ) : directCountPct > 40 ? (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-amber-700 bg-amber-50 border border-amber-200/70 px-2.5 py-0.5 rounded-full">
+                <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 border border-amber-200/70 px-2.5 py-0.5 rounded-full">
                   <AlertTriangle className="w-3 h-3" /> Atenção
                 </span>
               ) : (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200/70 px-2.5 py-0.5 rounded-full">
+                <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200/70 px-2.5 py-0.5 rounded-full">
                   <ShieldCheck className="w-3 h-3" /> Saudável
                 </span>
               )}
@@ -120,7 +120,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
 
             <div className="grid grid-cols-2 gap-3">
               <div className="bg-slate-50 rounded-xl p-3.5 border border-slate-100">
-                <span className="text-slate-400 block text-[10px] uppercase font-bold tracking-wider">
+                <span className="text-slate-500 block text-xs uppercase font-bold tracking-wider">
                   Por Quantidade
                 </span>
                 <span className="text-xl font-extrabold text-slate-900 font-mono tabular-nums mt-1 block">
@@ -138,13 +138,13 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
                     style={{ width: `${Math.min(100, directCountPct)}%` }}
                   />
                 </div>
-                <span className="text-slate-500 block text-[10px] mt-1.5 font-mono">
+                <span className="text-slate-500 block text-xs mt-1.5 font-mono">
                   {directCount} de {totalCount} contratos
                 </span>
               </div>
 
               <div className="bg-slate-50 rounded-xl p-3.5 border border-slate-100">
-                <span className="text-slate-400 block text-[10px] uppercase font-bold tracking-wider">
+                <span className="text-slate-500 block text-xs uppercase font-bold tracking-wider">
                   Por Volume (€)
                 </span>
                 <span className="text-xl font-extrabold text-slate-900 font-mono tabular-nums mt-1 block">
@@ -156,7 +156,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
                     style={{ width: `${Math.min(100, directValuePct)}%` }}
                   />
                 </div>
-                <span className="text-slate-500 block text-[10px] mt-1.5 font-mono tabular-nums">
+                <span className="text-slate-500 block text-xs mt-1.5 font-mono tabular-nums">
                   {formatEuro(directValue)}
                 </span>
               </div>
@@ -179,19 +179,19 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
         <div className="card-surface rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between mb-4">
-              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider font-display">
+              <span className="text-xs font-bold text-slate-500 uppercase tracking-wider font-display">
                 Dependência de Mercado
               </span>
               {supplierPct > 35 ? (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-200/70 px-2.5 py-0.5 rounded-full">
+                <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-200/70 px-2.5 py-0.5 rounded-full">
                   <ShieldAlert className="w-3 h-3" /> Alta Concentração
                 </span>
               ) : supplierPct > 15 ? (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-amber-700 bg-amber-50 border border-amber-200/70 px-2.5 py-0.5 rounded-full">
+                <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-50 border border-amber-200/70 px-2.5 py-0.5 rounded-full">
                   <AlertTriangle className="w-3 h-3" /> Moderada
                 </span>
               ) : (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200/70 px-2.5 py-0.5 rounded-full">
+                <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200/70 px-2.5 py-0.5 rounded-full">
                   <ShieldCheck className="w-3 h-3" /> Diversificada
                 </span>
               )}
@@ -209,7 +209,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
               <div className="bg-slate-50 rounded-xl p-4 border border-slate-100 space-y-2.5">
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
-                    <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">
+                    <span className="text-xs uppercase font-bold text-slate-500 block tracking-wider">
                       Principal Fornecedor
                     </span>
                     <span
@@ -218,7 +218,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
                     >
                       {topSupplier.nome}
                     </span>
-                    <span className="text-[10px] text-slate-500 font-mono">
+                    <span className="text-xs text-slate-500 font-mono">
                       NIF: {topSupplier.nif || 'N/D'} · {topSupplier.quantidade}{' '}
                       {topSupplier.quantidade === 1 ? 'contrato' : 'contratos'}
                     </span>
@@ -227,7 +227,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
                     <span className="text-sm font-extrabold text-slate-900 block">
                       {formatEuro(topSupplier.valorTotal)}
                     </span>
-                    <span className="text-[10px] text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-full font-bold inline-block mt-1">
+                    <span className="text-xs text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-full font-bold inline-block mt-1">
                       {supplierPct.toFixed(1)}% do total
                     </span>
                   </div>
@@ -246,7 +246,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
                 </div>
               </div>
             ) : (
-              <div className="bg-slate-50 rounded-xl p-4 text-center text-slate-400 text-xs">
+              <div className="bg-slate-50 rounded-xl p-4 text-center text-slate-500 text-xs">
                 Sem fornecedores identificados.
               </div>
             )}
@@ -264,19 +264,19 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
         <div className="card-surface rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between mb-4">
-              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider font-display">
+              <span className="text-xs font-bold text-slate-500 uppercase tracking-wider font-display">
                 Eficiência Financeira
               </span>
               {completedWithActualPrice.length === 0 ? (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-slate-600 bg-slate-100 border border-slate-200 px-2.5 py-0.5 rounded-full">
+                <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-slate-600 bg-slate-100 border border-slate-200 px-2.5 py-0.5 rounded-full">
                   <CheckCircle className="w-3 h-3" /> Sob consulta
                 </span>
               ) : savings > 0 ? (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200/70 px-2.5 py-0.5 rounded-full">
+                <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200/70 px-2.5 py-0.5 rounded-full">
                   <TrendingDown className="w-3 h-3" /> Poupança
                 </span>
               ) : (
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-200/70 px-2.5 py-0.5 rounded-full">
+                <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-rose-700 bg-rose-50 border border-rose-200/70 px-2.5 py-0.5 rounded-full">
                   <ShieldAlert className="w-3 h-3" /> Desvio
                 </span>
               )}
@@ -294,7 +294,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
             {completedWithActualPrice.length > 0 ? (
               <div className="grid grid-cols-2 gap-3 font-mono tabular-nums">
                 <div className="bg-slate-50 rounded-xl p-3.5 border border-slate-100">
-                  <span className="text-slate-400 block text-[10px] uppercase font-bold tracking-wider font-sans">
+                  <span className="text-slate-500 block text-xs uppercase font-bold tracking-wider font-sans">
                     {savings >= 0 ? 'Poupança Total' : 'Desvio Total'}
                   </span>
                   <span
@@ -306,7 +306,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
                   </span>
                 </div>
                 <div className="bg-slate-50 rounded-xl p-3.5 border border-slate-100">
-                  <span className="text-slate-400 block text-[10px] uppercase font-bold tracking-wider font-sans">
+                  <span className="text-slate-500 block text-xs uppercase font-bold tracking-wider font-sans">
                     Taxa Relativa
                   </span>
                   <span
@@ -316,7 +316,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
                   >
                     {savingsPct.toFixed(2)}%
                   </span>
-                  <span className="text-slate-500 block text-[10px] mt-1 font-sans">
+                  <span className="text-slate-500 block text-xs mt-1 font-sans">
                     {completedWithActualPrice.length} contratos fechados
                   </span>
                 </div>
@@ -338,10 +338,10 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
         <div className="card-surface rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
           <div>
             <div className="flex items-center justify-between mb-4">
-              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider font-display">
+              <span className="text-xs font-bold text-slate-500 uppercase tracking-wider font-display">
                 Carteira de Investimento
               </span>
-              <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-indigo-700 bg-indigo-50 border border-indigo-200/70 px-2.5 py-0.5 rounded-full">
+              <span className="inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-indigo-700 bg-indigo-50 border border-indigo-200/70 px-2.5 py-0.5 rounded-full">
                 <Award className="w-3 h-3" /> {hasDurationData ? 'Prazos' : 'Diversificação'}
               </span>
             </div>
@@ -362,7 +362,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
                 <>
                   <div className="flex items-center justify-between font-mono tabular-nums">
                     <div>
-                      <span className="text-slate-400 block text-[10px] uppercase font-bold tracking-wider font-sans">
+                      <span className="text-slate-500 block text-xs uppercase font-bold tracking-wider font-sans">
                         Plurianuais
                       </span>
                       <span className="text-xl font-extrabold text-slate-900">
@@ -389,7 +389,7 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
                 <>
                   <div className="flex items-center justify-between font-mono tabular-nums">
                     <div className="min-w-0 pr-2">
-                      <span className="text-slate-400 block text-[10px] uppercase font-bold tracking-wider font-sans">
+                      <span className="text-slate-500 block text-xs uppercase font-bold tracking-wider font-sans">
                         Principal Área ({stats.areasAtivas}/10 ativas)
                       </span>
                       <span className="text-sm font-extrabold text-slate-900 truncate block mt-0.5 font-sans">
@@ -443,19 +443,19 @@ export const Recommendations: React.FC<RecommendationsProps> = ({
                   <div className="min-w-0 flex-1 space-y-1">
                     <div className="flex flex-wrap items-center gap-2">
                       <span
-                        className={`inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full border ${meta.lightBg} ${meta.textColor} ${meta.borderColor}`}
+                        className={`inline-flex items-center gap-1 text-xs font-bold px-2 py-0.5 rounded-full border ${meta.lightBg} ${meta.textColor} ${meta.borderColor}`}
                       >
                         <Layers className="w-2.5 h-2.5" />
                         {meta.shortLabel}
                       </span>
-                      <span className="text-[10px] text-slate-400 font-mono">
+                      <span className="text-xs text-slate-500 font-mono">
                         {c.dataCelebracao || c.dataPublicacao || '—'}
                       </span>
                     </div>
                     <p className="text-xs font-semibold text-slate-800 leading-snug line-clamp-1">
                       {c.objeto}
                     </p>
-                    <p className="text-[11px] text-slate-500 truncate">
+                    <p className="text-xs text-slate-500 truncate">
                       {c.adjudicataria.replace(/\(\d+\)/, '').trim()}
                     </p>
                   </div>

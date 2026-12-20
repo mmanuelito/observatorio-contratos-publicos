@@ -25,8 +25,6 @@ import {
   TrendingUp,
   PieChart as PieChartIcon,
   Building2,
-  Layers,
-  Filter,
   BarChart2,
 } from 'lucide-react';
 
@@ -146,10 +144,10 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
 
   return (
     <div className="space-y-6">
-      {/* Row 1: Monthly Evolution (8 cols) + Investment Areas Donut (4 cols) */}
+      {/* Row 1: Monthly Evolution (largura total) */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
         {/* 1. Monthly Evolution — explicit fixed height (NO flex-1!) to prevent collapse */}
-        <div className="lg:col-span-8 card-surface rounded-2xl p-5 sm:p-6 min-w-0">
+        <div className="lg:col-span-12 card-surface rounded-2xl p-5 sm:p-6 min-w-0">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
             <div>
               <h4 className="text-sm font-bold text-slate-900 flex items-center gap-2 font-display">
@@ -171,7 +169,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
               <button
                 type="button"
                 onClick={() => setMonthlyMetric('valor')}
-                className={`px-3 py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer ${
+                className={`px-3 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                   monthlyMetric === 'valor'
                     ? 'bg-white text-indigo-700 shadow-xs'
                     : 'text-slate-500 hover:text-slate-800'
@@ -182,7 +180,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
               <button
                 type="button"
                 onClick={() => setMonthlyMetric('count')}
-                className={`px-3 py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer ${
+                className={`px-3 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                   monthlyMetric === 'count'
                     ? 'bg-white text-indigo-700 shadow-xs'
                     : 'text-slate-500 hover:text-slate-800'
@@ -195,7 +193,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
 
           <div className="h-[300px] w-full">
             {stats.evolucaoMensal.length === 0 ? (
-              <div className="h-full flex items-center justify-center text-slate-400 text-sm">
+              <div className="h-full flex items-center justify-center text-slate-500 text-sm">
                 Sem datas registadas para apresentar a evolução mensal.
               </div>
             ) : monthlyMetric === 'valor' ? (
@@ -214,7 +212,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
                   <XAxis
                     dataKey="mes"
                     stroke="#94a3b8"
-                    fontSize={11}
+                    fontSize={12}
                     tickLine={false}
                     axisLine={false}
                     dy={6}
@@ -223,7 +221,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
                   />
                   <YAxis
                     stroke="#94a3b8"
-                    fontSize={11}
+                    fontSize={12}
                     tickLine={false}
                     axisLine={false}
                     tickFormatter={formatAxisEuro}
@@ -257,7 +255,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
                   <XAxis
                     dataKey="mes"
                     stroke="#94a3b8"
-                    fontSize={11}
+                    fontSize={12}
                     tickLine={false}
                     axisLine={false}
                     dy={6}
@@ -266,7 +264,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
                   />
                   <YAxis
                     stroke="#94a3b8"
-                    fontSize={11}
+                    fontSize={12}
                     tickLine={false}
                     axisLine={false}
                     allowDecimals={false}
@@ -291,91 +289,6 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
           </div>
         </div>
 
-        {/* 2. Top Investment Areas Donut */}
-        <div className="lg:col-span-4 card-surface rounded-2xl p-5 sm:p-6 min-w-0 flex flex-col justify-between">
-          <div>
-            <div className="flex items-start justify-between gap-2 mb-3">
-              <div>
-                <h4 className="text-sm font-bold text-slate-900 flex items-center gap-2 font-display">
-                  <span className="p-1.5 rounded-lg bg-amber-50 text-amber-600">
-                    <Layers className="w-4 h-4" />
-                  </span>
-                  Áreas de Investimento
-                </h4>
-                <p className="text-xs text-slate-500 mt-0.5">
-                  Distribuição global por setor
-                </p>
-              </div>
-              {onSelectArea && (
-                <span className="text-[10px] text-slate-400 flex items-center gap-1 shrink-0 pt-1">
-                  <Filter className="w-3 h-3" /> Clicável
-                </span>
-              )}
-            </div>
-
-            <div className="h-[190px] w-full flex items-center justify-center relative">
-              <ResponsiveContainer width="100%" height="100%">
-                <PieChart>
-                  <Pie
-                    data={areaData}
-                    cx="50%"
-                    cy="50%"
-                    innerRadius={56}
-                    outerRadius={78}
-                    paddingAngle={2.5}
-                    dataKey="valor"
-                    strokeWidth={0}
-                    onClick={(entry: any) =>
-                      onSelectArea?.((entry?.area ?? entry?.payload?.area) as AreaInvestimentoType)
-                    }
-                    style={{ cursor: onSelectArea ? 'pointer' : 'default' }}
-                  >
-                    {areaData.map((entry) => (
-                      <Cell key={entry.area} fill={entry.color} />
-                    ))}
-                  </Pie>
-                  <Tooltip content={<CustomTooltip />} />
-                </PieChart>
-              </ResponsiveContainer>
-
-              <div className="absolute flex flex-col items-center justify-center pointer-events-none text-center">
-                <span className="text-2xl font-extrabold text-slate-900 font-display tabular-nums leading-none">
-                  {areaData.length}
-                </span>
-                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mt-1">
-                  Áreas
-                </span>
-              </div>
-            </div>
-          </div>
-
-          <div className="space-y-1 mt-2">
-            {areaData.slice(0, 5).map((item) => (
-              <button
-                key={item.area}
-                type="button"
-                onClick={() => onSelectArea?.(item.area)}
-                className="w-full flex items-center justify-between gap-2 px-2 py-1.5 rounded-xl hover:bg-slate-50 transition-colors text-xs cursor-pointer text-left"
-              >
-                <div className="flex items-center gap-2 min-w-0">
-                  <span
-                    className="w-2.5 h-2.5 rounded-full shrink-0"
-                    style={{ backgroundColor: item.color }}
-                  />
-                  <span className="font-semibold text-slate-700 truncate">
-                    {item.shortLabel}
-                  </span>
-                  <span className="text-[10px] font-mono text-slate-400 shrink-0">
-                    ({item.count})
-                  </span>
-                </div>
-                <span className="font-mono font-bold text-slate-900 shrink-0 tabular-nums">
-                  {item.pct.toFixed(1)}%
-                </span>
-              </button>
-            ))}
-          </div>
-        </div>
       </div>
 
       {/* Row 2: Investment Ranking Bars (7 cols) + Procedures Donut (5 cols) */}
@@ -396,7 +309,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
           </div>
 
           {areaData.length === 0 ? (
-            <div className="h-[240px] flex items-center justify-center text-slate-400 text-sm">
+            <div className="h-[240px] flex items-center justify-center text-slate-500 text-sm">
               Sem dados classificados.
             </div>
           ) : (
@@ -421,12 +334,12 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
                         <span className="font-semibold text-slate-700 group-hover:text-indigo-700 transition-colors truncate">
                           {item.name}
                         </span>
-                        <span className="text-[10px] font-mono text-slate-400 shrink-0 hidden sm:inline">
+                        <span className="text-xs font-mono text-slate-500 shrink-0 hidden sm:inline">
                           {item.count} {item.count === 1 ? 'contrato' : 'contratos'}
                         </span>
                       </div>
                       <div className="flex items-baseline gap-2 shrink-0 font-mono tabular-nums">
-                        <span className="text-[10px] text-slate-400">
+                        <span className="text-xs text-slate-500">
                           {item.pct.toFixed(1)}%
                         </span>
                         <span className="font-bold text-slate-900">
@@ -495,7 +408,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
                 <span className="text-2xl font-extrabold text-slate-900 font-display tabular-nums leading-none">
                   {procedimentoData.length}
                 </span>
-                <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mt-1">
+                <span className="text-xs font-bold text-slate-500 uppercase tracking-wider mt-1">
                   Modalidades
                 </span>
               </div>
@@ -522,7 +435,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
                   </span>
                 </div>
                 <div className="flex items-center gap-2 shrink-0 font-mono tabular-nums">
-                  <span className="text-[10px] text-slate-400">
+                  <span className="text-xs text-slate-500">
                     {item.count}× · {item.pct.toFixed(0)}%
                   </span>
                   <span className="font-semibold text-slate-900">
@@ -551,7 +464,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
           </div>
 
           {stats.principaisAdjudicatarias.length === 0 ? (
-            <div className="h-[220px] flex items-center justify-center text-slate-400 text-sm">
+            <div className="h-[220px] flex items-center justify-center text-slate-500 text-sm">
               Sem fornecedores identificados.
             </div>
           ) : (
@@ -563,7 +476,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
                 return (
                   <div key={sup.nif || sup.nome} className="flex items-center gap-3">
                     <span
-                      className={`w-6 h-6 rounded-lg flex items-center justify-center text-[11px] font-bold font-mono shrink-0 ${
+                      className={`w-6 h-6 rounded-lg flex items-center justify-center text-xs font-bold font-mono shrink-0 ${
                         idx === 0
                           ? 'bg-indigo-600 text-white'
                           : idx === 1
@@ -585,13 +498,13 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
                             {sup.nome}
                           </span>
                           {sup.nif && (
-                            <span className="text-[10px] font-mono text-slate-400 hidden sm:inline shrink-0">
+                            <span className="text-xs font-mono text-slate-500 hidden sm:inline shrink-0">
                               {sup.nif}
                             </span>
                           )}
                         </div>
                         <div className="flex items-baseline gap-2 shrink-0 font-mono tabular-nums text-xs">
-                          <span className="text-[10px] text-slate-400">
+                          <span className="text-xs text-slate-500">
                             {sup.quantidade}× · {sharePct.toFixed(1)}%
                           </span>
                           <span className="font-bold text-slate-900">
@@ -642,13 +555,13 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
                   <XAxis
                     dataKey="faixa"
                     stroke="#64748b"
-                    fontSize={10}
+                    fontSize={12}
                     tickLine={false}
                     axisLine={false}
                   />
                   <YAxis
                     stroke="#94a3b8"
-                    fontSize={10}
+                    fontSize={12}
                     tickLine={false}
                     axisLine={false}
                     allowDecimals={false}
@@ -670,7 +583,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
 
           <div className="pt-3 border-t border-slate-100 grid grid-cols-2 gap-3 text-xs font-mono tabular-nums">
             <div className="bg-slate-50 rounded-xl p-2.5 border border-slate-100">
-              <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-slate-400 block">
+              <span className="text-xs font-sans font-bold uppercase tracking-wider text-slate-500 block">
                 Mediana
               </span>
               <span className="text-sm font-extrabold text-slate-900">
@@ -678,7 +591,7 @@ export const ExpenseCharts: React.FC<ExpenseChartsProps> = ({
               </span>
             </div>
             <div className="bg-slate-50 rounded-xl p-2.5 border border-slate-100">
-              <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-slate-400 block">
+              <span className="text-xs font-sans font-bold uppercase tracking-wider text-slate-500 block">
                 Média
               </span>
               <span className="text-sm font-extrabold text-indigo-700">

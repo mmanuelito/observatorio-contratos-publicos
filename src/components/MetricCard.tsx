@@ -98,12 +98,12 @@ export const MetricCard: React.FC<MetricCardProps> = ({
 
       <div className="flex items-start justify-between gap-3">
         <div className="space-y-1 min-w-0">
-          <p className="text-[11px] font-bold text-slate-500 uppercase tracking-wider font-display">
+          <p className="text-xs font-bold text-slate-500 uppercase tracking-wider font-display">
             {title}
           </p>
           {badge && (
             <span
-              className={`inline-flex items-center text-[10px] font-semibold px-2 py-0.5 rounded-full font-mono ${s.badgeBg} ${s.badgeText}`}
+              className={`inline-flex items-center text-xs font-semibold px-2 py-0.5 rounded-full font-mono ${s.badgeBg} ${s.badgeText}`}
             >
               {badge}
             </span>
@@ -139,7 +139,7 @@ export const MetricCard: React.FC<MetricCardProps> = ({
               />
             </div>
             {progress.label && (
-              <p className="text-[10px] text-slate-400 font-medium mt-1.5 flex justify-between font-mono tabular-nums">
+              <p className="text-xs text-slate-500 font-medium mt-1.5 flex justify-between font-mono tabular-nums">
                 <span>{progress.label}</span>
                 <span className="font-semibold text-slate-600">
                   {clampedPct.toFixed(0)}%

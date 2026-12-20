@@ -47,8 +47,12 @@ Identifica o município/distrito português mais próximo das coordenadas fornec
 ### `GET /api/entity/{nif}`
 Devolve metadados básicos (nome, categoria, localidade/morada pública) associados ao NIF de 9 dígitos.
 
-### `GET /api/base-gov?nif={nif}&year={YYYY}&maxPages={1..8}`
-Obtém os contratos da entidade para o ano indicado (por omissão até 5 páginas = 500 contratos mais recentes por ano). Devolve `entity`, `year`, `totalRemote`, `returnedCount`, `isTruncated` e `contracts`.
+### `GET /api/base-gov?nif={nif}&year={YYYY}&page={N}&maxPages={1..8}`
+Obtém um bloco de contratos da entidade para o ano indicado, dos mais recentes para os mais antigos (100 contratos por página; por omissão 5 páginas por bloco a partir de `page=1`). Devolve `entity`, `year`, `totalRemote`, `returnedCount`, `page`, `totalPages`, `nextPage`, `isTruncated` e `contracts`. Enquanto `nextPage` não for `null`, repita o pedido com `page={nextPage}` para obter o ano completo; totais calculados antes disso são parciais.
+
+## Endereços partilháveis
+
+Cada entidade tem um endereço próprio na aplicação: `https://observatorio-contratos-publicos.vercel.app/entidade/{NIF}` abre o dashboard dessa entidade no ano corrente. O parâmetro opcional `?anos=2026,2025` indica os anos a carregar. `/?q={texto}` abre o ecrã inicial com a pesquisa preenchida.
 
 ### `GET /api/base-gov/contract/{id}`
 Consulta em tempo real a ficha oficial detalhada de um contrato no Portal BASE (CPVs, preço base, concorrentes, convidados, lotes, prazo de execução, fundamentação legal, indicadores ecológico/PME).

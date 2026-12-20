@@ -334,7 +334,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
 
         <div className="flex flex-wrap items-center gap-3">
           <div className="text-right font-mono tabular-nums">
-            <span className="text-[10px] text-slate-400 uppercase font-display font-bold tracking-wider block">
+            <span className="text-xs text-slate-500 uppercase font-display font-bold tracking-wider block">
               {totalItems} {totalItems === 1 ? 'contrato' : 'contratos'}
             </span>
             <span className="text-sm font-bold text-slate-900">
@@ -357,7 +357,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
       {/* Balanced 4-col Filter Bar (zero orphaned inputs!) */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3">
         <div className="sm:col-span-2 lg:col-span-5 relative font-sans">
-          <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
+          <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-500" />
           <input
             type="text"
             placeholder="Pesquisar objeto, adjudicatária, NIF, local..."
@@ -424,13 +424,13 @@ export const ContractTable: React.FC<ContractTableProps> = ({
       </div>
 
       {/* Responsive Table */}
-      <p className="sm:hidden text-[10px] text-slate-400 -mb-2 flex items-center gap-1">
+      <p className="sm:hidden text-xs text-slate-500 -mb-2 flex items-center gap-1">
         <span>← Deslize horizontalmente para ver todas as colunas →</span>
       </p>
       <div className="overflow-x-auto rounded-xl border border-slate-200/80 -mx-1 sm:mx-0">
         <table className="w-full table-fixed min-w-[780px] text-left border-collapse font-sans text-xs">
           <thead>
-            <tr className="bg-slate-50/90 border-b border-slate-200/80 text-slate-500 font-bold uppercase tracking-wider select-none text-[10px]">
+            <tr className="bg-slate-50/90 border-b border-slate-200/80 text-slate-500 font-bold uppercase tracking-wider select-none text-xs">
               <th
                 className="w-[38%] px-3.5 py-3 cursor-pointer hover:bg-slate-100/70 transition-colors"
                 onClick={() => handleSort('objeto')}
@@ -477,7 +477,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
           <tbody className="divide-y divide-slate-100 text-slate-700 bg-white">
             {paginatedContracts.length === 0 ? (
               <tr>
-                <td colSpan={6} className="p-10 text-center text-slate-400">
+                <td colSpan={6} className="p-10 text-center text-slate-500">
                   Nenhum contrato corresponde aos critérios selecionados.
                 </td>
               </tr>
@@ -499,7 +499,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                       >
                         {c.objeto}
                       </div>
-                      <div className="flex items-center gap-1.5 mt-1 text-[10px] text-slate-400 min-w-0">
+                      <div className="flex items-center gap-1.5 mt-1 text-xs text-slate-500 min-w-0">
                         <span className="truncate">{c.procedimento}</span>
                         {c.cpv && (
                           <>
@@ -518,7 +518,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                         {c.adjudicataria.replace(/\(\d+\)/, '').trim() || '—'}
                       </div>
                       {nif && (
-                        <span className="text-[10px] text-slate-400 font-mono block mt-0.5">
+                        <span className="text-xs text-slate-500 font-mono block mt-0.5">
                           NIF {nif}
                         </span>
                       )}
@@ -530,13 +530,13 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                       </span>
                     </td>
 
-                    <td className="px-2.5 py-3 text-center text-slate-500 font-mono tabular-nums text-[11px]">
+                    <td className="px-2.5 py-3 text-center text-slate-500 font-mono tabular-nums text-xs">
                       {c.dataCelebracao || c.dataPublicacao || '—'}
                     </td>
 
                     <td className="px-2 py-3 text-center">
                       <span
-                        className={`inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full border max-w-full truncate ${meta.lightBg} ${meta.textColor} ${meta.borderColor}`}
+                        className={`inline-flex items-center gap-1 text-xs font-bold px-2 py-0.5 rounded-full border max-w-full truncate ${meta.lightBg} ${meta.textColor} ${meta.borderColor}`}
                         title={c.areaDespesa}
                       >
                         <span
@@ -587,7 +587,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
               <option value={50}>50</option>
               <option value={100}>100</option>
             </select>
-            <span className="text-slate-400 ml-1 tabular-nums">
+            <span className="text-slate-500 ml-1 tabular-nums">
               {(currentPage - 1) * pageSize + 1}–
               {Math.min(currentPage * pageSize, totalItems)} de {totalItems}
             </span>
@@ -603,7 +603,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
               >
                 <ChevronLeft className="w-4 h-4" />
               </button>
-              <span className="px-3 py-1 rounded-lg bg-slate-50 font-mono text-[11px] font-semibold text-slate-700 tabular-nums">
+              <span className="px-3 py-1 rounded-lg bg-slate-50 font-mono text-xs font-semibold text-slate-700 tabular-nums">
                 {currentPage} / {totalPages}
               </span>
               <button
@@ -635,20 +635,20 @@ export const ContractTable: React.FC<ContractTableProps> = ({
               <div className="p-5 sm:p-6 bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950 text-white flex justify-between items-start gap-4 shrink-0">
                 <div className="space-y-2 pr-2 min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-white/10 text-indigo-200 font-mono">
+                    <span className="text-xs uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-white/10 text-indigo-200 font-mono">
                       ID {merged.id}
                     </span>
-                    <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-white/10 text-slate-200">
+                    <span className="text-xs uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-white/10 text-slate-200">
                       {merged.procedimento}
                     </span>
                     <span
-                      className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full text-white"
+                      className="text-xs uppercase font-bold tracking-wider px-2 py-0.5 rounded-full text-white"
                       style={{ backgroundColor: AREA_META[merged.areaDespesa].color }}
                     >
                       {AREA_META[merged.areaDespesa].shortLabel}
                     </span>
                     {detailData?.isEcological && (
-                      <span className="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
+                      <span className="inline-flex items-center gap-1 text-xs font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
                         <Leaf className="w-3 h-3" /> Ecológico
                       </span>
                     )}
@@ -670,7 +670,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
               {/* Body */}
               <div className="p-5 sm:p-6 overflow-y-auto space-y-5 font-sans text-xs text-slate-600">
                 {isLoadingDetail && (
-                  <div className="flex items-center gap-2 text-[11px] text-indigo-700 bg-indigo-50 border border-indigo-100 rounded-xl px-3.5 py-2">
+                  <div className="flex items-center gap-2 text-xs text-indigo-700 bg-indigo-50 border border-indigo-100 rounded-xl px-3.5 py-2">
                     <Loader2 className="w-3.5 h-3.5 animate-spin" />
                     <span>A carregar detalhe oficial do Portal BASE (CPV, preço base, concorrentes)…</span>
                   </div>
@@ -679,14 +679,14 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                 {/* Key Financial Row */}
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
                   <div className="bg-slate-50 rounded-xl p-4 border border-slate-200/80">
-                    <span className="text-[10px] uppercase text-slate-400 font-bold block tracking-wider">
+                    <span className="text-xs uppercase text-slate-500 font-bold block tracking-wider">
                       Preço Contratual
                     </span>
                     <span className="text-lg font-extrabold text-slate-900 font-mono tabular-nums block mt-1">
                       {formatEuro(merged.precoContratual, 2)}
                     </span>
                     {detailData?.precoBase != null && detailData.precoBase > 0 && (
-                      <span className="text-[10px] text-slate-500 font-mono block mt-1">
+                      <span className="text-xs text-slate-500 font-mono block mt-1">
                         Base: {formatEuro(detailData.precoBase, 2)}
                         {detailData.precoBase > merged.precoContratual && (
                           <strong className="text-emerald-600 ml-1">
@@ -704,7 +704,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                   </div>
 
                   <div className="bg-slate-50 rounded-xl p-4 border border-slate-200/80">
-                    <span className="text-[10px] uppercase text-slate-400 font-bold block tracking-wider">
+                    <span className="text-xs uppercase text-slate-500 font-bold block tracking-wider">
                       Preço Total Efetivo
                     </span>
                     <span
@@ -713,7 +713,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                           ? merged.precoEfetivo <= merged.precoContratual
                             ? 'text-emerald-600'
                             : 'text-rose-600'
-                          : 'text-slate-400'
+                          : 'text-slate-500'
                       }`}
                     >
                       {merged.precoEfetivo > 0
@@ -723,14 +723,14 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                   </div>
 
                   <div className="bg-slate-50 rounded-xl p-4 border border-slate-200/80">
-                    <span className="text-[10px] uppercase text-slate-400 font-bold block tracking-wider">
+                    <span className="text-xs uppercase text-slate-500 font-bold block tracking-wider">
                       Prazo de Execução
                     </span>
                     <span className="text-base font-bold text-slate-800 block mt-1 font-mono">
                       {merged.prazoExecucao || 'Não especificado'}
                     </span>
                     {detailData && (detailData.competitorsCount || detailData.invitedCount) ? (
-                      <span className="text-[10px] text-slate-500 inline-flex items-center gap-1 mt-1">
+                      <span className="text-xs text-slate-500 inline-flex items-center gap-1 mt-1">
                         <Users className="w-3 h-3" />
                         {detailData.competitorsCount || 0} concorrentes
                         {detailData.invitedCount ? ` · ${detailData.invitedCount} convidados` : ''}
@@ -742,7 +742,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                 {/* Metadata Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4">
                   <div>
-                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
+                    <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block">
                       Entidade Adjudicante
                     </span>
                     <p className="text-slate-800 font-semibold mt-1">
@@ -751,35 +751,35 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                   </div>
 
                   <div>
-                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
+                    <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block">
                       Entidade Adjudicatária
                     </span>
                     <p className="text-slate-800 font-semibold mt-1">
                       {merged.adjudicataria || '—'}
                     </p>
                     {detailData?.isSmeAwarded && (
-                      <span className="inline-block mt-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700">
+                      <span className="inline-block mt-1 text-xs font-semibold px-2 py-0.5 rounded-full bg-teal-50 text-teal-700">
                         Adjudicado a PME
                       </span>
                     )}
                   </div>
 
                   <div className="border-t border-slate-100 pt-3">
-                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
+                    <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block">
                       CPV Oficial
                     </span>
                     <p className="text-slate-900 font-mono font-bold mt-1">
                       {merged.cpv || 'Não disponível'}
                     </p>
                     {merged.cpvDesignacao && (
-                      <p className="text-slate-500 mt-0.5 text-[11px]">
+                      <p className="text-slate-500 mt-0.5 text-xs">
                         {merged.cpvDesignacao}
                       </p>
                     )}
                   </div>
 
                   <div className="border-t border-slate-100 pt-3">
-                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
+                    <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block">
                       Local de Execução
                     </span>
                     <p className="text-slate-800 mt-1 flex items-center gap-1.5">
@@ -787,14 +787,14 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                       <span>{merged.localExecucao || 'Não especificado'}</span>
                     </p>
                     {detailData?.nuts && detailData.nuts.length > 0 && (
-                      <p className="text-[10px] text-slate-400 font-mono mt-0.5">
+                      <p className="text-xs text-slate-500 font-mono mt-0.5">
                         NUTS: {detailData.nuts.join(' · ')}
                       </p>
                     )}
                   </div>
 
                   <div className="border-t border-slate-100 pt-3">
-                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
+                    <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block">
                       Área de Investimento & Natureza
                     </span>
                     <p
@@ -805,25 +805,25 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                       {merged.areaDespesa}
                     </p>
                     {merged.tipoContrato && (
-                      <p className="text-slate-500 text-[11px] mt-0.5">
+                      <p className="text-slate-500 text-xs mt-0.5">
                         {merged.tipoContrato}
                       </p>
                     )}
                   </div>
 
                   <div className="border-t border-slate-100 pt-3">
-                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
+                    <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block">
                       Datas Administrativas
                     </span>
-                    <div className="grid grid-cols-2 gap-3 mt-1 font-mono text-[11px] text-slate-800">
+                    <div className="grid grid-cols-2 gap-3 mt-1 font-mono text-xs text-slate-800">
                       <div>
-                        <span className="text-slate-400 text-[9px] uppercase block font-sans">
+                        <span className="text-slate-500 text-xs uppercase block font-sans">
                           Celebração
                         </span>
                         {merged.dataCelebracao || '—'}
                       </div>
                       <div>
-                        <span className="text-slate-400 text-[9px] uppercase block font-sans">
+                        <span className="text-slate-500 text-xs uppercase block font-sans">
                           Publicação
                         </span>
                         {merged.dataPublicacao || '—'}
@@ -832,7 +832,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                   </div>
 
                   <div className="border-t border-slate-100 pt-3 md:col-span-2">
-                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
+                    <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block">
                       Fundamentação Legal (CCP)
                     </span>
                     <p className="text-slate-700 mt-1.5 leading-relaxed bg-slate-50 p-3 rounded-xl border border-slate-200/70">
@@ -843,12 +843,12 @@ export const ContractTable: React.FC<ContractTableProps> = ({
 
                   {(merged.causaExtincao || merged.dataFecho) && (
                     <div className="border-t border-slate-100 pt-3 md:col-span-2">
-                      <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
+                      <span className="text-xs font-bold text-slate-500 uppercase tracking-wider block">
                         Informação de Fecho
                       </span>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-1.5 bg-emerald-50/60 border border-emerald-200/60 rounded-xl p-3">
                         <div>
-                          <span className="text-emerald-700/70 text-[9px] uppercase font-bold block">
+                          <span className="text-emerald-700/70 text-xs uppercase font-bold block">
                             Data de Fecho
                           </span>
                           <span className="font-mono text-emerald-900 font-semibold">
@@ -856,7 +856,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
                           </span>
                         </div>
                         <div>
-                          <span className="text-emerald-700/70 text-[9px] uppercase font-bold block">
+                          <span className="text-emerald-700/70 text-xs uppercase font-bold block">
                             Causa de Extinção
                           </span>
                           <span className="text-emerald-900 font-medium">
@@ -871,7 +871,7 @@ export const ContractTable: React.FC<ContractTableProps> = ({
 
               {/* Footer */}
               <div className="px-6 py-4 bg-slate-50 border-t border-slate-200/80 flex justify-between items-center shrink-0">
-                <span className="text-[11px] text-slate-400">
+                <span className="text-xs text-slate-500">
                   {detailData
                     ? 'Detalhe enriquecido em tempo real via Portal BASE'
                     : 'Dados normalizados a partir do Portal BASE'}

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import React, { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import {
   parseContractsCsv,
   calculateDashboardStats,
@@ -28,6 +28,13 @@ import { ExpenseCharts } from './components/ExpenseCharts';
 import { InvestmentAreaView } from './components/InvestmentAreaView';
 import { Recommendations } from './components/Recommendations';
 import { ContractTable } from './components/ContractTable';
+import {
+  EntityRoute,
+  parseEntityRoute,
+  buildEntityPath,
+  readSearchQuery,
+  currentPath,
+} from './utils/routing';
 
 import {
   Upload,
@@ -56,22 +63,21 @@ type ActiveTab = 'geral' | 'areas' | 'compliance' | 'tabela';
 const RECENT_STORAGE_KEY = 'observatorio_contratos_recent_entities_v1';
 const CURRENT_YEAR = new Date().getFullYear();
 
-const QUICK_PICKS: Array<{
-  nif: string;
-  label: string;
-  category: EntitySearchResult['category'];
-  name: string;
-  district?: string;
-}> = [
-  { nif: '500051070', label: 'CM Lisboa', name: 'Município de Lisboa', category: 'Município', district: 'Lisboa' },
-  { nif: '506901173', label: 'CM Braga', name: 'Município de Braga', category: 'Município', district: 'Braga' },
-  { nif: '506415082', label: 'CM Coimbra', name: 'Município de Coimbra', category: 'Município', district: 'Coimbra' },
-  { nif: '504828576', label: 'CM Évora', name: 'Município de Évora', category: 'Município', district: 'Évora' },
-  { nif: '508481287', label: 'ULS Santa Maria', name: 'Unidade Local de Saúde de Santa Maria, EPE', category: 'Saúde', district: 'Lisboa' },
-  { nif: '501617582', label: 'Univ. Coimbra', name: 'Universidade de Coimbra', category: 'Educação', district: 'Coimbra' },
-  { nif: '503933813', label: 'Infraestruturas PT', name: 'Infraestruturas de Portugal, SA', category: 'Empresa Pública' },
-  { nif: '501294104', label: 'CM Setúbal', name: 'Município de Setúbal', category: 'Município', district: 'Setúbal' },
-];
+// Carregamento progressivo: cada pedido traz um bloco de páginas (100 contratos/página)
+const PAGES_PER_CHUNK = 5;
+// Até 5 000 contratos por ano chegam sozinhos; acima disso o utilizador decide continuar
+const MAX_AUTO_PAGES = 50;
+
+async function fetchContractsChunk(nif: string, year: number, page: number) {
+  const res = await fetch(
+    `/api/base-gov?nif=${encodeURIComponent(nif)}&year=${year}&page=${page}&maxPages=${PAGES_PER_CHUNK}`
+  );
+  const payload = await res.json().catch(() => null);
+  if (!res.ok) {
+    throw new Error(payload?.details || payload?.error || `Erro HTTP ${res.status}`);
+  }
+  return payload;
+}
 
 export default function App() {
   // Active entity (null by default -> shows LandingScreen!)
@@ -81,6 +87,13 @@ export default function App() {
   const [isLoadingEntity, setIsLoadingEntity] = useState(false);
   const [selectedYearFilter, setSelectedYearFilter] = useState<string>('Todos');
   const [emptyYearNotice, setEmptyYearNotice] = useState<{ year: number; nif: string } | null>(null);
+
+  // Muda sempre que a entidade ativa muda: cancela carregamentos em segundo plano da anterior
+  const sessionRef = useRef(0);
+  const removedYearsRef = useRef(new Set<number>());
+  // Anos pedidos no endereço (?anos=) que ainda não começaram a carregar
+  const [pendingRouteYears, setPendingRouteYears] = useState<number[]>([]);
+  const [initialQuery] = useState(() => readSearchQuery(window.location));
 
   // Featured & Geolocation state
   const [featuredEntities, setFeaturedEntities] = useState<EntitySearchResult[]>([]);
@@ -131,9 +144,13 @@ export default function App() {
     setEndDate('');
   };
 
-  const goHome = () => {
+  const resetToHome = useCallback(() => {
+    sessionRef.current += 1;
     setActiveEntity(null);
     setLoadedYears({});
+    setLoadingYears([]);
+    setPendingRouteYears([]);
+    setIsLoadingEntity(false);
     setIsCsvMode(false);
     setCsvContracts([]);
     setEmptyYearNotice(null);
@@ -143,6 +160,11 @@ export default function App() {
     setDataSourceLabel('API Aberta · Portal BASE');
     resetSegmentFilters();
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
+  const goHome = () => {
+    if (currentPath() !== '/') window.history.pushState(null, '', '/');
+    resetToHome();
   };
 
   const pushRecent = useCallback((entity: EntitySearchResult) => {
@@ -162,6 +184,13 @@ export default function App() {
       'Pesquise e analise contratos públicos de qualquer entidade em Portugal (Municípios, Hospitais/ULS, Universidades, Freguesias e Empresas Públicas) por nome ou NIF.';
     const metaDesc = document.querySelector('meta[name="description"]');
 
+    // Cada entidade tem o seu endereço canónico (sem o parâmetro de anos)
+    const hasEntityUrl = Boolean(activeEntity && /^\d{9}$/.test(activeEntity.nif) && !isCsvMode);
+    const canonicalUrl =
+      window.location.origin + (hasEntityUrl ? `/entidade/${activeEntity!.nif}` : '/');
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', canonicalUrl);
+    document.querySelector('meta[property="og:url"]')?.setAttribute('content', canonicalUrl);
+
     if (activeEntity?.name) {
       document.title = `${activeEntity.name} — Contratos Públicos | Observatório`;
       if (metaDesc) {
@@ -176,7 +205,7 @@ export default function App() {
       document.title = defaultTitle;
       if (metaDesc) metaDesc.setAttribute('content', defaultDesc);
     }
-  }, [activeEntity]);
+  }, [activeEntity, isCsvMode]);
 
   // Load balanced national featured entities for the start screen
   useEffect(() => {
@@ -230,13 +259,74 @@ export default function App() {
   }, []);
 
   // Gently request geolocation once on initial landing so users who allow it immediately see their region
+  // (não quando se chega por um link direto para uma entidade)
   useEffect(() => {
     if (typeof navigator === 'undefined' || !('geolocation' in navigator)) {
       return;
     }
+    if (parseEntityRoute(window.location, CURRENT_YEAR)) return;
     requestLocation();
   }, [requestLocation]);
 
+  // Vai buscar os blocos seguintes de um ano até estar completo (ou até ao limite automático).
+  // Devolve sem erro se a entidade mudar ou o ano for removido entretanto.
+  const continueYearPages = useCallback(
+    async (nif: string, year: number, startPage: number | null, session: number) => {
+      const isStale = () =>
+        session !== sessionRef.current || removedYearsRef.current.has(year);
+      let nextPage = startPage;
+      let pagesThisRun = 0;
+
+      try {
+        while (nextPage !== null && pagesThisRun < MAX_AUTO_PAGES) {
+          const payload = await fetchContractsChunk(nif, year, nextPage);
+          if (isStale()) return;
+
+          const pageOffset = (nextPage - 1) * 100;
+          const adapted: PublicContract[] = (payload?.contracts || []).map(
+            (c: any, idx: number) => adaptBaseApiContractToPublicContract(c, pageOffset + idx)
+          );
+          const upcoming: number | null =
+            typeof payload?.nextPage === 'number' ? payload.nextPage : null;
+
+          setLoadedYears((prev) => {
+            const bucket = prev[year];
+            if (!bucket) return prev;
+            const seen = new Set(bucket.contracts.map((c) => c.id));
+            const merged = bucket.contracts.concat(adapted.filter((c) => !seen.has(c.id)));
+            return {
+              ...prev,
+              [year]: {
+                ...bucket,
+                contracts: merged,
+                totalRemote: Number(payload?.totalRemote ?? bucket.totalRemote),
+                nextPage: upcoming,
+                isTruncated: upcoming !== null,
+                loadedAt: new Date().toISOString(),
+              },
+            };
+          });
+
+          nextPage = upcoming;
+          pagesThisRun += PAGES_PER_CHUNK;
+        }
+      } catch (err: any) {
+        if (isStale()) return;
+        setErrorBanner(
+          `Não foi possível carregar todos os contratos de ${year}, por isso os totais desse ano são parciais. Detalhe: ${
+            err?.message || 'erro de rede'
+          }`
+        );
+      } finally {
+        if (session === sessionRef.current) {
+          setLoadingYears((prev) => prev.filter((y) => y !== year));
+        }
+      }
+    },
+    []
+  );
+
+  // Carrega o primeiro bloco de um ano (mostra logo o dashboard) e deixa o resto a chegar em segundo plano.
   const fetchEntityYear = useCallback(
     async (
       nif: string,
@@ -245,11 +335,14 @@ export default function App() {
       hint?: Partial<EntitySearchResult>
     ) => {
       if (mode === 'replace') {
+        sessionRef.current += 1;
         setIsLoadingEntity(true);
         setErrorBanner(null);
         setEmptyYearNotice(null);
         setIsCsvMode(false);
         setCsvContracts([]);
+        setLoadedYears({});
+        setLoadingYears([]);
         resetSegmentFilters();
         setSelectedYearFilter('Todos');
         setActiveTab('geral');
@@ -261,23 +354,19 @@ export default function App() {
           district: hint?.district || null,
         });
       }
+      const session = sessionRef.current;
+      removedYearsRef.current.delete(year);
       setLoadingYears((prev) => (prev.includes(year) ? prev : [...prev, year]));
 
+      let nextPage: number | null = null;
       try {
-        const res = await fetch(
-          `/api/base-gov?nif=${encodeURIComponent(nif)}&year=${year}&maxPages=5`
-        );
-        const payload = await res.json().catch(() => null);
-
-        if (!res.ok) {
-          throw new Error(
-            payload?.details || payload?.error || `Erro HTTP ${res.status}`
-          );
-        }
+        const payload = await fetchContractsChunk(nif, year, 1);
+        if (session !== sessionRef.current) return;
 
         const adapted: PublicContract[] = (payload?.contracts || []).map(
           (c: any, idx: number) => adaptBaseApiContractToPublicContract(c, idx)
         );
+        nextPage = typeof payload?.nextPage === 'number' ? payload.nextPage : null;
 
         const resolvedEntity: ActiveEntity = {
           nif,
@@ -293,12 +382,15 @@ export default function App() {
           year,
           contracts: adapted,
           totalRemote: Number(payload?.totalRemote ?? adapted.length),
-          isTruncated: Boolean(payload?.isTruncated),
+          isTruncated: nextPage !== null,
+          nextPage,
           maxContracts: Number(payload?.maxContracts ?? 500),
           loadedAt: new Date().toISOString(),
         };
 
-        setActiveEntity(resolvedEntity);
+        setActiveEntity((cur) =>
+          cur && cur.nif === nif ? { ...cur, ...resolvedEntity } : resolvedEntity
+        );
         setDataSourceLabel(`API Aberta · ${year}`);
 
         if (mode === 'replace') {
@@ -348,27 +440,110 @@ export default function App() {
           setEmptyYearNotice(null);
         }
       } catch (err: any) {
+        if (session !== sessionRef.current) return;
         setErrorBanner(
           err?.message || 'Não foi possível obter os contratos desta entidade.'
         );
       } finally {
-        setLoadingYears((prev) => prev.filter((y) => y !== year));
-        if (mode === 'replace') setIsLoadingEntity(false);
+        if (session === sessionRef.current) {
+          if (mode === 'replace') setIsLoadingEntity(false);
+          if (nextPage === null) {
+            setLoadingYears((prev) => prev.filter((y) => y !== year));
+          }
+        }
+      }
+
+      // O dashboard já está visível: o resto do ano chega em segundo plano
+      if (nextPage !== null && session === sessionRef.current) {
+        void continueYearPages(nif, year, nextPage, session);
       }
     },
-    [pushRecent]
+    [pushRecent, continueYearPages]
+  );
+
+  // Abre uma entidade com os anos indicados (seleção, link direto ou botão retroceder)
+  const openRoute = useCallback(
+    async (route: EntityRoute, hint?: Partial<EntitySearchResult>) => {
+      const [firstYear, ...otherYears] = route.years;
+      setPendingRouteYears(otherYears);
+      const firstLoad = fetchEntityYear(route.nif, firstYear, 'replace', hint);
+      const session = sessionRef.current;
+      await firstLoad;
+
+      for (const year of otherYears) {
+        if (session !== sessionRef.current) return;
+        setPendingRouteYears((prev) => prev.filter((y) => y !== year));
+        await fetchEntityYear(route.nif, year, 'merge', hint);
+      }
+    },
+    [fetchEntityYear]
   );
 
   const handleSelectEntity = (entity: EntitySearchResult) => {
-    fetchEntityYear(entity.nif, CURRENT_YEAR, 'replace', entity);
+    const path = buildEntityPath(entity.nif, [CURRENT_YEAR], CURRENT_YEAR);
+    if (currentPath() !== path) window.history.pushState(null, '', path);
+    openRoute({ nif: entity.nif, years: [CURRENT_YEAR] }, entity);
   };
+
+  // Link direto ao abrir a página + botões retroceder/avançar do navegador
+  useEffect(() => {
+    const syncFromLocation = () => {
+      const route = parseEntityRoute(window.location, CURRENT_YEAR);
+      if (route) {
+        openRoute(route);
+      } else {
+        resetToHome();
+      }
+    };
+
+    const initialRoute = parseEntityRoute(window.location, CURRENT_YEAR);
+    if (initialRoute) {
+      openRoute(initialRoute);
+    } else if (window.location.pathname !== '/') {
+      // Endereço desconhecido: volta ao ecrã inicial
+      window.history.replaceState(null, '', '/');
+    }
+
+    window.addEventListener('popstate', syncFromLocation);
+    return () => window.removeEventListener('popstate', syncFromLocation);
+  }, [openRoute, resetToHome]);
+
+  // Mantém o endereço alinhado com os anos carregados (sem criar entradas no histórico)
+  useEffect(() => {
+    if (isCsvMode) {
+      if (window.location.pathname !== '/') window.history.replaceState(null, '', '/');
+      return;
+    }
+    const nif = activeEntity?.nif;
+    if (!nif || !/^\d{9}$/.test(nif)) return;
+
+    const years = [
+      ...Object.keys(loadedYears).map(Number),
+      ...loadingYears,
+      ...pendingRouteYears,
+    ];
+    const desired = buildEntityPath(nif, years, CURRENT_YEAR);
+    if (currentPath() !== desired) window.history.replaceState(null, '', desired);
+  }, [activeEntity?.nif, loadedYears, loadingYears, pendingRouteYears, isCsvMode]);
 
   const handleLoadYear = (year: number) => {
     if (!activeEntity) return;
     fetchEntityYear(activeEntity.nif, year, 'merge', activeEntity);
   };
 
+  // Retoma um ano que ficou incompleto (limite automático atingido ou falha a meio)
+  const handleContinueYear = (year: number) => {
+    const bucket = loadedYears[year];
+    if (!activeEntity || !bucket || bucket.nextPage === null) return;
+    if (loadingYears.includes(year)) return;
+    setErrorBanner(null);
+    setLoadingYears((prev) => [...prev, year]);
+    void continueYearPages(activeEntity.nif, year, bucket.nextPage, sessionRef.current);
+  };
+
   const handleRemoveYear = (year: number) => {
+    removedYearsRef.current.add(year);
+    setLoadingYears((prev) => prev.filter((y) => y !== year));
     setLoadedYears((prev) => {
       const next = { ...prev };
       delete next[year];
@@ -425,6 +600,11 @@ export default function App() {
         const topAdj = Object.entries(counts).sort((a, b) => b[1] - a[1])[0]?.[0] || file.name;
         const nifMatch = topAdj.match(/\((\d{9})\)/);
 
+        sessionRef.current += 1;
+        setLoadedYears({});
+        setLoadingYears([]);
+        setPendingRouteYears([]);
+        setIsLoadingEntity(false);
         setIsCsvMode(true);
         setCsvContracts(parsed);
         setActiveEntity({
@@ -534,6 +714,19 @@ export default function App() {
     [rawContracts]
   );
 
+  // Quantos contratos dos anos visíveis já estão carregados face ao total registado
+  const coverage = useMemo(() => {
+    if (isCsvMode) return { loaded: 0, total: 0, isPartial: false };
+    const buckets = (Object.values(loadedYears) as LoadedYearBucket[]).filter(
+      (b) => selectedYearFilter === 'Todos' || String(b.year) === selectedYearFilter
+    );
+    return {
+      loaded: buckets.reduce((sum, b) => sum + b.contracts.length, 0),
+      total: buckets.reduce((sum, b) => sum + Math.max(b.totalRemote, b.contracts.length), 0),
+      isPartial: buckets.some((b) => b.isTruncated),
+    };
+  }, [isCsvMode, loadedYears, selectedYearFilter]);
+
   const stats = useMemo<DashboardStats | null>(() => {
     if (contracts.length === 0) return null;
     return calculateDashboardStats(contracts);
@@ -578,7 +771,7 @@ export default function App() {
     <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col overflow-x-clip selection:bg-indigo-100 selection:text-indigo-900">
       {/* 1. Sticky Glass Header */}
       <header className="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-2 sm:gap-3">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3 grid grid-cols-[minmax(0,1fr)_auto] lg:grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-x-2 sm:gap-x-3 gap-y-2.5">
           <button
             type="button"
             onClick={goHome}
@@ -594,10 +787,10 @@ export default function App() {
             </div>
             <div className="min-w-0">
               <div className="flex items-center gap-2">
-                <span className="text-[9px] sm:text-[10px] font-bold text-indigo-700 bg-indigo-50 border border-indigo-200/60 px-1.5 sm:px-2 py-0.5 rounded-full uppercase tracking-wider font-mono shrink-0">
+                <span className="text-xs font-bold text-indigo-700 bg-indigo-50 border border-indigo-200/60 px-1.5 sm:px-2 py-0.5 rounded-full uppercase tracking-wider font-mono shrink-0">
                   Portal BASE
                 </span>
-                <span className="text-[11px] text-slate-400 font-medium hidden md:inline truncate">
+                <span className="text-xs text-slate-500 font-medium hidden md:inline truncate">
                   {dataSourceLabel}
                 </span>
               </div>
@@ -606,6 +799,25 @@ export default function App() {
               </h1>
             </div>
           </button>
+
+          {/* Pesquisa sempre à mão depois de escolher uma entidade (2.ª linha em ecrãs pequenos) */}
+          <div
+            className={
+              activeEntity
+                ? 'order-last lg:order-none col-span-2 lg:col-span-1 w-full lg:max-w-lg lg:justify-self-center'
+                : 'hidden lg:block'
+            }
+          >
+            {activeEntity && (
+              <EntitySearchBar
+                activeNif={activeEntity.nif}
+                onSelectEntity={handleSelectEntity}
+                recentEntities={recentEntities}
+                isLoadingEntity={isLoadingEntity}
+                variant="compact"
+              />
+            )}
+          </div>
 
           <div className="flex items-center gap-1.5 sm:gap-2 font-sans shrink-0">
             {activeEntity && (
@@ -699,140 +911,53 @@ export default function App() {
               onRequestLocation={requestLocation}
               onCsvFile={handleFileProcess}
               onOpenTerms={() => setIsTermsOpen(true)}
+              initialQuery={initialQuery}
             />
           ) : (
             <>
-              {/* 3. Hero Banner WITH Search Omnibox for switching entity anytime */}
-              <section className="relative z-20 rounded-2xl sm:rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950 text-white p-4 sm:p-6 lg:p-7 border border-slate-800/80 shadow-lg shadow-slate-900/10 space-y-4 sm:space-y-5">
-                <div className="absolute inset-0 overflow-hidden rounded-2xl sm:rounded-3xl pointer-events-none">
+              {/* 3. Banner de identidade da entidade (a pesquisa vive no cabeçalho; os totais nos cartões) */}
+              <section className="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950 text-white px-4 py-4 sm:px-6 sm:py-5 border border-slate-800/80 shadow-lg shadow-slate-900/10">
+                <div className="absolute inset-0 pointer-events-none">
                   <div className="absolute -top-24 -right-16 w-72 h-72 bg-indigo-500/20 rounded-full blur-3xl" />
                   <div className="absolute -bottom-24 left-12 w-60 h-60 bg-teal-500/15 rounded-full blur-3xl" />
                 </div>
 
-                {/* Search Omnibox + Quick Picks */}
-                <div className="relative z-30 space-y-2.5">
-                  <EntitySearchBar
-                    activeNif={activeEntity.nif}
-                    onSelectEntity={handleSelectEntity}
-                    recentEntities={recentEntities}
-                    isLoadingEntity={isLoadingEntity}
-                    variant="hero"
-                  />
-
-                  <div className="flex items-center gap-1.5 px-0.5 overflow-x-auto pb-0.5 no-scrollbar">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-display mr-1 shrink-0">
-                      Rápido:
+                <div className="relative space-y-2 min-w-0">
+                  <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                    <span className="inline-flex items-center gap-1.5 text-xs uppercase font-bold tracking-wider text-emerald-300 bg-emerald-500/15 border border-emerald-400/20 px-2.5 py-0.5 rounded-full font-display">
+                      <span
+                        className={`w-1.5 h-1.5 bg-emerald-400 rounded-full ${
+                          isLoadingEntity ? 'animate-ping' : 'animate-pulse'
+                        }`}
+                      />
+                      {isLoadingEntity
+                        ? 'A carregar dados...'
+                        : activeEntity.category || 'Entidade Pública'}
                     </span>
-                    {QUICK_PICKS.map((q) => {
-                      const isCurrent = activeEntity.nif === q.nif;
-                      return (
-                        <button
-                          key={q.nif}
-                          type="button"
-                          disabled={isLoadingEntity}
-                          onClick={() =>
-                            handleSelectEntity({
-                              nif: q.nif,
-                              name: q.name,
-                              category: q.category,
-                              district: q.district,
-                              matchScore: 100,
-                              matchType: 'cache',
-                              matchReason: 'Acesso rápido',
-                            })
-                          }
-                          className={`px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all cursor-pointer disabled:opacity-50 whitespace-nowrap shrink-0 ${
-                            isCurrent
-                              ? 'bg-indigo-500 text-white shadow-xs'
-                              : 'bg-white/10 text-slate-200 hover:bg-white/20'
-                          }`}
-                        >
-                          {q.label}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-
-                {/* Active Entity Identity & Global Stats */}
-                <div className="relative z-10 pt-4 border-t border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-4 sm:gap-5">
-                  <div className="space-y-1.5 max-w-2xl min-w-0">
-                    <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                      <span className="inline-flex items-center gap-1.5 text-[10px] uppercase font-bold tracking-widest text-emerald-300 bg-emerald-500/15 border border-emerald-400/20 px-2.5 py-0.5 rounded-full font-display">
-                        <span
-                          className={`w-1.5 h-1.5 bg-emerald-400 rounded-full ${
-                            isLoadingEntity ? 'animate-ping' : 'animate-pulse'
-                          }`}
-                        />
-                        {isLoadingEntity
-                          ? 'A carregar dados...'
-                          : activeEntity.category || 'Entidade Pública'}
+                    {activeEntity.nif && activeEntity.nif !== 'CSV' && (
+                      <span className="text-xs font-mono text-slate-200 bg-white/10 px-2 py-0.5 rounded-full">
+                        NIF {activeEntity.nif}
                       </span>
-                      {activeEntity.nif && activeEntity.nif !== 'CSV' && (
-                        <span className="text-[10px] font-mono text-slate-300 bg-white/10 px-2 py-0.5 rounded-full">
-                          NIF {activeEntity.nif}
-                        </span>
-                      )}
-                      {activeEntity.district && (
-                        <span className="inline-flex items-center gap-1 text-[10px] text-slate-300 bg-white/10 px-2 py-0.5 rounded-full">
-                          <MapPin className="w-2.5 h-2.5" />
-                          {activeEntity.district}
-                        </span>
-                      )}
-                      {stats?.intervaloDatas.inicio && (
-                        <span className="text-[10px] font-mono text-indigo-200 bg-indigo-500/20 px-2 py-0.5 rounded-full">
-                          {stats.intervaloDatas.inicio} — {stats.intervaloDatas.fim}
-                        </span>
-                      )}
-                    </div>
-
-                    <h2 className="text-lg sm:text-2xl lg:text-[26px] font-extrabold tracking-tight font-display leading-snug break-words">
-                      {activeEntity.name}
-                    </h2>
-                    {activeEntity.address && (
-                      <p className="text-[11px] text-slate-400 truncate">
-                        {activeEntity.address}
-                      </p>
+                    )}
+                    {activeEntity.district && (
+                      <span className="inline-flex items-center gap-1 text-xs text-slate-200 bg-white/10 px-2 py-0.5 rounded-full">
+                        <MapPin className="w-3 h-3" />
+                        {activeEntity.district}
+                      </span>
+                    )}
+                    {stats?.intervaloDatas.inicio && (
+                      <span className="text-xs font-mono text-indigo-200 bg-indigo-500/20 px-2 py-0.5 rounded-full">
+                        {stats.intervaloDatas.inicio} — {stats.intervaloDatas.fim}
+                      </span>
                     )}
                   </div>
 
-                  {/* Right Hero Summary Stats */}
-                  <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-3 sm:gap-4 lg:gap-x-8 lg:gap-y-3 pt-3 lg:pt-0 border-t lg:border-t-0 lg:border-l border-white/10 lg:pl-8 shrink-0 font-mono tabular-nums">
-                    <div>
-                      <span className="text-slate-400 text-[9px] sm:text-[10px] uppercase block font-display font-bold tracking-wider">
-                        Total Carregado
-                      </span>
-                      <span className="text-base sm:text-xl font-extrabold text-emerald-400">
-                        {formatEuro(rawTotalValue)}
-                      </span>
-                    </div>
-                    <div>
-                      <span className="text-slate-400 text-[9px] sm:text-[10px] uppercase block font-display font-bold tracking-wider">
-                        Contratos
-                      </span>
-                      <span className="text-base sm:text-xl font-extrabold text-white">
-                        {formatNumber(rawContracts.length)}
-                      </span>
-                    </div>
-                    <div>
-                      <span className="text-slate-400 text-[9px] sm:text-[10px] uppercase block font-display font-bold tracking-wider">
-                        Fornecedores
-                      </span>
-                      <span className="text-sm sm:text-base font-bold text-indigo-200">
-                        {formatNumber(stats?.fornecedoresUnicos ?? 0)}
-                      </span>
-                    </div>
-                    <div>
-                      <span className="text-slate-400 text-[9px] sm:text-[10px] uppercase block font-display font-bold tracking-wider">
-                        Área Principal
-                      </span>
-                      <span className="text-xs sm:text-sm font-bold text-amber-300 font-sans truncate block max-w-[155px]">
-                        {topAreaInfo
-                          ? `${topAreaInfo.shortLabel} (${topAreaInfo.pct.toFixed(0)}%)`
-                          : '—'}
-                      </span>
-                    </div>
-                  </div>
+                  <h2 className="text-xl sm:text-2xl lg:text-[26px] font-extrabold tracking-tight font-display leading-snug break-words">
+                    {activeEntity.name}
+                  </h2>
+                  {activeEntity.address && (
+                    <p className="text-xs text-slate-300/80 truncate">{activeEntity.address}</p>
+                  )}
                 </div>
               </section>
 
@@ -846,6 +971,7 @@ export default function App() {
                   onSelectYearFilter={setSelectedYearFilter}
                   onLoadYear={handleLoadYear}
                   onRemoveYear={handleRemoveYear}
+                  onContinueYear={handleContinueYear}
                   isCsvMode={isCsvMode}
                 />
               )}
@@ -910,16 +1036,24 @@ export default function App() {
               {stats && !isLoadingEntity && (
                 <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
                   <MetricCard
-                    title="Investimento Total"
+                    title={coverage.isPartial ? 'Investimento (parcial)' : 'Investimento Total'}
                     value={formatEuro(stats.totalPrecoContratual)}
                     subtitle={
                       hasActiveFilters
                         ? `${shareOfTotalPct.toFixed(1)}% do volume carregado`
+                        : coverage.isPartial
+                        ? `${formatNumber(coverage.loaded)} de ${formatNumber(coverage.total)} contratos carregados`
                         : `${stats.areasAtivas} áreas de investimento ativas`
                     }
                     icon={TrendingUp}
                     accent="indigo"
-                    badge={selectedArea !== 'Todas' ? AREA_META[selectedArea].shortLabel : undefined}
+                    badge={
+                      selectedArea !== 'Todas'
+                        ? AREA_META[selectedArea].shortLabel
+                        : coverage.isPartial
+                        ? 'Parcial'
+                        : undefined
+                    }
                     progress={
                       hasActiveFilters
                         ? { percent: shareOfTotalPct, label: 'Peso no total' }
@@ -1010,7 +1144,7 @@ export default function App() {
                       >
                         <Icon
                           className={`w-4 h-4 shrink-0 ${
-                            isActive ? 'text-indigo-600' : 'text-slate-400'
+                            isActive ? 'text-indigo-600' : 'text-slate-500'
                           }`}
                         />
                         {tab.fullLabel ? (
@@ -1023,7 +1157,7 @@ export default function App() {
                         )}
                         {tab.count !== undefined && (
                           <span
-                            className={`text-[10px] font-mono px-1.5 py-0.5 rounded-full tabular-nums ${
+                            className={`text-xs font-mono px-1.5 py-0.5 rounded-full tabular-nums ${
                               isActive
                                 ? 'bg-indigo-50 text-indigo-700'
                                 : 'bg-slate-300/60 text-slate-600'
@@ -1043,7 +1177,7 @@ export default function App() {
                 <div className="card-surface rounded-2xl p-10 sm:p-12 flex flex-col items-center justify-center gap-3 min-h-[260px] text-center">
                   <Loader2 className="w-9 h-9 text-indigo-600 animate-spin" />
                   <p className="text-sm font-bold text-slate-800 font-display">
-                    A obter contratos de {CURRENT_YEAR} no Portal BASE…
+                    A obter contratos de {loadingYears[0] ?? CURRENT_YEAR} no Portal BASE…
                   </p>
                   <p className="text-xs text-slate-500">
                     Os dados são classificados automaticamente por área de investimento.
@@ -1099,7 +1233,7 @@ export default function App() {
               {/* Empty state when filters return 0 contracts */}
               {!isLoadingEntity && contracts.length === 0 && rawContracts.length > 0 && (
                 <div className="card-surface rounded-2xl p-10 sm:p-12 text-center flex flex-col items-center justify-center min-h-[240px] gap-3">
-                  <div className="w-12 h-12 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-2xl bg-slate-100 text-slate-500 flex items-center justify-center">
                     <Building2 className="w-6 h-6" />
                   </div>
                   <h3 className="text-base font-bold text-slate-900 font-display">
@@ -1125,7 +1259,7 @@ export default function App() {
 
       {/* 10. Footer with Terms of Use link */}
       <footer className="bg-white border-t border-slate-200/80 py-4 mt-auto">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-400 text-center sm:text-left">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 text-center sm:text-left">
           <span>
             Observatório de Contratos Públicos · Dados Portal BASE via API Aberta · CCP (DL n.º 111-B/2017)
           </span>

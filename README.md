@@ -24,7 +24,12 @@ Este projeto tem como objetivo:
   - **Geolocalização opcional:** se o utilizador conceder acesso à localização do dispositivo, o sistema mostra automaticamente entidades públicas da sua região; se recusar, mantém o ecrã inicial de pesquisa.
   - Design **responsivo**, adaptado a telemóvel, tablet e desktop.
 
+- **🔗 Endereço Próprio por Entidade**
+  - Cada dashboard tem um link partilhável: `/entidade/<NIF>` (ex.: `/entidade/500051070`), com `?anos=2026,2025` quando há vários anos carregados.
+  - Os botões retroceder/avançar do navegador funcionam entre entidades, e `/?q=<texto>` abre a pesquisa já preenchida.
+
 - **📅 Ano Corrente Automático + Histórico Multi-Anual**
+  - Os contratos de cada ano são carregados na totalidade, em blocos de 500: o dashboard aparece com o primeiro bloco e os restantes chegam em segundo plano, com os totais assinalados como parciais até terminar. Acima de 5 000 contratos num ano, o resto é carregado a pedido.
   - Ao selecionar uma entidade, o dashboard carrega automaticamente os contratos do **ano corrente**.
   - Permite puxar e combinar anos anteriores (`2025`, `2024`, `2023`, ..., até `2012`), comparar a evolução ano-a-ano e filtrar por um ano específico ou por todos os anos carregados.
 
@@ -72,7 +77,7 @@ Este projeto tem como objetivo:
 - `GET /api/entities/nearby?lat=<lat>&lng=<lng>` — entidades públicas da região do utilizador (com base nas coordenadas opcionais do dispositivo).
 - `GET /api/entities/search?q=<nome|nif>` — pesquisa inteligente (fuzzy por nome ou exata/parcial por NIF).
 - `GET /api/entity/:nif` — perfil oficial de uma entidade (morada/localidade via NIF).
-- `GET /api/base-gov?nif=<nif>&year=<ano>` — contratos da entidade para o ano indicado (até 500 por pedido por defeito, para respeitar o rate limit anónimo de 30 req/min).
+- `GET /api/base-gov?nif=<nif>&year=<ano>&page=<n>` — bloco de contratos da entidade para o ano indicado (500 por pedido por defeito). A resposta inclui `totalPages` e `nextPage`; o frontend pede os blocos seguintes até `nextPage` ser `null`, para que os totais do ano fiquem completos.
 - `GET /api/base-gov/contract/:id` — detalhe oficial completo de um contrato no Portal BASE.
 
 ---

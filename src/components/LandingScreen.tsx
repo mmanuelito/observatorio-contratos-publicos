@@ -45,6 +45,7 @@ interface LandingScreenProps {
   onRequestLocation: () => void;
   onCsvFile: (file: File) => void;
   onOpenTerms: () => void;
+  initialQuery?: string;
 }
 
 const CATEGORY_STYLE: Record<
@@ -71,6 +72,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
   onRequestLocation,
   onCsvFile,
   onOpenTerms,
+  initialQuery,
 }) => {
   const showNearby =
     geoStatus === 'granted' && nearbyData && !nearbyData.outsidePortugal && nearbyData.results.length > 0;
@@ -86,7 +88,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
         </div>
 
         <div className="relative z-20 max-w-3xl mx-auto text-center space-y-5 sm:space-y-6">
-          <div className="inline-flex items-center gap-2 text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-indigo-200 bg-white/10 border border-white/15 px-3 py-1 rounded-full font-mono">
+          <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-indigo-200 bg-white/10 border border-white/15 px-3 py-1 rounded-full font-mono">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
             <span>Portal BASE · Dados Abertos de Portugal</span>
           </div>
@@ -110,6 +112,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
               recentEntities={recentEntities}
               isLoadingEntity={isLoadingEntity}
               variant="hero"
+              initialQuery={initialQuery}
             />
           </div>
 
@@ -159,7 +162,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
             geoStatus === 'unavailable' ||
             geoStatus === 'outside_pt' ||
             geoStatus === 'error') && (
-            <p className="text-[11px] text-slate-300/90 max-w-md mx-auto">
+            <p className="text-xs text-slate-300/90 max-w-md mx-auto">
               {geoStatus === 'denied' &&
                 'Acesso à localização recusado — sem problema! Utilize a barra de pesquisa acima para encontrar qualquer entidade por nome ou NIF.'}
               {geoStatus === 'outside_pt' &&
@@ -178,7 +181,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
         <section className="space-y-3.5 animate-soft-in">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 px-1">
             <div className="space-y-0.5">
-              <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-700 font-display">
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700 font-display">
                 <MapPin className="w-3.5 h-3.5" />
                 <span>Entidades da sua região</span>
               </div>
@@ -186,14 +189,14 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
                 {nearbyData.region.municipality}
                 {nearbyData.region.district &&
                   nearbyData.region.district !== nearbyData.region.municipality && (
-                    <span className="text-slate-400 font-semibold">
+                    <span className="text-slate-500 font-semibold">
                       {' '}
                       · Distrito de {nearbyData.region.district}
                     </span>
                   )}
               </h3>
             </div>
-            <span className="text-[11px] text-slate-500">
+            <span className="text-xs text-slate-500">
               Clique numa entidade para abrir o painel de contratos
             </span>
           </div>
@@ -220,7 +223,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
                     <p className="text-xs sm:text-[13px] font-bold text-slate-900 group-hover:text-indigo-700 transition-colors line-clamp-2 leading-snug">
                       {entity.name}
                     </p>
-                    <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-slate-500">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-500">
                       <span className="font-mono text-slate-600 font-medium">
                         NIF {entity.nif}
                       </span>
@@ -229,7 +232,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
                         {entity.category}
                       </span>
                     </div>
-                    <p className="text-[10px] text-slate-400">
+                    <p className="text-xs text-slate-500">
                       {entity.matchReason}
                     </p>
                   </div>
@@ -244,8 +247,8 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
       {/* 3. Recent Entities (if any) */}
       {recentEntities.length > 0 && (
         <section className="space-y-3">
-          <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500 font-display px-1">
-            <Clock className="w-3.5 h-3.5 text-slate-400" />
+          <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500 font-display px-1">
+            <Clock className="w-3.5 h-3.5 text-slate-500" />
             <span>Consultadas recentemente</span>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
@@ -270,7 +273,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
                     <p className="text-xs font-bold text-slate-800 group-hover:text-indigo-700 truncate">
                       {entity.name}
                     </p>
-                    <p className="text-[10px] font-mono text-slate-400 mt-0.5">
+                    <p className="text-xs font-mono text-slate-500 mt-0.5">
                       NIF {entity.nif}
                     </p>
                   </div>
@@ -285,11 +288,11 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
       {!showNearby && featuredEntities.length > 0 && (
         <section className="space-y-3.5">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-1">
-            <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500 font-display">
+            <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500 font-display">
               <Sparkles className="w-3.5 h-3.5 text-indigo-500" />
               <span>Sugestões para explorar</span>
             </div>
-            <span className="text-[11px] text-slate-400">
+            <span className="text-xs text-slate-500">
               Ou pesquise qualquer outra entidade na barra acima
             </span>
           </div>
@@ -316,7 +319,7 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
                     <p className="text-xs font-bold text-slate-800 group-hover:text-indigo-700 transition-colors line-clamp-2 leading-snug">
                       {entity.name}
                     </p>
-                    <div className="flex items-center gap-1.5 mt-1 text-[10px] text-slate-400">
+                    <div className="flex items-center gap-1.5 mt-1 text-xs text-slate-500">
                       <span className="font-mono">{entity.nif}</span>
                       <span>·</span>
                       <span className={`font-semibold ${style.text} truncate`}>
@@ -377,9 +380,9 @@ export const LandingScreen: React.FC<LandingScreenProps> = ({
       </section>
 
       {/* 6. Compact Disclaimer Banner */}
-      <div className="bg-slate-100/80 border border-slate-200/80 rounded-2xl px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[11px] text-slate-500">
+      <div className="bg-slate-100/80 border border-slate-200/80 rounded-2xl px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-500">
         <span className="inline-flex items-start sm:items-center gap-2 leading-relaxed">
-          <Scale className="w-3.5 h-3.5 text-slate-400 shrink-0 mt-0.5 sm:mt-0" />
+          <Scale className="w-3.5 h-3.5 text-slate-500 shrink-0 mt-0.5 sm:mt-0" />
           <span>
             Dados públicos de caráter informativo (Portal BASE / API Aberta). O autor não assume responsabilidade pelo uso feito desta aplicação.
           </span>

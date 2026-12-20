@@ -78,3 +78,14 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* Área de toque mínima de 44px em ecrãs táteis (telemóvel e tablet) */
+@media (pointer: coarse) {
+  button,
+  select,
+  [role="button"],
+  label:has(input[type="file"]) {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}

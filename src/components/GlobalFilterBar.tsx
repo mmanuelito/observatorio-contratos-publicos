@@ -93,7 +93,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
       <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-3">
         <div className="flex flex-col gap-2 min-w-0 flex-1">
           <div className="flex items-center justify-between gap-2">
-            <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500 font-display">
+            <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500 font-display">
               <Layers className="w-3.5 h-3.5 text-indigo-600" />
               <span>Áreas de Investimento</span>
             </div>
@@ -103,7 +103,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
               <button
                 type="button"
                 onClick={() => setShowAdvanced((v) => !v)}
-                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-[11px] font-semibold border transition-all cursor-pointer ${
+                className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-xs font-semibold border transition-all cursor-pointer ${
                   showAdvanced || activeAdvancedCount > 0
                     ? 'bg-indigo-50 text-indigo-700 border-indigo-200'
                     : 'bg-white text-slate-600 border-slate-200'
@@ -112,7 +112,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
                 <SlidersHorizontal className="w-3 h-3" />
                 <span>Filtros</span>
                 {activeAdvancedCount > 0 && (
-                  <span className="bg-indigo-600 text-white text-[10px] font-mono w-4 h-4 rounded-full inline-flex items-center justify-center">
+                  <span className="bg-indigo-600 text-white text-xs font-mono w-4 h-4 rounded-full inline-flex items-center justify-center">
                     {activeAdvancedCount}
                   </span>
                 )}
@@ -121,7 +121,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
                 <button
                   type="button"
                   onClick={onResetAll}
-                  className="inline-flex items-center gap-1 px-2 py-1 rounded-xl text-[11px] font-semibold text-rose-600 bg-rose-50 border border-rose-200/70 cursor-pointer"
+                  className="inline-flex items-center gap-1 px-2 py-1 rounded-xl text-xs font-semibold text-rose-600 bg-rose-50 border border-rose-200/70 cursor-pointer"
                 >
                   <RotateCcw className="w-3 h-3" />
                 </button>
@@ -129,11 +129,12 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-1.5">
+          {/* No telemóvel as áreas ficam numa só linha deslizável, para não empurrar os totais para baixo */}
+          <div className="flex flex-nowrap sm:flex-wrap items-center gap-1.5 overflow-x-auto sm:overflow-visible no-scrollbar">
             <button
               type="button"
               onClick={() => onSelectArea('Todas')}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition-all cursor-pointer ${
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition-all cursor-pointer shrink-0 whitespace-nowrap ${
                 selectedArea === 'Todas'
                   ? 'bg-slate-900 text-white border-slate-900 shadow-xs'
                   : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50 hover:border-slate-300'
@@ -141,7 +142,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
             >
               <span>Todas</span>
               <span
-                className={`text-[10px] font-mono px-1.5 rounded-full tabular-nums ${
+                className={`text-xs font-mono px-1.5 rounded-full tabular-nums ${
                   selectedArea === 'Todas'
                     ? 'bg-white/20 text-white'
                     : 'bg-slate-100 text-slate-500'
@@ -162,7 +163,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
                   type="button"
                   onClick={() => onSelectArea(isSelected ? 'Todas' : area)}
                   title={meta.desc}
-                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-semibold border transition-all cursor-pointer ${
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-semibold border transition-all cursor-pointer shrink-0 whitespace-nowrap ${
                     isSelected
                       ? 'text-white border-transparent shadow-xs'
                       : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50 hover:border-slate-300'
@@ -175,7 +176,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
                   />
                   <span>{meta.shortLabel}</span>
                   <span
-                    className={`text-[10px] font-mono px-1.5 rounded-full tabular-nums ${
+                    className={`text-xs font-mono px-1.5 rounded-full tabular-nums ${
                       isSelected
                         ? 'bg-white/25 text-white'
                         : 'bg-slate-100 text-slate-500'
@@ -203,7 +204,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
             <SlidersHorizontal className="w-3.5 h-3.5" />
             <span>Filtros</span>
             {activeAdvancedCount > 0 && (
-              <span className="bg-indigo-600 text-white text-[10px] font-mono w-4 h-4 rounded-full inline-flex items-center justify-center">
+              <span className="bg-indigo-600 text-white text-xs font-mono w-4 h-4 rounded-full inline-flex items-center justify-center">
                 {activeAdvancedCount}
               </span>
             )}
@@ -231,7 +232,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
       {showAdvanced && (
         <div className="pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 animate-soft-in">
           <label className="space-y-1">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-display block">
+            <span className="text-xs font-bold uppercase tracking-wider text-slate-500 font-display block">
               Procedimento
             </span>
             <select
@@ -249,7 +250,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
           </label>
 
           <label className="space-y-1">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-display block">
+            <span className="text-xs font-bold uppercase tracking-wider text-slate-500 font-display block">
               Natureza do Contrato
             </span>
             <select
@@ -267,7 +268,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
           </label>
 
           <label className="space-y-1">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-display block">
+            <span className="text-xs font-bold uppercase tracking-wider text-slate-500 font-display block">
               Estado
             </span>
             <select
@@ -285,7 +286,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
           </label>
 
           <label className="space-y-1">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-display block">
+            <span className="text-xs font-bold uppercase tracking-wider text-slate-500 font-display block">
               Local / Concelho de Execução
             </span>
             <select
@@ -303,7 +304,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
           </label>
 
           <label className="space-y-1">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-display flex items-center gap-1">
+            <span className="text-xs font-bold uppercase tracking-wider text-slate-500 font-display flex items-center gap-1">
               <Calendar className="w-3 h-3" /> Desde
             </span>
             <input
@@ -315,7 +316,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
           </label>
 
           <label className="space-y-1">
-            <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 font-display flex items-center gap-1">
+            <span className="text-xs font-bold uppercase tracking-wider text-slate-500 font-display flex items-center gap-1">
               <Calendar className="w-3 h-3" /> Até
             </span>
             <input
@@ -335,7 +336,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
             <span className="text-slate-500">Segmento ativo:</span>
             {selectedArea !== 'Todas' && (
               <span
-                className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md font-semibold text-[11px] border ${AREA_META[selectedArea].lightBg} ${AREA_META[selectedArea].textColor} ${AREA_META[selectedArea].borderColor}`}
+                className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md font-semibold text-xs border ${AREA_META[selectedArea].lightBg} ${AREA_META[selectedArea].textColor} ${AREA_META[selectedArea].borderColor}`}
               >
                 {selectedArea}
                 <button
@@ -348,7 +349,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
               </span>
             )}
             {selectedProcedimento !== 'Todos' && (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-teal-50 text-teal-700 font-medium text-[11px]">
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-teal-50 text-teal-700 font-medium text-xs">
                 {selectedProcedimento}
                 <button
                   type="button"
@@ -360,7 +361,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
               </span>
             )}
             {selectedTipoContrato !== 'Todos' && (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-medium text-[11px]">
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-violet-50 text-violet-700 font-medium text-xs">
                 {selectedTipoContrato}
                 <button
                   type="button"
@@ -372,7 +373,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
               </span>
             )}
             {selectedEstado !== 'Todos' && (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 font-medium text-[11px]">
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 font-medium text-xs">
                 {selectedEstado}
                 <button
                   type="button"
@@ -384,7 +385,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
               </span>
             )}
             {selectedRegiao !== 'Todas' && (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-sky-50 text-sky-700 font-medium text-[11px]">
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-sky-50 text-sky-700 font-medium text-xs">
                 {selectedRegiao}
                 <button
                   type="button"
@@ -396,7 +397,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
               </span>
             )}
             {(startDate || endDate) && (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-mono text-[11px]">
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 font-mono text-xs">
                 {startDate || '…'} → {endDate || '…'}
                 <button
                   type="button"
@@ -411,7 +412,7 @@ export const GlobalFilterBar: React.FC<GlobalFilterBarProps> = ({
               </span>
             )}
           </div>
-          <div className="text-slate-600 font-mono text-[11px] tabular-nums">
+          <div className="text-slate-600 font-mono text-xs tabular-nums">
             <strong className="text-slate-900">{filteredCount}</strong> contratos ·{' '}
             <strong className="text-indigo-700">{formatEuro(filteredValue)}</strong>
           </div>
