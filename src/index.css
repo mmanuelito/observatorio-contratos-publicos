@@ -69,3 +69,12 @@
   border-color: rgba(203, 213, 225, 0.95);
   box-shadow: 0 4px 14px -4px rgba(15, 23, 42, 0.07);
 }
+
+/* Hide scrollbar for clean horizontal chip strips on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -2,1541 +2,2157 @@
   {
     "name": "Abrantes",
     "district": "Santarém",
-    "slug": "abrantes"
+    "slug": "abrantes",
+    "lat": 39.4273,
+    "lng": -8.1218
   },
   {
     "name": "Águeda",
     "district": "Aveiro",
-    "slug": "agueda"
+    "slug": "agueda",
+    "lat": 40.5811,
+    "lng": -8.3594
   },
   {
     "name": "Aguiar da Beira",
     "district": "Guarda",
-    "slug": "aguiar-da-beira"
+    "slug": "aguiar-da-beira",
+    "lat": 40.7825,
+    "lng": -7.508
   },
   {
     "name": "Alandroal",
     "district": "Évora",
-    "slug": "alandroal"
+    "slug": "alandroal",
+    "lat": 38.6033,
+    "lng": -7.3694
   },
   {
     "name": "Albergaria-a-velha",
     "district": "Aveiro",
-    "slug": "albergaria-a-velha"
+    "slug": "albergaria-a-velha",
+    "lat": 40.742,
+    "lng": -8.5021
   },
   {
     "name": "Albufeira",
     "district": "Faro",
-    "slug": "albufeira"
+    "slug": "albufeira",
+    "lat": 37.0927,
+    "lng": -8.2463
   },
   {
     "name": "Alcácer do Sal",
     "district": "Setúbal",
-    "slug": "alcacer-do-sal"
+    "slug": "alcacer-do-sal",
+    "lat": 38.4056,
+    "lng": -8.4858
   },
   {
     "name": "Alcanena",
     "district": "Santarém",
-    "slug": "alcanena"
+    "slug": "alcanena",
+    "lat": 39.4833,
+    "lng": -8.7014
   },
   {
     "name": "Alcobaça",
     "district": "Leiria",
-    "slug": "alcobaca"
+    "slug": "alcobaca",
+    "lat": 39.5482,
+    "lng": -8.9972
   },
   {
     "name": "Alcochete",
     "district": "Setúbal",
-    "slug": "alcochete"
+    "slug": "alcochete",
+    "lat": 38.7503,
+    "lng": -8.9507
   },
   {
     "name": "Alcoutim",
     "district": "Faro",
-    "slug": "alcoutim"
+    "slug": "alcoutim",
+    "lat": 37.3964,
+    "lng": -7.6814
   },
   {
     "name": "Alenquer",
     "district": "Lisboa",
-    "slug": "alenquer"
+    "slug": "alenquer",
+    "lat": 39.0686,
+    "lng": -9.0407
   },
   {
     "name": "Alfândega da fé",
     "district": "Bragança",
-    "slug": "alfandega-da-fe"
+    "slug": "alfandega-da-fe",
+    "lat": 41.3496,
+    "lng": -6.9494
   },
   {
     "name": "Alijó",
     "district": "Vila Real",
-    "slug": "alijo"
+    "slug": "alijo",
+    "lat": 41.3078,
+    "lng": -7.4945
   },
   {
     "name": "Aljezur",
     "district": "Faro",
-    "slug": "aljezur"
+    "slug": "aljezur",
+    "lat": 37.2835,
+    "lng": -8.8564
   },
   {
     "name": "Aljustrel",
     "district": "Beja",
-    "slug": "aljustrel"
+    "slug": "aljustrel",
+    "lat": 37.9018,
+    "lng": -8.1931
   },
   {
     "name": "Almada",
     "district": "Setúbal",
-    "slug": "almada"
+    "slug": "almada",
+    "lat": 38.6404,
+    "lng": -9.1863
   },
   {
     "name": "Almeida",
     "district": "Guarda",
-    "slug": "almeida"
+    "slug": "almeida",
+    "lat": 40.6277,
+    "lng": -6.9536
   },
   {
     "name": "Almeirim",
     "district": "Santarém",
-    "slug": "almeirim"
+    "slug": "almeirim",
+    "lat": 39.1549,
+    "lng": -8.5779
   },
   {
     "name": "Almodôvar",
     "district": "Beja",
-    "slug": "almodovar"
+    "slug": "almodovar",
+    "lat": 37.4627,
+    "lng": -8.0952
   },
   {
     "name": "Alpiarça",
     "district": "Santarém",
-    "slug": "alpiarca"
+    "slug": "alpiarca",
+    "lat": 39.2346,
+    "lng": -8.5533
   },
   {
     "name": "Alter do Chão",
     "district": "Portalegre",
-    "slug": "alter-do-chao"
+    "slug": "alter-do-chao",
+    "lat": 39.2067,
+    "lng": -7.7136
   },
   {
     "name": "Alvaiázere",
     "district": "Leiria",
-    "slug": "alvaiazere"
+    "slug": "alvaiazere",
+    "lat": 39.783,
+    "lng": -8.3935
   },
   {
     "name": "Alvito",
     "district": "Beja",
-    "slug": "alvito"
+    "slug": "alvito",
+    "lat": 38.2471,
+    "lng": -8.0449
   },
   {
     "name": "Amadora",
     "district": "Lisboa",
-    "slug": "amadora"
+    "slug": "amadora",
+    "lat": 38.7648,
+    "lng": -9.2317
   },
   {
     "name": "Amarante",
     "district": "Porto",
-    "slug": "amarante"
+    "slug": "amarante",
+    "lat": 41.2822,
+    "lng": -8.0389
   },
   {
     "name": "Amares",
     "district": "Braga",
-    "slug": "amares"
+    "slug": "amares",
+    "lat": 41.6515,
+    "lng": -8.3466
   },
   {
     "name": "Anadia",
     "district": "Aveiro",
-    "slug": "anadia"
+    "slug": "anadia",
+    "lat": 40.4472,
+    "lng": -8.4062
   },
   {
     "name": "Angra do Heroísmo",
     "district": "",
-    "slug": "angra-do-heroismo"
+    "slug": "angra-do-heroismo",
+    "lat": 38.6927,
+    "lng": -27.2281
   },
   {
     "name": "Ansião",
     "district": "Leiria",
-    "slug": "ansiao"
+    "slug": "ansiao",
+    "lat": 39.9413,
+    "lng": -8.4202
   },
   {
     "name": "Arcos de Valdevez",
     "district": "Viana do Castelo",
-    "slug": "arcos-de-valdevez"
+    "slug": "arcos-de-valdevez",
+    "lat": 41.9169,
+    "lng": -8.3475
   },
   {
     "name": "Arganil",
     "district": "Coimbra",
-    "slug": "arganil"
+    "slug": "arganil",
+    "lat": 40.224,
+    "lng": -7.9969
   },
   {
     "name": "Armamar",
     "district": "Viseu",
-    "slug": "armamar"
+    "slug": "armamar",
+    "lat": 41.0869,
+    "lng": -7.6782
   },
   {
     "name": "Arouca",
     "district": "Aveiro",
-    "slug": "arouca"
+    "slug": "arouca",
+    "lat": 40.9518,
+    "lng": -8.3018
   },
   {
     "name": "Arraiolos",
     "district": "Évora",
-    "slug": "arraiolos"
+    "slug": "arraiolos",
+    "lat": 38.7909,
+    "lng": -7.875
   },
   {
     "name": "Arronches",
     "district": "Portalegre",
-    "slug": "arronches"
+    "slug": "arronches",
+    "lat": 39.1041,
+    "lng": -7.2564
   },
   {
     "name": "Arruda Dos Vinhos",
     "district": "Lisboa",
-    "slug": "arruda-dos-vinhos"
+    "slug": "arruda-dos-vinhos",
+    "lat": 38.9809,
+    "lng": -9.0977
   },
   {
     "name": "Aveiro",
     "district": "Aveiro",
-    "slug": "aveiro"
+    "slug": "aveiro",
+    "lat": 40.6219,
+    "lng": -8.609
   },
   {
     "name": "Avis",
     "district": "Portalegre",
-    "slug": "avis"
+    "slug": "avis",
+    "lat": 39.0536,
+    "lng": -7.8628
   },
   {
     "name": "Azambuja",
     "district": "Lisboa",
-    "slug": "azambuja"
+    "slug": "azambuja",
+    "lat": 39.1646,
+    "lng": -8.8956
   },
   {
     "name": "Baião",
     "district": "Porto",
-    "slug": "baiao"
+    "slug": "baiao",
+    "lat": 41.1718,
+    "lng": -7.9712
   },
   {
     "name": "Barcelos",
     "district": "Braga",
-    "slug": "barcelos"
+    "slug": "barcelos",
+    "lat": 41.5439,
+    "lng": -8.6414
   },
   {
     "name": "Barrancos",
     "district": "Beja",
-    "slug": "barrancos"
+    "slug": "barrancos",
+    "lat": 38.131,
+    "lng": -7.0827
   },
   {
     "name": "Barreiro",
     "district": "Setúbal",
-    "slug": "barreiro"
+    "slug": "barreiro",
+    "lat": 38.656,
+    "lng": -9.0579
   },
   {
     "name": "Batalha",
     "district": "Leiria",
-    "slug": "batalha"
+    "slug": "batalha",
+    "lat": 39.6121,
+    "lng": -8.7645
   },
   {
     "name": "Beja",
     "district": "Beja",
-    "slug": "beja"
+    "slug": "beja",
+    "lat": 37.9303,
+    "lng": -7.8084
   },
   {
     "name": "Belmonte",
     "district": "Castelo Branco",
-    "slug": "belmonte"
+    "slug": "belmonte",
+    "lat": 40.3224,
+    "lng": -7.319
   },
   {
     "name": "Benavente",
     "district": "Santarém",
-    "slug": "benavente"
+    "slug": "benavente",
+    "lat": 38.9055,
+    "lng": -8.7967
   },
   {
     "name": "Bombarral",
     "district": "Leiria",
-    "slug": "bombarral"
+    "slug": "bombarral",
+    "lat": 39.2974,
+    "lng": -9.169
   },
   {
     "name": "Borba",
     "district": "Évora",
-    "slug": "borba"
+    "slug": "borba",
+    "lat": 38.8354,
+    "lng": -7.4618
   },
   {
     "name": "Boticas",
     "district": "Vila Real",
-    "slug": "boticas"
+    "slug": "boticas",
+    "lat": 41.649,
+    "lng": -7.74
   },
   {
     "name": "Braga",
     "district": "Braga",
-    "slug": "braga"
+    "slug": "braga",
+    "lat": 41.5544,
+    "lng": -8.4094
   },
   {
     "name": "Bragança",
     "district": "Bragança",
-    "slug": "braganca"
+    "slug": "braganca",
+    "lat": 41.7549,
+    "lng": -6.7698
   },
   {
     "name": "Cabeceiras de Basto",
     "district": "Braga",
-    "slug": "cabeceiras-de-basto"
+    "slug": "cabeceiras-de-basto",
+    "lat": 41.5403,
+    "lng": -7.9385
   },
   {
     "name": "Cadaval",
     "district": "Lisboa",
-    "slug": "cadaval"
+    "slug": "cadaval",
+    "lat": 39.2377,
+    "lng": -9.0657
   },
   {
     "name": "Caldas da Rainha",
     "district": "Leiria",
-    "slug": "caldas-da-rainha"
+    "slug": "caldas-da-rainha",
+    "lat": 39.4091,
+    "lng": -9.0792
   },
   {
     "name": "Calheta",
     "district": "",
-    "slug": "calheta"
+    "slug": "calheta",
+    "lat": 32.7759,
+    "lng": -17.1943
   },
   {
     "name": "Calheta de São Jorge",
     "district": "",
-    "slug": "calheta-de-sao-jorge"
+    "slug": "calheta-de-sao-jorge",
+    "lat": 38.5912,
+    "lng": -27.9093
   },
   {
     "name": "Câmara de Lobos",
     "district": "",
-    "slug": "camara-de-lobos"
+    "slug": "camara-de-lobos",
+    "lat": 32.6833,
+    "lng": -16.9837
   },
   {
     "name": "Caminha",
     "district": "Viana do Castelo",
-    "slug": "caminha"
+    "slug": "caminha",
+    "lat": 41.8456,
+    "lng": -8.7881
   },
   {
     "name": "Campo Maior",
     "district": "Portalegre",
-    "slug": "campo-maior"
+    "slug": "campo-maior",
+    "lat": 39.0127,
+    "lng": -7.0932
   },
   {
     "name": "Cantanhede",
     "district": "Coimbra",
-    "slug": "cantanhede"
+    "slug": "cantanhede",
+    "lat": 40.3498,
+    "lng": -8.6158
   },
   {
     "name": "Carrazeda de Ansiães",
     "district": "Bragança",
-    "slug": "carrazeda-de-ansiaes"
+    "slug": "carrazeda-de-ansiaes",
+    "lat": 41.2296,
+    "lng": -7.2714
   },
   {
     "name": "Carregal do Sal",
     "district": "Viseu",
-    "slug": "carregal-do-sal"
+    "slug": "carregal-do-sal",
+    "lat": 40.4526,
+    "lng": -7.9933
   },
   {
     "name": "Cartaxo",
     "district": "Santarém",
-    "slug": "cartaxo"
+    "slug": "cartaxo",
+    "lat": 39.157,
+    "lng": -8.7917
   },
   {
     "name": "Cascais",
     "district": "Lisboa",
-    "slug": "cascais"
+    "slug": "cascais",
+    "lat": 38.724,
+    "lng": -9.4299
   },
   {
     "name": "Castanheira de Pêra",
     "district": "Leiria",
-    "slug": "castanheira-de-pera"
+    "slug": "castanheira-de-pera",
+    "lat": 40.0286,
+    "lng": -8.1835
   },
   {
     "name": "Castelo Branco",
     "district": "Castelo Branco",
-    "slug": "castelo-branco"
+    "slug": "castelo-branco",
+    "lat": 39.8597,
+    "lng": -7.5805
   },
   {
     "name": "Castelo de Paiva",
     "district": "Aveiro",
-    "slug": "castelo-de-paiva"
+    "slug": "castelo-de-paiva",
+    "lat": 41.0047,
+    "lng": -8.3244
   },
   {
     "name": "Castelo de Vide",
     "district": "Portalegre",
-    "slug": "castelo-de-vide"
+    "slug": "castelo-de-vide",
+    "lat": 39.4684,
+    "lng": -7.5028
   },
   {
     "name": "Castro Daire",
     "district": "Viseu",
-    "slug": "castro-daire"
+    "slug": "castro-daire",
+    "lat": 40.9252,
+    "lng": -7.951
   },
   {
     "name": "Castro Marim",
     "district": "Faro",
-    "slug": "castro-marim"
+    "slug": "castro-marim",
+    "lat": 37.3333,
+    "lng": -7.5615
   },
   {
     "name": "Castro Verde",
     "district": "Beja",
-    "slug": "castro-verde"
+    "slug": "castro-verde",
+    "lat": 37.6822,
+    "lng": -8.0318
   },
   {
     "name": "Celorico da Beira",
     "district": "Guarda",
-    "slug": "celorico-da-beira"
+    "slug": "celorico-da-beira",
+    "lat": 40.6576,
+    "lng": -7.3334
   },
   {
     "name": "Celorico de Basto",
     "district": "Braga",
-    "slug": "celorico-de-basto"
+    "slug": "celorico-de-basto",
+    "lat": 41.3995,
+    "lng": -8.0565
   },
   {
     "name": "Chamusca",
     "district": "Santarém",
-    "slug": "chamusca"
+    "slug": "chamusca",
+    "lat": 39.2272,
+    "lng": -8.4089
   },
   {
     "name": "Chaves",
     "district": "Vila Real",
-    "slug": "chaves"
+    "slug": "chaves",
+    "lat": 41.7576,
+    "lng": -7.3906
   },
   {
     "name": "Cinfães",
     "district": "Viseu",
-    "slug": "cinfaes"
+    "slug": "cinfaes",
+    "lat": 41.0163,
+    "lng": -8.0882
   },
   {
     "name": "Coimbra",
     "district": "Coimbra",
-    "slug": "coimbra"
+    "slug": "coimbra",
+    "lat": 40.2249,
+    "lng": -8.4484
   },
   {
     "name": "Condeixa-a-nova",
     "district": "Coimbra",
-    "slug": "condeixa-a-nova"
+    "slug": "condeixa-a-nova",
+    "lat": 40.1055,
+    "lng": -8.4848
   },
   {
     "name": "Constância",
     "district": "Santarém",
-    "slug": "constancia"
+    "slug": "constancia",
+    "lat": 39.444,
+    "lng": -8.2921
   },
   {
     "name": "Coruche",
     "district": "Santarém",
-    "slug": "coruche"
+    "slug": "coruche",
+    "lat": 38.9582,
+    "lng": -8.4041
   },
   {
     "name": "Corvo",
     "district": "",
-    "slug": "corvo"
+    "slug": "corvo",
+    "lat": 39.698,
+    "lng": -31.1067
   },
   {
     "name": "Covilhã",
     "district": "Castelo Branco",
-    "slug": "covilha"
+    "slug": "covilha",
+    "lat": 40.2599,
+    "lng": -7.544
   },
   {
     "name": "Crato",
     "district": "Portalegre",
-    "slug": "crato"
+    "slug": "crato",
+    "lat": 39.3207,
+    "lng": -7.6602
   },
   {
     "name": "Cuba",
     "district": "Beja",
-    "slug": "cuba"
+    "slug": "cuba",
+    "lat": 38.2192,
+    "lng": -7.9077
   },
   {
     "name": "Elvas",
     "district": "Portalegre",
-    "slug": "elvas"
+    "slug": "elvas",
+    "lat": 38.8893,
+    "lng": -7.2616
   },
   {
     "name": "Entroncamento",
     "district": "Santarém",
-    "slug": "entroncamento"
+    "slug": "entroncamento",
+    "lat": 39.4676,
+    "lng": -8.4762
   },
   {
     "name": "Espinho",
     "district": "Aveiro",
-    "slug": "espinho"
+    "slug": "espinho",
+    "lat": 40.992,
+    "lng": -8.6421
   },
   {
     "name": "Esposende",
     "district": "Braga",
-    "slug": "esposende"
+    "slug": "esposende",
+    "lat": 41.5487,
+    "lng": -8.755
   },
   {
     "name": "Estarreja",
     "district": "Aveiro",
-    "slug": "estarreja"
+    "slug": "estarreja",
+    "lat": 40.7717,
+    "lng": -8.5564
   },
   {
     "name": "Estremoz",
     "district": "Évora",
-    "slug": "estremoz"
+    "slug": "estremoz",
+    "lat": 38.8543,
+    "lng": -7.614
   },
   {
     "name": "Évora",
     "district": "Évora",
-    "slug": "evora"
+    "slug": "evora",
+    "lat": 38.539,
+    "lng": -7.8735
   },
   {
     "name": "Fafe",
     "district": "Braga",
-    "slug": "fafe"
+    "slug": "fafe",
+    "lat": 41.4588,
+    "lng": -8.1506
   },
   {
     "name": "Faro",
     "district": "Faro",
-    "slug": "faro"
+    "slug": "faro",
+    "lat": 37.0913,
+    "lng": -7.9113
   },
   {
     "name": "Felgueiras",
     "district": "Porto",
-    "slug": "felgueiras"
+    "slug": "felgueiras",
+    "lat": 41.3491,
+    "lng": -8.1918
   },
   {
     "name": "Ferreira do Alentejo",
     "district": "Beja",
-    "slug": "ferreira-do-alentejo"
+    "slug": "ferreira-do-alentejo",
+    "lat": 38.0942,
+    "lng": -8.2286
   },
   {
     "name": "Ferreira do Zêzere",
     "district": "Santarém",
-    "slug": "ferreira-do-zezere"
+    "slug": "ferreira-do-zezere",
+    "lat": 39.7238,
+    "lng": -8.332
   },
   {
     "name": "Figueira da Foz",
     "district": "Coimbra",
-    "slug": "figueira-da-foz"
+    "slug": "figueira-da-foz",
+    "lat": 40.159,
+    "lng": -8.7921
   },
   {
     "name": "Figueira de Castelo Rodrigo",
     "district": "Guarda",
-    "slug": "figueira-de-castelo-rodrigo"
+    "slug": "figueira-de-castelo-rodrigo",
+    "lat": 40.8566,
+    "lng": -6.9605
   },
   {
     "name": "Figueiró Dos Vinhos",
     "district": "Leiria",
-    "slug": "figueiro-dos-vinhos"
+    "slug": "figueiro-dos-vinhos",
+    "lat": 39.9058,
+    "lng": -8.2877
   },
   {
     "name": "Fornos de Algodres",
     "district": "Guarda",
-    "slug": "fornos-de-algodres"
+    "slug": "fornos-de-algodres",
+    "lat": 40.6495,
+    "lng": -7.516
   },
   {
     "name": "Freixo de Espada à Cinta",
     "district": "Bragança",
-    "slug": "freixo-de-espada-a-cinta"
+    "slug": "freixo-de-espada-a-cinta",
+    "lat": 41.1409,
+    "lng": -6.8466
   },
   {
     "name": "Fronteira",
     "district": "Portalegre",
-    "slug": "fronteira"
+    "slug": "fronteira",
+    "lat": 39.0728,
+    "lng": -7.6503
   },
   {
     "name": "Funchal",
     "district": "",
-    "slug": "funchal"
+    "slug": "funchal",
+    "lat": 31.6993,
+    "lng": -16.5665
   },
   {
     "name": "Fundão",
     "district": "Castelo Branco",
-    "slug": "fundao"
+    "slug": "fundao",
+    "lat": 40.1042,
+    "lng": -7.473
   },
   {
     "name": "Gavião",
     "district": "Portalegre",
-    "slug": "gaviao"
+    "slug": "gaviao",
+    "lat": 39.4545,
+    "lng": -7.8978
   },
   {
     "name": "Góis",
     "district": "Coimbra",
-    "slug": "gois"
+    "slug": "gois",
+    "lat": 40.0875,
+    "lng": -8.0805
   },
   {
     "name": "Golegã",
     "district": "Santarém",
-    "slug": "golega"
+    "slug": "golega",
+    "lat": 39.3808,
+    "lng": -8.5236
   },
   {
     "name": "Gondomar",
     "district": "Porto",
-    "slug": "gondomar"
+    "slug": "gondomar",
+    "lat": 41.0901,
+    "lng": -8.4627
   },
   {
     "name": "Gouveia",
     "district": "Guarda",
-    "slug": "gouveia"
+    "slug": "gouveia",
+    "lat": 40.4934,
+    "lng": -7.5912
   },
   {
     "name": "Grândola",
     "district": "Setúbal",
-    "slug": "grandola"
+    "slug": "grandola",
+    "lat": 38.1416,
+    "lng": -8.562
   },
   {
     "name": "Guarda",
     "district": "Guarda",
-    "slug": "guarda"
+    "slug": "guarda",
+    "lat": 40.5057,
+    "lng": -7.2222
   },
   {
     "name": "Guimarães",
     "district": "Braga",
-    "slug": "guimaraes"
+    "slug": "guimaraes",
+    "lat": 41.44,
+    "lng": -8.3079
   },
   {
     "name": "Horta",
     "district": "",
-    "slug": "horta"
+    "slug": "horta",
+    "lat": 38.5682,
+    "lng": -28.6951
   },
   {
     "name": "Idanha-a-nova",
     "district": "Castelo Branco",
-    "slug": "idanha-a-nova"
+    "slug": "idanha-a-nova",
+    "lat": 39.9368,
+    "lng": -7.203
   },
   {
     "name": "Ílhavo",
     "district": "Aveiro",
-    "slug": "ilhavo"
+    "slug": "ilhavo",
+    "lat": 40.5977,
+    "lng": -8.6747
   },
   {
     "name": "Lagoa",
     "district": "Faro",
-    "slug": "lagoa"
+    "slug": "lagoa",
+    "lat": 37.1029,
+    "lng": -8.4429
   },
   {
     "name": "Lagoa (açores)",
     "district": "",
-    "slug": "lagoa-acores"
+    "slug": "lagoa-acores",
+    "lat": 37.7341,
+    "lng": -25.5349
   },
   {
     "name": "Lagos",
     "district": "Faro",
-    "slug": "lagos"
+    "slug": "lagos",
+    "lat": 37.1082,
+    "lng": -8.7099
   },
   {
     "name": "Lajes Das Flores",
     "district": "",
-    "slug": "lajes-das-flores"
+    "slug": "lajes-das-flores",
+    "lat": 39.4168,
+    "lng": -31.2333
   },
   {
     "name": "Lajes do Pico",
     "district": "",
-    "slug": "lajes-do-pico"
+    "slug": "lajes-do-pico",
+    "lat": 38.4106,
+    "lng": -28.1789
   },
   {
     "name": "Lamego",
     "district": "Viseu",
-    "slug": "lamego"
+    "slug": "lamego",
+    "lat": 41.0602,
+    "lng": -7.833
   },
   {
     "name": "Leiria",
     "district": "Leiria",
-    "slug": "leiria"
+    "slug": "leiria",
+    "lat": 39.7218,
+    "lng": -8.801
   },
   {
     "name": "Lisboa",
     "district": "Lisboa",
-    "slug": "lisboa"
+    "slug": "lisboa",
+    "lat": 38.768,
+    "lng": -9.1603
   },
   {
     "name": "Loulé",
     "district": "Faro",
-    "slug": "loule"
+    "slug": "loule",
+    "lat": 37.2326,
+    "lng": -8.0215
   },
   {
     "name": "Loures",
     "district": "Lisboa",
-    "slug": "loures"
+    "slug": "loures",
+    "lat": 38.8665,
+    "lng": -9.155
   },
   {
     "name": "Lourinhã",
     "district": "Lisboa",
-    "slug": "lourinha"
+    "slug": "lourinha",
+    "lat": 39.2493,
+    "lng": -9.2604
   },
   {
     "name": "Lousã",
     "district": "Coimbra",
-    "slug": "lousa"
+    "slug": "lousa",
+    "lat": 40.1266,
+    "lng": -8.228
   },
   {
     "name": "Lousada",
     "district": "Porto",
-    "slug": "lousada"
+    "slug": "lousada",
+    "lat": 41.2809,
+    "lng": -8.2709
   },
   {
     "name": "Mação",
     "district": "Santarém",
-    "slug": "macao"
+    "slug": "macao",
+    "lat": 39.6042,
+    "lng": -7.9495
   },
   {
     "name": "Macedo de Cavaleiros",
     "district": "Bragança",
-    "slug": "macedo-de-cavaleiros"
+    "slug": "macedo-de-cavaleiros",
+    "lat": 41.5366,
+    "lng": -6.8993
   },
   {
     "name": "Machico",
     "district": "",
-    "slug": "machico"
+    "slug": "machico",
+    "lat": 32.7473,
+    "lng": -16.7527
   },
   {
     "name": "Madalena",
     "district": "",
-    "slug": "madalena"
+    "slug": "madalena",
+    "lat": 38.489,
+    "lng": -28.4925
   },
   {
     "name": "Mafra",
     "district": "Lisboa",
-    "slug": "mafra"
+    "slug": "mafra",
+    "lat": 38.9593,
+    "lng": -9.2915
   },
   {
     "name": "Maia",
     "district": "Porto",
-    "slug": "maia"
+    "slug": "maia",
+    "lat": 41.2427,
+    "lng": -8.5989
   },
   {
     "name": "Mangualde",
     "district": "Viseu",
-    "slug": "mangualde"
+    "slug": "mangualde",
+    "lat": 40.6052,
+    "lng": -7.6903
   },
   {
     "name": "Manteigas",
     "district": "Guarda",
-    "slug": "manteigas"
+    "slug": "manteigas",
+    "lat": 40.4029,
+    "lng": -7.5069
   },
   {
     "name": "Marco de Canaveses",
     "district": "Porto",
-    "slug": "marco-de-canaveses"
+    "slug": "marco-de-canaveses",
+    "lat": 41.1833,
+    "lng": -8.1553
   },
   {
     "name": "Marinha Grande",
     "district": "Leiria",
-    "slug": "marinha-grande"
+    "slug": "marinha-grande",
+    "lat": 39.7507,
+    "lng": -8.9527
   },
   {
     "name": "Marvão",
     "district": "Portalegre",
-    "slug": "marvao"
+    "slug": "marvao",
+    "lat": 39.4061,
+    "lng": -7.386
   },
   {
     "name": "Matosinhos",
     "district": "Porto",
-    "slug": "matosinhos"
+    "slug": "matosinhos",
+    "lat": 41.2234,
+    "lng": -8.6893
   },
   {
     "name": "Mealhada",
     "district": "Aveiro",
-    "slug": "mealhada"
+    "slug": "mealhada",
+    "lat": 40.3515,
+    "lng": -8.4443
   },
   {
     "name": "Mêda",
     "district": "Guarda",
-    "slug": "meda"
+    "slug": "meda",
+    "lat": 40.9339,
+    "lng": -7.2648
   },
   {
     "name": "Melgaço",
     "district": "Viana do Castelo",
-    "slug": "melgaco"
+    "slug": "melgaco",
+    "lat": 42.0302,
+    "lng": -8.2551
   },
   {
     "name": "Mértola",
     "district": "Beja",
-    "slug": "mertola"
+    "slug": "mertola",
+    "lat": 37.5695,
+    "lng": -7.7415
   },
   {
     "name": "Mesão Frio",
     "district": "Vila Real",
-    "slug": "mesao-frio"
+    "slug": "mesao-frio",
+    "lat": 41.1624,
+    "lng": -7.8783
   },
   {
     "name": "Mira",
     "district": "Coimbra",
-    "slug": "mira"
+    "slug": "mira",
+    "lat": 40.4247,
+    "lng": -8.7268
   },
   {
     "name": "Miranda do Corvo",
     "district": "Coimbra",
-    "slug": "miranda-do-corvo"
+    "slug": "miranda-do-corvo",
+    "lat": 40.1137,
+    "lng": -8.3357
   },
   {
     "name": "Miranda do Douro",
     "district": "Bragança",
-    "slug": "miranda-do-douro"
+    "slug": "miranda-do-douro",
+    "lat": 41.461,
+    "lng": -6.4228
   },
   {
     "name": "Mirandela",
     "district": "Bragança",
-    "slug": "mirandela"
+    "slug": "mirandela",
+    "lat": 41.5064,
+    "lng": -7.2293
   },
   {
     "name": "Mogadouro",
     "district": "Bragança",
-    "slug": "mogadouro"
+    "slug": "mogadouro",
+    "lat": 41.338,
+    "lng": -6.7055
   },
   {
     "name": "Moimenta da Beira",
     "district": "Viseu",
-    "slug": "moimenta-da-beira"
+    "slug": "moimenta-da-beira",
+    "lat": 40.9671,
+    "lng": -7.6362
   },
   {
     "name": "Moita",
     "district": "Setúbal",
-    "slug": "moita"
+    "slug": "moita",
+    "lat": 38.6449,
+    "lng": -9.004
   },
   {
     "name": "Monção",
     "district": "Viana do Castelo",
-    "slug": "moncao"
+    "slug": "moncao",
+    "lat": 42.021,
+    "lng": -8.3519
   },
   {
     "name": "Monchique",
     "district": "Faro",
-    "slug": "monchique"
+    "slug": "monchique",
+    "lat": 37.309,
+    "lng": -8.595
   },
   {
     "name": "Mondim de Basto",
     "district": "Vila Real",
-    "slug": "mondim-de-basto"
+    "slug": "mondim-de-basto",
+    "lat": 41.3767,
+    "lng": -7.932
   },
   {
     "name": "Monforte",
     "district": "Portalegre",
-    "slug": "monforte"
+    "slug": "monforte",
+    "lat": 39.0288,
+    "lng": -7.4297
   },
   {
     "name": "Montalegre",
     "district": "Vila Real",
-    "slug": "montalegre"
+    "slug": "montalegre",
+    "lat": 41.7422,
+    "lng": -7.8935
   },
   {
     "name": "Montemor-o-novo",
     "district": "Évora",
-    "slug": "montemor-o-novo"
+    "slug": "montemor-o-novo",
+    "lat": 38.6472,
+    "lng": -8.2639
   },
   {
     "name": "Montemor-o-velho",
     "district": "Coimbra",
-    "slug": "montemor-o-velho"
+    "slug": "montemor-o-velho",
+    "lat": 40.2081,
+    "lng": -8.6534
   },
   {
     "name": "Montijo",
     "district": "Setúbal",
-    "slug": "montijo"
+    "slug": "montijo",
+    "lat": 38.7354,
+    "lng": -8.7672
   },
   {
     "name": "Mora",
     "district": "Évora",
-    "slug": "mora"
+    "slug": "mora",
+    "lat": 38.9215,
+    "lng": -8.0837
   },
   {
     "name": "Mortágua",
     "district": "Viseu",
-    "slug": "mortagua"
+    "slug": "mortagua",
+    "lat": 40.4411,
+    "lng": -8.2545
   },
   {
     "name": "Moura",
     "district": "Beja",
-    "slug": "moura"
+    "slug": "moura",
+    "lat": 38.1307,
+    "lng": -7.2119
   },
   {
     "name": "Mourão",
     "district": "Évora",
-    "slug": "mourao"
+    "slug": "mourao",
+    "lat": 38.2998,
+    "lng": -7.2812
   },
   {
     "name": "Murça",
     "district": "Vila Real",
-    "slug": "murca"
+    "slug": "murca",
+    "lat": 41.4108,
+    "lng": -7.418
   },
   {
     "name": "Murtosa",
     "district": "Aveiro",
-    "slug": "murtosa"
+    "slug": "murtosa",
+    "lat": 40.7689,
+    "lng": -8.6497
   },
   {
     "name": "Nazaré",
     "district": "Leiria",
-    "slug": "nazare"
+    "slug": "nazare",
+    "lat": 39.5669,
+    "lng": -9.0538
   },
   {
     "name": "Nelas",
     "district": "Viseu",
-    "slug": "nelas"
+    "slug": "nelas",
+    "lat": 40.5188,
+    "lng": -7.8499
   },
   {
     "name": "Nisa",
     "district": "Portalegre",
-    "slug": "nisa"
+    "slug": "nisa",
+    "lat": 39.4865,
+    "lng": -7.6552
   },
   {
     "name": "Nordeste",
     "district": "",
-    "slug": "nordeste"
+    "slug": "nordeste",
+    "lat": 37.8308,
+    "lng": -25.2467
   },
   {
     "name": "Óbidos",
     "district": "Leiria",
-    "slug": "obidos"
+    "slug": "obidos",
+    "lat": 39.3522,
+    "lng": -9.1792
   },
   {
     "name": "Odemira",
     "district": "Beja",
-    "slug": "odemira"
+    "slug": "odemira",
+    "lat": 37.5739,
+    "lng": -8.615
   },
   {
     "name": "Odivelas",
     "district": "Lisboa",
-    "slug": "odivelas"
+    "slug": "odivelas",
+    "lat": 38.7966,
+    "lng": -9.2005
   },
   {
     "name": "Oeiras",
     "district": "Lisboa",
-    "slug": "oeiras"
+    "slug": "oeiras",
+    "lat": 38.6995,
+    "lng": -9.2876
   },
   {
     "name": "Oleiros",
     "district": "Castelo Branco",
-    "slug": "oleiros"
+    "slug": "oleiros",
+    "lat": 39.9324,
+    "lng": -7.8072
   },
   {
     "name": "Olhão",
     "district": "Faro",
-    "slug": "olhao"
+    "slug": "olhao",
+    "lat": 37.1039,
+    "lng": -7.814
   },
   {
     "name": "Oliveira de Azeméis",
     "district": "Aveiro",
-    "slug": "oliveira-de-azemeis"
+    "slug": "oliveira-de-azemeis",
+    "lat": 40.8205,
+    "lng": -8.4746
   },
   {
     "name": "Oliveira de Frades",
     "district": "Viseu",
-    "slug": "oliveira-de-frades"
+    "slug": "oliveira-de-frades",
+    "lat": 40.6966,
+    "lng": -8.232
   },
   {
     "name": "Oliveira do Bairro",
     "district": "Aveiro",
-    "slug": "oliveira-do-bairro"
+    "slug": "oliveira-do-bairro",
+    "lat": 40.5167,
+    "lng": -8.5589
   },
   {
     "name": "Oliveira do Hospital",
     "district": "Coimbra",
-    "slug": "oliveira-do-hospital"
+    "slug": "oliveira-do-hospital",
+    "lat": 40.3628,
+    "lng": -7.8778
   },
   {
     "name": "Ourém",
     "district": "Santarém",
-    "slug": "ourem"
+    "slug": "ourem",
+    "lat": 39.717,
+    "lng": -8.5501
   },
   {
     "name": "Ourique",
     "district": "Beja",
-    "slug": "ourique"
+    "slug": "ourique",
+    "lat": 37.6014,
+    "lng": -8.2887
   },
   {
     "name": "Ovar",
     "district": "Aveiro",
-    "slug": "ovar"
+    "slug": "ovar",
+    "lat": 40.8729,
+    "lng": -8.5788
   },
   {
     "name": "Paços de Ferreira",
     "district": "Porto",
-    "slug": "pacos-de-ferreira"
+    "slug": "pacos-de-ferreira",
+    "lat": 41.2736,
+    "lng": -8.3863
   },
   {
     "name": "Palmela",
     "district": "Setúbal",
-    "slug": "palmela"
+    "slug": "palmela",
+    "lat": 38.5939,
+    "lng": -8.8148
   },
   {
     "name": "Pampilhosa da Serra",
     "district": "Coimbra",
-    "slug": "pampilhosa-da-serra"
+    "slug": "pampilhosa-da-serra",
+    "lat": 40.0798,
+    "lng": -7.9286
   },
   {
     "name": "Paredes",
     "district": "Porto",
-    "slug": "paredes"
+    "slug": "paredes",
+    "lat": 41.1876,
+    "lng": -8.3908
   },
   {
     "name": "Paredes de Coura",
     "district": "Viana do Castelo",
-    "slug": "paredes-de-coura"
+    "slug": "paredes-de-coura",
+    "lat": 41.8957,
+    "lng": -8.5541
   },
   {
     "name": "Pedrógão Grande",
     "district": "Leiria",
-    "slug": "pedrogao-grande"
+    "slug": "pedrogao-grande",
+    "lat": 39.9563,
+    "lng": -8.1773
   },
   {
     "name": "Penacova",
     "district": "Coimbra",
-    "slug": "penacova"
+    "slug": "penacova",
+    "lat": 40.2991,
+    "lng": -8.2712
   },
   {
     "name": "Penafiel",
     "district": "Porto",
-    "slug": "penafiel"
+    "slug": "penafiel",
+    "lat": 41.1788,
+    "lng": -8.2798
   },
   {
     "name": "Penalva do Castelo",
     "district": "Viseu",
-    "slug": "penalva-do-castelo"
+    "slug": "penalva-do-castelo",
+    "lat": 40.6556,
+    "lng": -7.674
   },
   {
     "name": "Penamacor",
     "district": "Castelo Branco",
-    "slug": "penamacor"
+    "slug": "penamacor",
+    "lat": 40.1633,
+    "lng": -7.1685
   },
   {
     "name": "Penedono",
     "district": "Viseu",
-    "slug": "penedono"
+    "slug": "penedono",
+    "lat": 41.0277,
+    "lng": -7.3627
   },
   {
     "name": "Penela",
     "district": "Coimbra",
-    "slug": "penela"
+    "slug": "penela",
+    "lat": 40.005,
+    "lng": -8.3762
   },
   {
     "name": "Peniche",
     "district": "Leiria",
-    "slug": "peniche"
+    "slug": "peniche",
+    "lat": 39.3453,
+    "lng": -9.3512
   },
   {
     "name": "Peso da Régua",
     "district": "Vila Real",
-    "slug": "peso-da-regua"
+    "slug": "peso-da-regua",
+    "lat": 41.1921,
+    "lng": -7.7751
   },
   {
     "name": "Pinhel",
     "district": "Guarda",
-    "slug": "pinhel"
+    "slug": "pinhel",
+    "lat": 40.7501,
+    "lng": -7.1128
   },
   {
     "name": "Pombal",
     "district": "Leiria",
-    "slug": "pombal"
+    "slug": "pombal",
+    "lat": 39.906,
+    "lng": -8.6343
   },
   {
     "name": "Ponta Delgada",
     "district": "",
-    "slug": "ponta-delgada"
+    "slug": "ponta-delgada",
+    "lat": 37.8276,
+    "lng": -25.7177
   },
   {
     "name": "Ponta do Sol",
     "district": "",
-    "slug": "ponta-do-sol"
+    "slug": "ponta-do-sol",
+    "lat": 32.7047,
+    "lng": -17.1048
   },
   {
     "name": "Ponte da Barca",
     "district": "Viana do Castelo",
-    "slug": "ponte-da-barca"
+    "slug": "ponte-da-barca",
+    "lat": 41.8035,
+    "lng": -8.334
   },
   {
     "name": "Ponte de Lima",
     "district": "Viana do Castelo",
-    "slug": "ponte-de-lima"
+    "slug": "ponte-de-lima",
+    "lat": 41.7437,
+    "lng": -8.5926
   },
   {
     "name": "Ponte de Sor",
     "district": "Portalegre",
-    "slug": "ponte-de-sor"
+    "slug": "ponte-de-sor",
+    "lat": 39.2071,
+    "lng": -8.0882
   },
   {
     "name": "Portalegre",
     "district": "Portalegre",
-    "slug": "portalegre"
+    "slug": "portalegre",
+    "lat": 39.2788,
+    "lng": -7.437
   },
   {
     "name": "Portel",
     "district": "Évora",
-    "slug": "portel"
+    "slug": "portel",
+    "lat": 38.3198,
+    "lng": -7.7199
   },
   {
     "name": "Portimão",
     "district": "Faro",
-    "slug": "portimao"
+    "slug": "portimao",
+    "lat": 37.1992,
+    "lng": -8.59
   },
   {
     "name": "Porto",
     "district": "Porto",
-    "slug": "porto"
+    "slug": "porto",
+    "lat": 41.1635,
+    "lng": -8.6637
   },
   {
     "name": "Porto de Mós",
     "district": "Leiria",
-    "slug": "porto-de-mos"
+    "slug": "porto-de-mos",
+    "lat": 39.5634,
+    "lng": -8.8086
   },
   {
     "name": "Porto Moniz",
     "district": "",
-    "slug": "porto-moniz"
+    "slug": "porto-moniz",
+    "lat": 32.831,
+    "lng": -17.1535
   },
   {
     "name": "Porto Santo",
     "district": "",
-    "slug": "porto-santo"
+    "slug": "porto-santo",
+    "lat": 33.0688,
+    "lng": -16.3523
   },
   {
     "name": "Póvoa de Lanhoso",
     "district": "Braga",
-    "slug": "povoa-de-lanhoso"
+    "slug": "povoa-de-lanhoso",
+    "lat": 41.584,
+    "lng": -8.2338
   },
   {
     "name": "Póvoa de Varzim",
     "district": "Porto",
-    "slug": "povoa-de-varzim"
+    "slug": "povoa-de-varzim",
+    "lat": 41.4112,
+    "lng": -8.6912
   },
   {
     "name": "Povoação",
     "district": "",
-    "slug": "povoacao"
+    "slug": "povoacao",
+    "lat": 37.7669,
+    "lng": -25.3062
   },
   {
     "name": "Praia da Vitória",
     "district": "",
-    "slug": "praia-da-vitoria"
+    "slug": "praia-da-vitoria",
+    "lat": 38.758,
+    "lng": -27.1577
   },
   {
     "name": "Proença-a-nova",
     "district": "Castelo Branco",
-    "slug": "proenca-a-nova"
+    "slug": "proenca-a-nova",
+    "lat": 39.7191,
+    "lng": -7.8443
   },
   {
     "name": "Redondo",
     "district": "Évora",
-    "slug": "redondo"
+    "slug": "redondo",
+    "lat": 38.6229,
+    "lng": -7.6083
   },
   {
     "name": "Reguengos de Monsaraz",
     "district": "Évora",
-    "slug": "reguengos-de-monsaraz"
+    "slug": "reguengos-de-monsaraz",
+    "lat": 38.4133,
+    "lng": -7.4431
   },
   {
     "name": "Resende",
     "district": "Viseu",
-    "slug": "resende"
+    "slug": "resende",
+    "lat": 41.0924,
+    "lng": -7.9159
   },
   {
     "name": "Ribeira Brava",
     "district": "",
-    "slug": "ribeira-brava"
+    "slug": "ribeira-brava",
+    "lat": 32.6892,
+    "lng": -17.0413
   },
   {
     "name": "Ribeira de Pena",
     "district": "Vila Real",
-    "slug": "ribeira-de-pena"
+    "slug": "ribeira-de-pena",
+    "lat": 41.5223,
+    "lng": -7.7833
   },
   {
     "name": "Ribeira Grande",
     "district": "",
-    "slug": "ribeira-grande"
+    "slug": "ribeira-grande",
+    "lat": 37.8141,
+    "lng": -25.4327
   },
   {
     "name": "Rio Maior",
     "district": "Santarém",
-    "slug": "rio-maior"
+    "slug": "rio-maior",
+    "lat": 39.3233,
+    "lng": -8.8926
   },
   {
     "name": "Sabrosa",
     "district": "Vila Real",
-    "slug": "sabrosa"
+    "slug": "sabrosa",
+    "lat": 41.2561,
+    "lng": -7.6113
   },
   {
     "name": "Sabugal",
     "district": "Guarda",
-    "slug": "sabugal"
+    "slug": "sabugal",
+    "lat": 40.3528,
+    "lng": -7.117
   },
   {
     "name": "Salvaterra de Magos",
     "district": "Santarém",
-    "slug": "salvaterra-de-magos"
+    "slug": "salvaterra-de-magos",
+    "lat": 39.0571,
+    "lng": -8.6631
   },
   {
     "name": "Santa Comba Dão",
     "district": "Viseu",
-    "slug": "santa-comba-dao"
+    "slug": "santa-comba-dao",
+    "lat": 40.4107,
+    "lng": -8.107
   },
   {
     "name": "Santa Cruz",
     "district": "",
-    "slug": "santa-cruz"
+    "slug": "santa-cruz",
+    "lat": 32.6196,
+    "lng": -16.7315
   },
   {
     "name": "Santa Cruz da Graciosa",
     "district": "",
-    "slug": "santa-cruz-da-graciosa"
+    "slug": "santa-cruz-da-graciosa",
+    "lat": 39.0542,
+    "lng": -28.0055
   },
   {
     "name": "Santa Cruz Das Flores",
     "district": "",
-    "slug": "santa-cruz-das-flores"
+    "slug": "santa-cruz-das-flores",
+    "lat": 39.4784,
+    "lng": -31.1744
   },
   {
     "name": "Santa Maria da Feira",
     "district": "Aveiro",
-    "slug": "santa-maria-da-feira"
+    "slug": "santa-maria-da-feira",
+    "lat": 40.9628,
+    "lng": -8.4877
   },
   {
     "name": "Santa Marta de Penaguião",
     "district": "Vila Real",
-    "slug": "santa-marta-de-penaguiao"
+    "slug": "santa-marta-de-penaguiao",
+    "lat": 41.2334,
+    "lng": -7.8102
   },
   {
     "name": "Santana",
     "district": "",
-    "slug": "santana"
+    "slug": "santana",
+    "lat": 32.7936,
+    "lng": -16.8855
   },
   {
     "name": "Santarém",
     "district": "Santarém",
-    "slug": "santarem"
+    "slug": "santarem",
+    "lat": 39.3377,
+    "lng": -8.7498
   },
   {
     "name": "Santiago do Cacém",
     "district": "Setúbal",
-    "slug": "santiago-do-cacem"
+    "slug": "santiago-do-cacem",
+    "lat": 37.9649,
+    "lng": -8.5774
   },
   {
     "name": "Santo Tirso",
     "district": "Porto",
-    "slug": "santo-tirso"
+    "slug": "santo-tirso",
+    "lat": 41.349,
+    "lng": -8.4189
   },
   {
     "name": "São Brás de Alportel",
     "district": "Faro",
-    "slug": "sao-bras-de-alportel"
+    "slug": "sao-bras-de-alportel",
+    "lat": 37.2025,
+    "lng": -7.8827
   },
   {
     "name": "São João da Madeira",
     "district": "Aveiro",
-    "slug": "sao-joao-da-madeira"
+    "slug": "sao-joao-da-madeira",
+    "lat": 40.8921,
+    "lng": -8.491
   },
   {
     "name": "São João da Pesqueira",
     "district": "Viseu",
-    "slug": "sao-joao-da-pesqueira"
+    "slug": "sao-joao-da-pesqueira",
+    "lat": 41.1005,
+    "lng": -7.4445
   },
   {
     "name": "São Pedro do Sul",
     "district": "Viseu",
-    "slug": "sao-pedro-do-sul"
+    "slug": "sao-pedro-do-sul",
+    "lat": 40.8366,
+    "lng": -8.0642
   },
   {
     "name": "São Roque do Pico",
     "district": "",
-    "slug": "sao-roque-do-pico"
+    "slug": "sao-roque-do-pico",
+    "lat": 38.5073,
+    "lng": -28.2836
   },
   {
     "name": "São Vicente",
     "district": "",
-    "slug": "sao-vicente"
+    "slug": "sao-vicente",
+    "lat": 32.8109,
+    "lng": -17.0068
   },
   {
     "name": "Sardoal",
     "district": "Santarém",
-    "slug": "sardoal"
+    "slug": "sardoal",
+    "lat": 39.5587,
+    "lng": -8.1352
   },
   {
     "name": "Sátão",
     "district": "Viseu",
-    "slug": "satao"
+    "slug": "satao",
+    "lat": 40.7749,
+    "lng": -7.6929
   },
   {
     "name": "Seia",
     "district": "Guarda",
-    "slug": "seia"
+    "slug": "seia",
+    "lat": 40.3874,
+    "lng": -7.7329
   },
   {
     "name": "Seixal",
     "district": "Setúbal",
-    "slug": "seixal"
+    "slug": "seixal",
+    "lat": 38.6118,
+    "lng": -9.1306
   },
   {
     "name": "Sernancelhe",
     "district": "Viseu",
-    "slug": "sernancelhe"
+    "slug": "sernancelhe",
+    "lat": 40.8928,
+    "lng": -7.5063
   },
   {
     "name": "Serpa",
     "district": "Beja",
-    "slug": "serpa"
+    "slug": "serpa",
+    "lat": 37.9034,
+    "lng": -7.5043
   },
   {
     "name": "Sertã",
     "district": "Castelo Branco",
-    "slug": "serta"
+    "slug": "serta",
+    "lat": 39.8028,
+    "lng": -8.1003
   },
   {
     "name": "Sesimbra",
     "district": "Setúbal",
-    "slug": "sesimbra"
+    "slug": "sesimbra",
+    "lat": 38.4563,
+    "lng": -9.1279
   },
   {
     "name": "Setúbal",
     "district": "Setúbal",
-    "slug": "setubal"
+    "slug": "setubal",
+    "lat": 38.5143,
+    "lng": -8.9559
   },
   {
     "name": "Sever do Vouga",
     "district": "Aveiro",
-    "slug": "sever-do-vouga"
+    "slug": "sever-do-vouga",
+    "lat": 40.7376,
+    "lng": -8.3645
   },
   {
     "name": "Silves",
     "district": "Faro",
-    "slug": "silves"
+    "slug": "silves",
+    "lat": 37.2697,
+    "lng": -8.3417
   },
   {
     "name": "Sines",
     "district": "Setúbal",
-    "slug": "sines"
+    "slug": "sines",
+    "lat": 37.9329,
+    "lng": -8.8365
   },
   {
     "name": "Sintra",
     "district": "Lisboa",
-    "slug": "sintra"
+    "slug": "sintra",
+    "lat": 38.8368,
+    "lng": -9.3545
   },
   {
     "name": "Sobral de Monte Agraço",
     "district": "Lisboa",
-    "slug": "sobral-de-monte-agraco"
+    "slug": "sobral-de-monte-agraco",
+    "lat": 38.9874,
+    "lng": -9.1679
   },
   {
     "name": "Soure",
     "district": "Coimbra",
-    "slug": "soure"
+    "slug": "soure",
+    "lat": 40.0851,
+    "lng": -8.6281
   },
   {
     "name": "Sousel",
     "district": "Portalegre",
-    "slug": "sousel"
+    "slug": "sousel",
+    "lat": 38.9868,
+    "lng": -7.7375
   },
   {
     "name": "Tábua",
     "district": "Coimbra",
-    "slug": "tabua"
+    "slug": "tabua",
+    "lat": 40.3294,
+    "lng": -8.0111
   },
   {
     "name": "Tabuaço",
     "district": "Viseu",
-    "slug": "tabuaco"
+    "slug": "tabuaco",
+    "lat": 41.1,
+    "lng": -7.5521
   },
   {
     "name": "Tarouca",
     "district": "Viseu",
-    "slug": "tarouca"
+    "slug": "tarouca",
+    "lat": 41.032,
+    "lng": -7.7544
   },
   {
     "name": "Tavira",
     "district": "Faro",
-    "slug": "tavira"
+    "slug": "tavira",
+    "lat": 37.251,
+    "lng": -7.7581
   },
   {
     "name": "Terras de Bouro",
     "district": "Braga",
-    "slug": "terras-de-bouro"
+    "slug": "terras-de-bouro",
+    "lat": 41.7388,
+    "lng": -8.1902
   },
   {
     "name": "Tomar",
     "district": "Santarém",
-    "slug": "tomar"
+    "slug": "tomar",
+    "lat": 39.6253,
+    "lng": -8.389
   },
   {
     "name": "Tondela",
     "district": "Viseu",
-    "slug": "tondela"
+    "slug": "tondela",
+    "lat": 40.5261,
+    "lng": -8.1557
   },
   {
     "name": "Torre de Moncorvo",
     "district": "Bragança",
-    "slug": "torre-de-moncorvo"
+    "slug": "torre-de-moncorvo",
+    "lat": 41.1819,
+    "lng": -7.0251
   },
   {
     "name": "Torres Novas",
     "district": "Santarém",
-    "slug": "torres-novas"
+    "slug": "torres-novas",
+    "lat": 39.4969,
+    "lng": -8.5482
   },
   {
     "name": "Torres Vedras",
     "district": "Lisboa",
-    "slug": "torres-vedras"
+    "slug": "torres-vedras",
+    "lat": 39.0925,
+    "lng": -9.2866
   },
   {
     "name": "Trancoso",
     "district": "Guarda",
-    "slug": "trancoso"
+    "slug": "trancoso",
+    "lat": 40.8085,
+    "lng": -7.3238
   },
   {
     "name": "Trofa",
     "district": "Porto",
-    "slug": "trofa"
+    "slug": "trofa",
+    "lat": 41.3029,
+    "lng": -8.5657
   },
   {
     "name": "Vagos",
     "district": "Aveiro",
-    "slug": "vagos"
+    "slug": "vagos",
+    "lat": 40.5003,
+    "lng": -8.6699
   },
   {
     "name": "Vale de Cambra",
     "district": "Aveiro",
-    "slug": "vale-de-cambra"
+    "slug": "vale-de-cambra",
+    "lat": 40.8423,
+    "lng": -8.3631
   },
   {
     "name": "Valença",
     "district": "Viana do Castelo",
-    "slug": "valenca"
+    "slug": "valenca",
+    "lat": 41.9991,
+    "lng": -8.6093
   },
   {
     "name": "Valongo",
     "district": "Porto",
-    "slug": "valongo"
+    "slug": "valongo",
+    "lat": 41.2143,
+    "lng": -8.4881
   },
   {
     "name": "Valpaços",
     "district": "Vila Real",
-    "slug": "valpacos"
+    "slug": "valpacos",
+    "lat": 41.6093,
+    "lng": -7.3111
   },
   {
     "name": "Velas",
     "district": "",
-    "slug": "velas"
+    "slug": "velas",
+    "lat": 38.6772,
+    "lng": -28.1541
   },
   {
     "name": "Vendas Novas",
     "district": "Évora",
-    "slug": "vendas-novas"
+    "slug": "vendas-novas",
+    "lat": 38.6585,
+    "lng": -8.505
   },
   {
     "name": "Viana do Alentejo",
     "district": "Évora",
-    "slug": "viana-do-alentejo"
+    "slug": "viana-do-alentejo",
+    "lat": 38.3807,
+    "lng": -8.0633
   },
   {
     "name": "Viana do Castelo",
     "district": "Viana do Castelo",
-    "slug": "viana-do-castelo"
+    "slug": "viana-do-castelo",
+    "lat": 41.7142,
+    "lng": -8.7834
   },
   {
     "name": "Vidigueira",
     "district": "Beja",
-    "slug": "vidigueira"
+    "slug": "vidigueira",
+    "lat": 38.1652,
+    "lng": -7.7376
   },
   {
     "name": "Vieira do Minho",
     "district": "Braga",
-    "slug": "vieira-do-minho"
+    "slug": "vieira-do-minho",
+    "lat": 41.6218,
+    "lng": -8.1174
   },
   {
     "name": "Vila de Rei",
     "district": "Castelo Branco",
-    "slug": "vila-de-rei"
+    "slug": "vila-de-rei",
+    "lat": 39.68,
+    "lng": -8.1432
   },
   {
     "name": "Vila do Bispo",
     "district": "Faro",
-    "slug": "vila-do-bispo"
+    "slug": "vila-do-bispo",
+    "lat": 37.0694,
+    "lng": -8.9099
   },
   {
     "name": "Vila do Conde",
     "district": "Porto",
-    "slug": "vila-do-conde"
+    "slug": "vila-do-conde",
+    "lat": 41.3365,
+    "lng": -8.7038
   },
   {
     "name": "Vila do Porto",
     "district": "",
-    "slug": "vila-do-porto"
+    "slug": "vila-do-porto",
+    "lat": 36.9722,
+    "lng": -25.104
   },
   {
     "name": "Vila Flor",
     "district": "Bragança",
-    "slug": "vila-flor"
+    "slug": "vila-flor",
+    "lat": 41.3043,
+    "lng": -7.1606
   },
   {
     "name": "Vila Franca de Xira",
     "district": "Lisboa",
-    "slug": "vila-franca-de-xira"
+    "slug": "vila-franca-de-xira",
+    "lat": 38.9595,
+    "lng": -9.0256
   },
   {
     "name": "Vila Franca do Campo",
     "district": "",
-    "slug": "vila-franca-do-campo"
+    "slug": "vila-franca-do-campo",
+    "lat": 37.7476,
+    "lng": -25.4173
   },
   {
     "name": "Vila Nova da Barquinha",
     "district": "Santarém",
-    "slug": "vila-nova-da-barquinha"
+    "slug": "vila-nova-da-barquinha",
+    "lat": 39.4894,
+    "lng": -8.415
   },
   {
     "name": "Vila Nova de Cerveira",
     "district": "Viana do Castelo",
-    "slug": "vila-nova-de-cerveira"
+    "slug": "vila-nova-de-cerveira",
+    "lat": 41.8892,
+    "lng": -8.7112
   },
   {
     "name": "Vila Nova de Famalicão",
     "district": "Braga",
-    "slug": "vila-nova-de-famalicao"
+    "slug": "vila-nova-de-famalicao",
+    "lat": 41.3976,
+    "lng": -8.5119
   },
   {
     "name": "Vila Nova de Foz Côa",
     "district": "Guarda",
-    "slug": "vila-nova-de-foz-coa"
+    "slug": "vila-nova-de-foz-coa",
+    "lat": 41.0501,
+    "lng": -7.2186
   },
   {
     "name": "Vila Nova de Gaia",
     "district": "Porto",
-    "slug": "vila-nova-de-gaia"
+    "slug": "vila-nova-de-gaia",
+    "lat": 41.0556,
+    "lng": -8.5822
   },
   {
     "name": "Vila Nova de Paiva",
     "district": "Viseu",
-    "slug": "vila-nova-de-paiva"
+    "slug": "vila-nova-de-paiva",
+    "lat": 40.8655,
+    "lng": -7.7735
   },
   {
     "name": "Vila Nova de Poiares",
     "district": "Coimbra",
-    "slug": "vila-nova-de-poiares"
+    "slug": "vila-nova-de-poiares",
+    "lat": 40.2174,
+    "lng": -8.2473
   },
   {
     "name": "Vila Pouca de Aguiar",
     "district": "Vila Real",
-    "slug": "vila-pouca-de-aguiar"
+    "slug": "vila-pouca-de-aguiar",
+    "lat": 41.5279,
+    "lng": -7.636
   },
   {
     "name": "Vila Real",
     "district": "Vila Real",
-    "slug": "vila-real"
+    "slug": "vila-real",
+    "lat": 41.251,
+    "lng": -7.7294
   },
   {
     "name": "Vila Real de Santo António",
     "district": "Faro",
-    "slug": "vila-real-de-santo-antonio"
+    "slug": "vila-real-de-santo-antonio",
+    "lat": 37.194,
+    "lng": -7.5147
   },
   {
     "name": "Vila Velha de Ródão",
     "district": "Castelo Branco",
-    "slug": "vila-velha-de-rodao"
+    "slug": "vila-velha-de-rodao",
+    "lat": 39.6967,
+    "lng": -7.6925
   },
   {
     "name": "Vila Verde",
     "district": "Braga",
-    "slug": "vila-verde"
+    "slug": "vila-verde",
+    "lat": 41.6933,
+    "lng": -8.4207
   },
   {
     "name": "Vila Viçosa",
     "district": "Évora",
-    "slug": "vila-vicosa"
+    "slug": "vila-vicosa",
+    "lat": 38.7795,
+    "lng": -7.3251
   },
   {
     "name": "Vimioso",
     "district": "Bragança",
-    "slug": "vimioso"
+    "slug": "vimioso",
+    "lat": 41.5429,
+    "lng": -6.5446
   },
   {
     "name": "Vinhais",
     "district": "Bragança",
-    "slug": "vinhais"
+    "slug": "vinhais",
+    "lat": 41.7968,
+    "lng": -7.0315
   },
   {
     "name": "Viseu",
     "district": "Viseu",
-    "slug": "viseu"
+    "slug": "viseu",
+    "lat": 40.6966,
+    "lng": -7.8805
   },
   {
     "name": "Vizela",
     "district": "Braga",
-    "slug": "vizela"
+    "slug": "vizela",
+    "lat": 41.3783,
+    "lng": -8.287
   },
   {
     "name": "Vouzela",
     "district": "Viseu",
-    "slug": "vouzela"
+    "slug": "vouzela",
+    "lat": 40.6769,
+    "lng": -8.1539
   }
 ]

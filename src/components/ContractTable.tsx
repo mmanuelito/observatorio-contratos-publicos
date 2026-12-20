@@ -423,8 +423,11 @@ export const ContractTable: React.FC<ContractTableProps> = ({
         </div>
       </div>
 
-      {/* Responsive Table (fits cleanly without clipping Ficha column at ~1000px!) */}
-      <div className="overflow-x-auto rounded-xl border border-slate-200/80">
+      {/* Responsive Table */}
+      <p className="sm:hidden text-[10px] text-slate-400 -mb-2 flex items-center gap-1">
+        <span>← Deslize horizontalmente para ver todas as colunas →</span>
+      </p>
+      <div className="overflow-x-auto rounded-xl border border-slate-200/80 -mx-1 sm:mx-0">
         <table className="w-full table-fixed min-w-[780px] text-left border-collapse font-sans text-xs">
           <thead>
             <tr className="bg-slate-50/90 border-b border-slate-200/80 text-slate-500 font-bold uppercase tracking-wider select-none text-[10px]">

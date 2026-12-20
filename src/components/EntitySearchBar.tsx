@@ -226,7 +226,7 @@ export const EntitySearchBar: React.FC<EntitySearchBarProps> = ({
             if (!isOpen) setIsOpen(true);
           }}
           onKeyDown={handleKeyDown}
-          placeholder="Pesquisar qualquer entidade por nome ou NIF (ex: Câmara Lisboa, evora, hosp santa maria, 501155996)..."
+          placeholder="Pesquisar entidade por nome ou NIF (ex: Lisboa, evora, ULS, 500051070)..."
           className={`flex-1 min-w-0 bg-transparent focus:outline-none placeholder:text-slate-400 ${
             isHero ? 'text-sm font-medium' : 'text-xs font-medium'
           }`}

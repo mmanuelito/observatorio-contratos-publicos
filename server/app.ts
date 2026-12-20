@@ -3,6 +3,7 @@ import {
   EntityRegistry,
   EntitySearchResult,
   analyzeUserQuery,
+  findNearbyMunicipalities,
   inferEntityCategory,
   pickBestDisplayName,
   scoreEntityCandidate,
@@ -35,6 +36,8 @@ const listCache = new Map<
 const searchCache = new Map<string, CacheEntry<EntitySearchResult[]>>();
 const detailCache = new Map<string, CacheEntry<any>>();
 const nifProfileCache = new Map<string, CacheEntry<any>>();
+const nearbyCache = new Map<string, CacheEntry<any>>();
+const NEARBY_CACHE_TTL_MS = 6 * 60 * 60 * 1000; // 6 horas
 
 export const entityRegistry = new EntityRegistry();
 
@@ -254,6 +257,165 @@ export function createApiApp() {
       results: entityRegistry.getFeatured(),
       totalCached: entityRegistry.getAll().length,
     });
+  });
+
+  // ── Entidades públicas da região do utilizador (via coordenadas GPS/dispositivo) ──
+  app.get("/api/entities/nearby", async (req, res) => {
+    const lat = Number(req.query.lat);
+    const lng = Number(req.query.lng);
+
+    if (
+      !Number.isFinite(lat) ||
+      !Number.isFinite(lng) ||
+      lat < -90 ||
+      lat > 90 ||
+      lng < -180 ||
+      lng > 180
+    ) {
+      res.status(400).json({ error: "Coordenadas inválidas." });
+      return;
+    }
+
+    const nearbyMuns = findNearbyMunicipalities(lat, lng, 4);
+    const closest = nearbyMuns[0];
+
+    if (!closest || closest.distanceKm > 150) {
+      res.json({
+        outsidePortugal: true,
+        region: null,
+        results: [],
+      });
+      return;
+    }
+
+    const cacheKey = `${closest.slug}`;
+    const cached = nearbyCache.get(cacheKey);
+    if (cached && cached.expiresAt > Date.now()) {
+      res.json(cached.data);
+      return;
+    }
+
+    // Build up to 2 search terms: closest municipality + district capital (if distinct)
+    const searchTerms = [closest.name];
+    if (
+      closest.district &&
+      normText(closest.district) !== normText(closest.name) &&
+      closest.distanceKm <= 100
+    ) {
+      searchTerms.push(closest.district);
+    }
+
+    const discovered = new Map<
+      string,
+      { nif: string; variants: string[]; count: number; isClosestMun: boolean }
+    >();
+
+    // Also seed from local registry for instant hits matching municipality or district
+    const closestNorm = normText(closest.name);
+    const districtNorm = normText(closest.district);
+    for (const ent of entityRegistry.getAll()) {
+      const eNorm = normText(ent.name);
+      const dNorm = normText(ent.district || "");
+      if (eNorm.includes(closestNorm) || (districtNorm && dNorm === districtNorm)) {
+        discovered.set(ent.nif, {
+          nif: ent.nif,
+          variants: [...ent.variants],
+          count: ent.hits,
+          isClosestMun: eNorm.includes(closestNorm),
+        });
+      }
+    }
+
+    // Query API Aberta for real active entities in the user's region
+    for (const term of searchTerms.slice(0, 2)) {
+      if (rateLimitState.remaining <= 3 && Date.now() < rateLimitState.resetAt) break;
+      try {
+        const url = `${API_ABERTA_BASE}/contracts/search?q=${encodeURIComponent(term)}&limit=100`;
+        const payload: any = await fetchJson(url, 10000);
+        const items = Array.isArray(payload?.data) ? payload.data : [];
+
+        for (const item of items) {
+          const parsed = splitEntityString(item?.contractingEntity);
+          if (!parsed) continue;
+          const isLocal = normText(parsed.name).includes(closestNorm);
+          const isDistrict =
+            districtNorm && normText(parsed.name).includes(districtNorm);
+          if (!isLocal && !isDistrict) continue;
+
+          const ex = discovered.get(parsed.nif);
+          if (ex) {
+            if (!ex.variants.includes(parsed.name)) ex.variants.push(parsed.name);
+            ex.count += 1;
+            if (isLocal) ex.isClosestMun = true;
+          } else {
+            discovered.set(parsed.nif, {
+              nif: parsed.nif,
+              variants: [parsed.name],
+              count: 1,
+              isClosestMun: isLocal,
+            });
+          }
+          entityRegistry.record(parsed.nif, parsed.name, 1, closest.district);
+        }
+      } catch {
+        // Non-fatal: continue with what we already discovered
+      }
+    }
+
+    const results: EntitySearchResult[] = [...discovered.values()]
+      .map((entry) => {
+        const displayName = pickBestDisplayName(entry.variants);
+        const category = inferEntityCategory(displayName);
+        const catBonus =
+          category === "Município"
+            ? 25
+            : category === "Saúde"
+            ? 18
+            : category === "Educação"
+            ? 15
+            : category === "Freguesia"
+            ? 10
+            : 5;
+        const score = (entry.isClosestMun ? 40 : 15) + catBonus + Math.min(20, entry.count);
+        return {
+          nif: entry.nif,
+          name: displayName,
+          category,
+          district: closest.district,
+          matchScore: Math.min(99, score),
+          matchType: "upstream" as const,
+          matchReason: entry.isClosestMun
+            ? `Em ${closest.name}`
+            : `Região de ${closest.district}`,
+          sampleContracts: entry.count,
+        };
+      })
+      .sort((a, b) => b.matchScore - a.matchScore)
+      .slice(0, 12);
+
+    const responsePayload = {
+      outsidePortugal: false,
+      region: {
+        municipality: closest.name,
+        district: closest.district,
+        distanceKm: closest.distanceKm,
+        nearbyMunicipalities: nearbyMuns.map((m) => ({
+          name: m.name,
+          district: m.district,
+          distanceKm: m.distanceKm,
+        })),
+      },
+      results,
+    };
+
+    if (results.length > 0) {
+      nearbyCache.set(cacheKey, {
+        expiresAt: Date.now() + NEARBY_CACHE_TTL_MS,
+        data: responsePayload,
+      });
+    }
+
+    res.json(responsePayload);
   });
 
   // ── Pesquisa inteligente de entidades (por Nome fuzzy ou NIF) ──

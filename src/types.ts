@@ -19,6 +19,21 @@ export interface EntitySearchResult {
   sampleContracts?: number;
 }
 
+export interface NearbyRegionResponse {
+  outsidePortugal: boolean;
+  region: {
+    municipality: string;
+    district: string;
+    distanceKm: number;
+    nearbyMunicipalities: Array<{
+      name: string;
+      district: string;
+      distanceKm: number;
+    }>;
+  } | null;
+  results: EntitySearchResult[];
+}
+
 export interface ActiveEntity {
   nif: string;
   name: string;

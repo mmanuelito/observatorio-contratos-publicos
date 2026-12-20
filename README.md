@@ -18,9 +18,11 @@ Este projeto tem como objetivo:
 ## ✨ Funcionalidades Principais
 
 - **🔎 Pesquisa Inteligente por Nome (Fuzzy) ou NIF**
-  - Pesquisa por nome mesmo com **erros ortográficos**, **falta de acentos** ou **abreviaturas** (ex.: `cm lisba`, `evora`, `aronches`, `uls coimbra`, `hosp santa maria`, `univ evora`, ou NIF de 9 dígitos).
-  - Usa distância *Damerau-Levenshtein*, similaridade por bigramas (*Dice*), expansão de siglas (`CM`, `ULS`, `JF`, `UF`, `SCM`, `Univ.`, `Hosp.`) e índice estático dos **308 municípios portugueses**.
-  - Histórico local de entidades recentes e atalhos rápidos para entidades de referência.
+  - Sem entidade pré-definida: ao abrir a aplicação, é apresentado um ecrã inicial limpo para pesquisar qualquer entidade (ou escolher entre entidades da sua região, caso autorize a localização).
+  - Pesquisa por nome mesmo com **erros ortográficos**, **falta de acentos** ou **abreviaturas** (ex.: `cm lisba`, `evora`, `uls coimbra`, `hosp santa maria`, `univ evora`, ou NIF de 9 dígitos).
+  - Usa distância *Damerau-Levenshtein*, similaridade por bigramas (*Dice*), expansão de siglas (`CM`, `ULS`, `JF`, `UF`, `SCM`, `Univ.`, `Hosp.`) e índice estático com coordenadas dos **308 municípios portugueses**.
+  - **Geolocalização opcional:** se o utilizador conceder acesso à localização do dispositivo, o sistema mostra automaticamente entidades públicas da sua região; se recusar, mantém o ecrã inicial de pesquisa.
+  - Design **responsivo**, adaptado a telemóvel, tablet e desktop.
 
 - **📅 Ano Corrente Automático + Histórico Multi-Anual**
   - Ao selecionar uma entidade, o dashboard carrega automaticamente os contratos do **ano corrente**.
@@ -66,6 +68,7 @@ Este projeto tem como objetivo:
 ### Endpoints Internos (`/api`)
 - `GET /api/health` — estado da ligação à API Aberta e total de entidades em cache.
 - `GET /api/entities/featured` — sugestões rápidas de entidades públicas.
+- `GET /api/entities/nearby?lat=<lat>&lng=<lng>` — entidades públicas da região do utilizador (com base nas coordenadas opcionais do dispositivo).
 - `GET /api/entities/search?q=<nome|nif>` — pesquisa inteligente (fuzzy por nome ou exata/parcial por NIF).
 - `GET /api/entity/:nif` — perfil oficial de uma entidade (morada/localidade via NIF).
 - `GET /api/base-gov?nif=<nif>&year=<ano>` — contratos da entidade para o ano indicado (até 500 por pedido por defeito, para respeitar o rate limit anónimo de 30 req/min).
@@ -149,8 +152,9 @@ npx vercel --prod
 
 ---
 
-## ⚖️ Fonte dos Dados e Nota Legal
+## ⚖️ Fonte dos Dados, Termos de Uso e Nota Legal
 
 - Os dados são obtidos em tempo real através da **API Aberta** (`apiaberta.pt`), que sincroniza diariamente a informação pública do **Portal BASE** (`base.gov.pt` / IMPIC).
 - A categorização por áreas de investimento é calculada automaticamente por heurísticas sobre o objeto do contrato e o código CPV; tem caráter analítico e informativo.
 - Desenvolvido tendo como referência o **Código dos Contratos Públicos (Decreto-Lei n.º 111-B/2017)**.
+- Consulte os **[Termos de Uso e Isenção de Responsabilidade](TERMOS_DE_USO.md)** — o autor não assume qualquer responsabilidade sobre a utilização que cada utilizador possa fazer da aplicação ou dos dados apresentados.

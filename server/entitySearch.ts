@@ -6,6 +6,39 @@ export interface MunicipalityRef {
   name: string;
   district: string;
   slug: string;
+  lat: number;
+  lng: number;
+}
+
+export interface NearbyMunicipality extends MunicipalityRef {
+  distanceKm: number;
+}
+
+function haversineKm(lat1: number, lng1: number, lat2: number, lng2: number): number {
+  const R = 6371;
+  const toRad = (d: number) => (d * Math.PI) / 180;
+  const dLat = toRad(lat2 - lat1);
+  const dLng = toRad(lng2 - lng1);
+  const a =
+    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos(toRad(lat1)) *
+      Math.cos(toRad(lat2)) *
+      Math.sin(dLng / 2) *
+      Math.sin(dLng / 2);
+  return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+}
+
+export function findNearbyMunicipalities(
+  lat: number,
+  lng: number,
+  limit = 4
+): NearbyMunicipality[] {
+  return MUNICIPALITIES.map((m) => ({
+    ...m,
+    distanceKm: Math.round(haversineKm(lat, lng, m.lat, m.lng) * 10) / 10,
+  }))
+    .sort((a, b) => a.distanceKm - b.distanceKm)
+    .slice(0, limit);
 }
 
 export type EntityCategory =
@@ -759,14 +792,14 @@ export class EntityRegistry {
 
   getFeatured(): EntitySearchResult[] {
     const featuredNifs = [
-      '501155996', // Município de Arronches
       '500051070', // Município de Lisboa
-      '504828576', // Município de Évora
       '506901173', // Município de Braga
       '506415082', // Município de Coimbra
+      '504828576', // Município de Évora
       '508481287', // ULS Santa Maria
       '501617582', // Universidade de Coimbra
       '503933813', // Infraestruturas de Portugal
+      '501294104', // Município de Setúbal
     ];
     return featuredNifs
       .map((nif) => this.map.get(nif))
