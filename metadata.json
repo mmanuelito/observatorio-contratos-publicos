@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard de Contratos Públicos",
+  "description": "Dashboard analítico e interativo para análise de contratos públicos portugueses (dados extraídos do Portal Base).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

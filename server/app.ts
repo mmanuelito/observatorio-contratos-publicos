@@ -1,0 +1,688 @@
+import express from "express";
+import {
+  EntityRegistry,
+  EntitySearchResult,
+  analyzeUserQuery,
+  inferEntityCategory,
+  pickBestDisplayName,
+  scoreEntityCandidate,
+  splitEntityString,
+  normText,
+} from "./entitySearch";
+
+// ---------------------------------------------------------------------------
+// API Aberta (dados sincronizados diariamente do Portal BASE.gov.pt)
+// ---------------------------------------------------------------------------
+const API_ABERTA_ROOT = "https://api.apiaberta.pt/v1";
+const API_ABERTA_BASE = `${API_ABERTA_ROOT}/base`;
+const PAGE_LIMIT = 100;
+const DEFAULT_MAX_PAGES = 5; // Até 500 contratos por pedido/ano
+const ABSOLUTE_MAX_PAGES = 8; // Até 800 contratos quando pedido explicitamente
+const LIST_CACHE_TTL_MS = 30 * 60 * 1000; // 30 minutos
+const SEARCH_CACHE_TTL_MS = 30 * 60 * 1000; // 30 minutos
+const DETAIL_CACHE_TTL_MS = 60 * 60 * 1000; // 60 minutos
+const NIF_CACHE_TTL_MS = 24 * 60 * 60 * 1000; // 24 horas
+
+interface CacheEntry<T> {
+  expiresAt: number;
+  data: T;
+}
+
+const listCache = new Map<
+  string,
+  CacheEntry<{ contracts: any[]; totalRemote: number; isTruncated: boolean }>
+>();
+const searchCache = new Map<string, CacheEntry<EntitySearchResult[]>>();
+const detailCache = new Map<string, CacheEntry<any>>();
+const nifProfileCache = new Map<string, CacheEntry<any>>();
+
+export const entityRegistry = new EntityRegistry();
+
+// Opcional: permite usar uma chave gratuita da API Aberta via variável de ambiente
+function getUpstreamHeaders(): Record<string, string> {
+  const headers: Record<string, string> = {
+    Accept: "application/json",
+    "User-Agent": "dashboard-contratos-publicos/2.0",
+  };
+  if (process.env.API_ABERTA_KEY) {
+    headers["X-API-Key"] = process.env.API_ABERTA_KEY;
+  }
+  return headers;
+}
+
+let rateLimitState = { remaining: 30, resetAt: 0 };
+
+async function fetchJson(url: string, timeoutMs = 15000) {
+  const res = await fetch(url, {
+    headers: getUpstreamHeaders(),
+    signal: AbortSignal.timeout(timeoutMs),
+  });
+
+  const remHeader = res.headers.get("x-ratelimit-remaining");
+  const resetHeader = res.headers.get("x-ratelimit-reset");
+  if (remHeader !== null) {
+    rateLimitState.remaining = Number(remHeader);
+  }
+  if (resetHeader !== null) {
+    rateLimitState.resetAt = Date.now() + Number(resetHeader) * 1000;
+  }
+
+  if (!res.ok) {
+    const body = await res.text().catch(() => "");
+    const err: any = new Error(
+      res.status === 429
+        ? "Limite temporário de pedidos na API Aberta (30 req/min). Aguarde alguns segundos e tente novamente."
+        : `API Aberta devolveu HTTP ${res.status}${body ? `: ${body.slice(0, 180)}` : ""}`
+    );
+    err.status = res.status;
+    throw err;
+  }
+  return res.json();
+}
+
+function formatEntity(raw: unknown): string {
+  if (!raw) return "";
+  const str = String(raw).trim();
+  const match = str.match(/^(\d{9})\s*-\s*(.+)$/);
+  if (match) {
+    return `${match[2].trim()} (${match[1]})`;
+  }
+  return str;
+}
+
+function formatDatePt(raw: unknown): string {
+  if (!raw) return "";
+  const str = String(raw).trim();
+  const iso = str.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (iso) {
+    return `${iso[3]}-${iso[2]}-${iso[1]}`;
+  }
+  return str;
+}
+
+function dedupeLines(raw: unknown): string {
+  if (Array.isArray(raw)) {
+    return [...new Set(raw.map((v) => String(v).trim()).filter(Boolean))].join("; ");
+  }
+  if (!raw) return "";
+  return [
+    ...new Set(
+      String(raw)
+        .split(/\r?\n/)
+        .map((line) => line.trim())
+        .filter(Boolean)
+    ),
+  ].join("; ");
+}
+
+function mapSummaryContract(c: any) {
+  return {
+    id: String(c.id ?? ""),
+    objeto: String(c.description ?? "").trim(),
+    procedimento: String(c.type ?? "").trim(),
+    tipoContrato: "",
+    cpv: "",
+    cpvDesignacao: "",
+    cpvValor: 0,
+    adjudicante: formatEntity(c.contractingEntity),
+    adjudicataria: formatEntity(c.awarded),
+    precoContratual: Number(c.value ?? 0),
+    dataPublicacao: "",
+    dataCelebracao: formatDatePt(c.date),
+    prazoExecucao: "",
+    localExecucao: dedupeLines(c.local),
+    fundamentacao: "",
+    causaExtincao: "",
+    dataFecho: "",
+    precoEfetivo: 0,
+    estado: "Ativo",
+    syncedAt: c.synced_at ?? null,
+    source: "apiaberta.pt",
+  };
+}
+
+function mapDetailedContract(c: any) {
+  const firstCpv = Array.isArray(c.cpvs) && c.cpvs.length > 0 ? c.cpvs[0] : null;
+  const nuts = Array.isArray(c.Nuts)
+    ? [...new Set(c.Nuts.map((v: unknown) => String(v).trim()).filter(Boolean))]
+    : [];
+  const cpvs = Array.isArray(c.cpvs)
+    ? c.cpvs.map((cp: any) => ({
+        id: String(cp?.id ?? "").trim(),
+        description: String(cp?.description ?? "").trim(),
+        value: Number(cp?.value ?? 0),
+        role: String(cp?.role ?? "").trim(),
+      }))
+    : [];
+
+  return {
+    id: String(c.id ?? ""),
+    objeto: String(c.description ?? "").trim(),
+    procedimento: String(c.type ?? "").trim(),
+    tipoContrato: String(c.contractType ?? "").trim(),
+    cpv: String(firstCpv?.id ?? "").trim(),
+    cpvDesignacao: String(firstCpv?.description ?? "").trim(),
+    cpvValor: Number(firstCpv?.value ?? 0),
+    cpvs,
+    adjudicante: formatEntity(c.contractingEntity),
+    adjudicataria: formatEntity(c.awarded),
+    precoContratual: Number(c.value ?? 0),
+    precoBase: c.basePrice != null ? Number(c.basePrice) : null,
+    dataPublicacao: formatDatePt(c.publicationDate),
+    dataAdjudicacao: formatDatePt(c.awardDate),
+    dataCelebracao: formatDatePt(c.date),
+    prazoExecucao: c.executionDays != null ? `${c.executionDays} dias` : "",
+    localExecucao: dedupeLines(c.executionPlace),
+    nuts,
+    fundamentacao: String(c.legalBasis ?? c.justificationDirect ?? "").trim(),
+    regime: String(c.regime ?? "").trim(),
+    causaExtincao: String(c.priceChangeCauses ?? c.deadlineChangeCauses ?? "").trim(),
+    dataFecho: formatDatePt(c.contractCloseDate),
+    precoEfetivo: Number(c.effectivePrice ?? 0),
+    estado: c.contractStatus || (c.contractCloseDate ? "Concluído" : "Ativo"),
+    competitorsCount: Array.isArray(c.competitors) ? c.competitors.length : 0,
+    invitedCount: Array.isArray(c.invitedEntities) ? c.invitedEntities.length : 0,
+    lotsCount: Array.isArray(c.lots) ? c.lots.length : 0,
+    isCentralized: c.isCentralized === "Sim",
+    isEcological: c.isEcological === "Sim",
+    isSmeAwarded:
+      Array.isArray(c.awardedEntities) && c.awardedEntities.some((e: any) => e?.sme === "Sim"),
+    source: c.source ?? "apiaberta.pt",
+  };
+}
+
+async function fetchNifProfile(nif: string) {
+  const cached = nifProfileCache.get(nif);
+  if (cached && cached.expiresAt > Date.now()) return cached.data;
+  try {
+    const profile: any = await fetchJson(`${API_ABERTA_ROOT}/nif/${nif}`, 8000);
+    const result = {
+      nif,
+      name: profile?.name ? String(profile.name).trim() : null,
+      address: profile?.address?.raw ? String(profile.address.raw).trim() : null,
+      locality: profile?.address?.locality ? String(profile.address.locality).trim() : null,
+      postalCode: profile?.address?.postal_code ? String(profile.address.postal_code).trim() : null,
+      vatActive: Boolean(profile?.vat_active),
+    };
+    nifProfileCache.set(nif, { expiresAt: Date.now() + NIF_CACHE_TTL_MS, data: result });
+    return result;
+  } catch {
+    return null;
+  }
+}
+
+export function createApiApp() {
+  const app = express();
+
+  app.use((req, res, next) => {
+    res.setHeader("Access-Control-Allow-Origin", "*");
+    res.setHeader("Access-Control-Allow-Methods", "GET, OPTIONS");
+    res.setHeader("Access-Control-Allow-Headers", "Content-Type, Range");
+    if (req.method === "OPTIONS") {
+      res.sendStatus(200);
+    } else {
+      next();
+    }
+  });
+
+  // Health & upstream API check
+  app.get("/api/health", async (_req, res) => {
+    try {
+      const meta: any = await fetchJson(`${API_ABERTA_BASE}/meta`, 8000);
+      res.json({
+        status: "ok",
+        source: "apiaberta.pt",
+        lastSync: meta?.stats?.last_sync ?? null,
+        totalContracts: meta?.stats?.contracts ?? null,
+        updateFreq: meta?.update_freq ?? null,
+        rateLimit: rateLimitState,
+        cachedEntities: entityRegistry.getAll().length,
+        timestamp: new Date().toISOString(),
+      });
+    } catch (err: any) {
+      res.status(502).json({
+        status: "error",
+        source: "apiaberta.pt",
+        error: err.message,
+      });
+    }
+  });
+
+  // ── Sugestões rápidas de entidades verificadas ──
+  app.get("/api/entities/featured", (_req, res) => {
+    res.json({
+      results: entityRegistry.getFeatured(),
+      totalCached: entityRegistry.getAll().length,
+    });
+  });
+
+  // ── Pesquisa inteligente de entidades (por Nome fuzzy ou NIF) ──
+  app.get("/api/entities/search", async (req, res) => {
+    const rawQuery = typeof req.query.q === "string" ? req.query.q.trim() : "";
+    const limitParam = Number(req.query.limit ?? 12);
+    const limit = Math.min(Math.max(Number.isFinite(limitParam) ? Math.floor(limitParam) : 12, 1), 20);
+
+    if (rawQuery.length < 2) {
+      res.json({
+        query: rawQuery,
+        correctedQuery: null,
+        intent: null,
+        results: entityRegistry.getFeatured().slice(0, limit),
+        source: "featured",
+      });
+      return;
+    }
+
+    const analysis = analyzeUserQuery(rawQuery);
+    const cacheKey = `${normText(rawQuery)}|${limit}`;
+    const cached = searchCache.get(cacheKey);
+    if (cached && cached.expiresAt > Date.now()) {
+      res.json({
+        query: rawQuery,
+        correctedQuery: analysis.matchedMunicipality ? analysis.matchedMunicipality.name : null,
+        intent: analysis.intent,
+        results: cached.data,
+        source: "cache",
+      });
+      return;
+    }
+
+    // 1. Exact NIF mode
+    if (analysis.isExactNif) {
+      const nif = analysis.isExactNif;
+      const results: EntitySearchResult[] = [];
+      let foundName: string | null = null;
+      let totalContracts: number | undefined;
+      let district: string | undefined;
+
+      const cachedEntity = entityRegistry.getByNif(nif);
+      if (cachedEntity) {
+        foundName = cachedEntity.name;
+        district = cachedEntity.district;
+      }
+
+      const [contractsRes, profileRes] = await Promise.allSettled([
+        fetchJson(`${API_ABERTA_BASE}/contracts?nif=${nif}&limit=3`, 10000),
+        fetchNifProfile(nif),
+      ]);
+
+      if (contractsRes.status === "fulfilled") {
+        const payload: any = contractsRes.value;
+        totalContracts = Number(payload?.total ?? 0);
+        const names = (Array.isArray(payload?.data) ? payload.data : [])
+          .map((d: any) => splitEntityString(d?.contractingEntity)?.name)
+          .filter((n: any): n is string => Boolean(n));
+        if (names.length > 0) {
+          foundName = pickBestDisplayName(foundName ? [foundName, ...names] : names);
+        }
+      }
+
+      if (profileRes.status === "fulfilled" && profileRes.value) {
+        if (!foundName && profileRes.value.name) {
+          foundName = profileRes.value.name;
+        }
+        if (!district && profileRes.value.locality) {
+          district = profileRes.value.locality;
+        }
+      }
+
+      if (foundName) {
+        entityRegistry.record(nif, foundName, 2, district);
+        results.push({
+          nif,
+          name: foundName,
+          category: inferEntityCategory(foundName),
+          district,
+          matchScore: 100,
+          matchType: "nif_exact",
+          matchReason:
+            totalContracts !== undefined
+              ? `NIF exato · ${totalContracts.toLocaleString("pt-PT")} contratos no histórico`
+              : "NIF exato",
+          sampleContracts: totalContracts,
+        });
+      } else {
+        results.push({
+          nif,
+          name: `Entidade NIF ${nif}`,
+          category: "Entidade Pública",
+          matchScore: 90,
+          matchType: "nif_exact",
+          matchReason: "Pesquisar diretamente por NIF no Portal BASE",
+          sampleContracts: totalContracts,
+        });
+      }
+
+      searchCache.set(cacheKey, { expiresAt: Date.now() + SEARCH_CACHE_TTL_MS, data: results });
+      res.json({
+        query: rawQuery,
+        correctedQuery: null,
+        intent: null,
+        results,
+        source: "nif",
+      });
+      return;
+    }
+
+    // 2. Partial NIF mode
+    if (analysis.isPartialNif) {
+      const localMatches = entityRegistry.searchLocal(analysis, limit);
+      res.json({
+        query: rawQuery,
+        correctedQuery: null,
+        intent: null,
+        results: localMatches,
+        source: "local_nif",
+      });
+      return;
+    }
+
+    // 3. Fuzzy Name mode
+    const candidateMap = new Map<
+      string,
+      { nif: string; variants: string[]; hits: number; district?: string }
+    >();
+
+    const addCandidate = (nif: string, name: string, hits = 1, district?: string) => {
+      if (!/^\d{9}$/.test(nif) || !name?.trim()) return;
+      const cleanName = name.trim();
+      const ex = candidateMap.get(nif);
+      if (ex) {
+        if (!ex.variants.includes(cleanName)) ex.variants.push(cleanName);
+        ex.hits += hits;
+        if (!ex.district && district) ex.district = district;
+      } else {
+        candidateMap.set(nif, { nif, variants: [cleanName], hits, district });
+      }
+    };
+
+    for (const loc of entityRegistry.searchLocal(analysis, 15)) {
+      addCandidate(loc.nif, loc.name, 5, loc.district);
+    }
+
+    let upstreamError: string | null = null;
+    for (let i = 0; i < analysis.upstreamQueries.length; i++) {
+      if (i > 0 && candidateMap.size >= 8) break;
+      if (rateLimitState.remaining <= 3 && Date.now() < rateLimitState.resetAt) {
+        upstreamError = "rate_limit";
+        break;
+      }
+
+      const term = analysis.upstreamQueries[i];
+      try {
+        const url = `${API_ABERTA_BASE}/contracts/search?q=${encodeURIComponent(term)}&limit=100`;
+        const payload: any = await fetchJson(url, 10000);
+        const items = Array.isArray(payload?.data) ? payload.data : [];
+
+        const seenInResp = new Map<string, { variants: string[]; count: number }>();
+        for (const item of items) {
+          const parsed = splitEntityString(item?.contractingEntity);
+          if (!parsed) continue;
+          const prev = seenInResp.get(parsed.nif);
+          if (prev) {
+            if (!prev.variants.includes(parsed.name)) prev.variants.push(parsed.name);
+            prev.count += 1;
+          } else {
+            seenInResp.set(parsed.nif, { variants: [parsed.name], count: 1 });
+          }
+        }
+
+        for (const [nif, info] of seenInResp.entries()) {
+          const best = pickBestDisplayName(info.variants);
+          const dist =
+            analysis.matchedMunicipality &&
+            normText(best).includes(normText(analysis.matchedMunicipality.name))
+              ? analysis.matchedMunicipality.district
+              : undefined;
+          entityRegistry.record(nif, best, info.count, dist);
+          addCandidate(nif, best, info.count, dist);
+        }
+      } catch (err: any) {
+        upstreamError = err.message;
+        if (err.status === 429) break;
+      }
+    }
+
+    const ranked: EntitySearchResult[] = [];
+    for (const c of candidateMap.values()) {
+      const displayName = pickBestDisplayName(c.variants);
+      const category = inferEntityCategory(displayName);
+      const { score, reason } = scoreEntityCandidate(
+        { nif: c.nif, name: displayName, category, hits: c.hits },
+        analysis
+      );
+      if (score >= 42) {
+        ranked.push({
+          nif: c.nif,
+          name: displayName,
+          category,
+          district: c.district,
+          matchScore: score,
+          matchType: score >= 95 ? "exact" : score >= 68 ? "fuzzy" : "upstream",
+          matchReason: reason,
+          sampleContracts: c.hits > 5 ? c.hits : undefined,
+        });
+      }
+    }
+
+    ranked.sort((a, b) => b.matchScore - a.matchScore);
+    const finalResults = ranked.slice(0, limit);
+
+    if (finalResults.length > 0) {
+      searchCache.set(cacheKey, {
+        expiresAt: Date.now() + SEARCH_CACHE_TTL_MS,
+        data: finalResults,
+      });
+    }
+
+    const correctedQuery =
+      analysis.matchedMunicipality &&
+      normText(rawQuery) !== normText(analysis.matchedMunicipality.name)
+        ? analysis.matchedMunicipality.name
+        : null;
+
+    res.json({
+      query: rawQuery,
+      correctedQuery,
+      intent: analysis.intent,
+      results: finalResults,
+      source: upstreamError ? "cache_fallback" : "hybrid",
+      warning:
+        upstreamError === "rate_limit" || (upstreamError && /429|Limite/.test(upstreamError))
+          ? "A mostrar resultados em cache local (limite temporário da API atingido)."
+          : null,
+    });
+  });
+
+  // ── Perfil oficial de uma entidade por NIF ──
+  app.get("/api/entity/:nif", async (req, res) => {
+    const nif = String(req.params.nif ?? "").trim();
+    if (!/^\d{9}$/.test(nif)) {
+      res.status(400).json({ error: "NIF inválido (deve ter exatamente 9 dígitos)." });
+      return;
+    }
+
+    const profile = await fetchNifProfile(nif);
+    const cached = entityRegistry.getByNif(nif);
+    res.json({
+      nif,
+      name: cached?.name || profile?.name || `Entidade NIF ${nif}`,
+      category: cached?.category || inferEntityCategory(profile?.name || ""),
+      district: cached?.district || profile?.locality || null,
+      address: profile?.address || null,
+      postalCode: profile?.postalCode || null,
+      vatActive: profile?.vatActive ?? null,
+    });
+  });
+
+  // ── Endpoint principal: NIF + ano → Contratos (via API Aberta) ──
+  app.get("/api/base-gov", async (req, res) => {
+    const nif = typeof req.query.nif === "string" ? req.query.nif.trim() : "";
+    const defaultYear = String(new Date().getFullYear());
+    const yearRaw = typeof req.query.year === "string" ? req.query.year.trim() : "";
+    const yearParam = yearRaw === "all" ? "" : yearRaw || defaultYear;
+    const maxPagesParam = Number(req.query.maxPages ?? DEFAULT_MAX_PAGES);
+    const maxPages = Math.min(
+      Math.max(Number.isFinite(maxPagesParam) ? Math.floor(maxPagesParam) : DEFAULT_MAX_PAGES, 1),
+      ABSOLUTE_MAX_PAGES
+    );
+
+    if (!nif || !/^\d{9}$/.test(nif)) {
+      res.status(400).json({ error: "NIF inválido (deve ter exatamente 9 dígitos)." });
+      return;
+    }
+
+    if (yearParam && !/^\d{4}$/.test(yearParam)) {
+      res.status(400).json({ error: "Ano inválido (deve ter 4 dígitos, ex: 2026)." });
+      return;
+    }
+
+    const cacheKey = `${nif}|${yearParam || "all"}|${maxPages}`;
+    const cached = listCache.get(cacheKey);
+    if (cached && cached.expiresAt > Date.now()) {
+      const entityMeta = entityRegistry.getByNif(nif);
+      res.setHeader("X-Data-Cache", "HIT");
+      res.setHeader("X-Data-Source", "apiaberta.pt");
+      res.setHeader("X-Total-Count", String(cached.data.totalRemote));
+      res.setHeader("X-Returned-Count", String(cached.data.contracts.length));
+
+      if (req.query.format === "array") {
+        res.json(cached.data.contracts);
+        return;
+      }
+      res.json({
+        entity: {
+          nif,
+          name: entityMeta?.name || `Entidade NIF ${nif}`,
+          category: entityMeta?.category || "Entidade Pública",
+          district: entityMeta?.district || null,
+        },
+        year: yearParam ? Number(yearParam) : null,
+        totalRemote: cached.data.totalRemote,
+        returnedCount: cached.data.contracts.length,
+        isTruncated: cached.data.isTruncated,
+        maxContracts: maxPages * PAGE_LIMIT,
+        cached: true,
+        contracts: cached.data.contracts,
+      });
+      return;
+    }
+
+    try {
+      const allContracts = new Map<string, any>();
+      const entityNameVariants: string[] = [];
+      let totalRemote = 0;
+      let totalPages = 1;
+
+      for (let page = 1; page <= maxPages && page <= totalPages; page++) {
+        const params = new URLSearchParams({
+          nif,
+          limit: String(PAGE_LIMIT),
+          page: String(page),
+        });
+        if (yearParam) params.set("year", yearParam);
+
+        const payload: any = await fetchJson(
+          `${API_ABERTA_BASE}/contracts?${params.toString()}`
+        );
+        totalRemote = Number(payload.total ?? totalRemote);
+        totalPages = Number(payload.pages ?? totalPages);
+
+        const items = Array.isArray(payload.data) ? payload.data : [];
+        if (items.length === 0) break;
+
+        for (const item of items) {
+          const parsedEnt = splitEntityString(item.contractingEntity);
+          if (parsedEnt && parsedEnt.nif === nif) {
+            entityNameVariants.push(parsedEnt.name);
+          }
+          const id = String(item.id ?? "");
+          if (id && !allContracts.has(id)) {
+            allContracts.set(id, mapSummaryContract(item));
+          }
+        }
+      }
+
+      const result = Array.from(allContracts.values());
+
+      if (entityNameVariants.length > 0) {
+        entityRegistry.record(nif, pickBestDisplayName(entityNameVariants), result.length);
+      }
+
+      const isTruncated = totalPages > maxPages;
+
+      listCache.set(cacheKey, {
+        expiresAt: Date.now() + LIST_CACHE_TTL_MS,
+        data: { contracts: result, totalRemote, isTruncated },
+      });
+
+      const entityMeta = entityRegistry.getByNif(nif);
+      res.setHeader("X-Data-Cache", "MISS");
+      res.setHeader("X-Data-Source", "apiaberta.pt");
+      res.setHeader("X-Total-Count", String(totalRemote));
+      res.setHeader("X-Returned-Count", String(result.length));
+
+      if (req.query.format === "array") {
+        res.json(result);
+        return;
+      }
+
+      res.json({
+        entity: {
+          nif,
+          name: entityMeta?.name || pickBestDisplayName(entityNameVariants) || `Entidade NIF ${nif}`,
+          category: entityMeta?.category || "Entidade Pública",
+          district: entityMeta?.district || null,
+        },
+        year: yearParam ? Number(yearParam) : null,
+        totalRemote,
+        returnedCount: result.length,
+        isTruncated,
+        maxContracts: maxPages * PAGE_LIMIT,
+        cached: false,
+        contracts: result,
+      });
+    } catch (error: any) {
+      console.error("[apiaberta] Erro na consulta:", error.message);
+      res.status(error.status === 429 ? 429 : 502).json({
+        error: "Erro ao consultar contratos na API Aberta (base.gov.pt).",
+        details: error.message,
+      });
+    }
+  });
+
+  // ── Endpoint de detalhe oficial de um contrato (CPV, preço base, prazo, fundamentação) ──
+  app.get("/api/base-gov/contract/:id", async (req, res) => {
+    const id = String(req.params.id ?? "").trim();
+    if (!/^\d+$/.test(id)) {
+      res.status(400).json({ error: "ID de contrato inválido." });
+      return;
+    }
+
+    const cached = detailCache.get(id);
+    if (cached && cached.expiresAt > Date.now()) {
+      res.setHeader("X-Data-Cache", "HIT");
+      res.json(cached.data);
+      return;
+    }
+
+    try {
+      const payload: any = await fetchJson(`${API_ABERTA_BASE}/contracts/lookup/${id}`);
+      const mapped = mapDetailedContract(payload);
+      detailCache.set(id, {
+        expiresAt: Date.now() + DETAIL_CACHE_TTL_MS,
+        data: mapped,
+      });
+      res.setHeader("X-Data-Cache", "MISS");
+      res.json(mapped);
+    } catch (error: any) {
+      console.error(`[apiaberta] Erro no detalhe do contrato ${id}:`, error.message);
+      res.status(error.status === 429 ? 429 : 502).json({
+        error: `Erro ao obter detalhe do contrato ${id}.`,
+        details: error.message,
+      });
+    }
+  });
+
+  return app;
+}

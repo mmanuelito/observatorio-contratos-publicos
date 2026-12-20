@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.cache/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.vercel/
+temp_contratos/
+temp_contratos2026.zip
+contratos.csv
+test_*.ts
+test-tls.ts

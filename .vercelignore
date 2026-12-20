@@ -1,0 +1,14 @@
+# Large temporary / local-only files excluded from Vercel upload
+temp_contratos/
+temp_contratos2026.zip
+contratos.csv
+.cache/
+test_*.ts
+test-tls.ts
+ingest.ts
+dist/server.cjs
+dist/server.cjs.map
+*.log
+.env
+.env.*
+!.env.example
