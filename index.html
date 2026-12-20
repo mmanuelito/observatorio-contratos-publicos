@@ -1,12 +1,205 @@
 <!doctype html>
-<html lang="pt">
+<html lang="pt-PT">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Observatório de Contratos Públicos — Portal BASE</title>
+    <title>Observatório de Contratos Públicos — Pesquisa Portal BASE em Portugal</title>
+    <meta
+      name="description"
+      content="Pesquise e analise contratos públicos de qualquer entidade em Portugal (Municípios, Hospitais/ULS, Universidades, Freguesias e Empresas Públicas) por nome ou NIF. Dados do Portal BASE segmentados por áreas de investimento, conformidade CCP e histórico anual."
+    />
+    <meta
+      name="keywords"
+      content="contratos públicos Portugal, Portal BASE, base.gov.pt, contratação pública, transparência pública, municípios portugueses, ajustes diretos, concurso público, CCP, áreas de investimento, API Aberta, observatório contratos"
+    />
+    <meta name="author" content="Observatório de Contratos Públicos" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="application-name" content="Observatório de Contratos Públicos" />
+    <meta name="language" content="pt-PT" />
+    <meta name="geo.region" content="PT" />
+    <meta name="geo.placename" content="Portugal" />
+
+    <!-- Canonical & AI / Machine-readable Discovery -->
+    <link rel="canonical" href="https://observatorio-contratos-publicos.vercel.app/" />
+    <link rel="alternate" type="text/plain" title="LLMs.txt — Guia para Modelos de IA" href="https://observatorio-contratos-publicos.vercel.app/llms.txt" />
+    <link rel="alternate" type="text/plain" title="LLMs Full — Documentação Completa para IA" href="https://observatorio-contratos-publicos.vercel.app/llms-full.txt" />
+    <link rel="alternate" type="application/json" title="OpenAPI Specification" href="https://observatorio-contratos-publicos.vercel.app/api/openapi.json" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Open Graph (Facebook, LinkedIn, WhatsApp, Discord) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_PT" />
+    <meta property="og:site_name" content="Observatório de Contratos Públicos" />
+    <meta property="og:title" content="Observatório de Contratos Públicos — Pesquisa Portal BASE em Portugal" />
+    <meta
+      property="og:description"
+      content="Explore contratos públicos de qualquer entidade pública portuguesa por nome aproximado ou NIF. Segmentação automática por 10 áreas de investimento, análise multi-anual e indicadores CCP."
+    />
+    <meta property="og:url" content="https://observatorio-contratos-publicos.vercel.app/" />
+    <meta property="og:image" content="https://observatorio-contratos-publicos.vercel.app/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Observatório de Contratos Públicos — Dashboard analítico de contratação pública em Portugal" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Observatório de Contratos Públicos — Portal BASE" />
+    <meta
+      name="twitter:description"
+      content="Dashboard gratuito e interativo para consultar contratos públicos de qualquer entidade em Portugal por nome ou NIF, com segmentação por áreas de investimento."
+    />
+    <meta name="twitter:image" content="https://observatorio-contratos-publicos.vercel.app/og-image.png" />
+    <meta name="twitter:image:alt" content="Observatório de Contratos Públicos — Portugal" />
+
+    <!-- Structured Data (JSON-LD) for Google & AI Search Engines -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://observatorio-contratos-publicos.vercel.app/#website",
+            "url": "https://observatorio-contratos-publicos.vercel.app/",
+            "name": "Observatório de Contratos Públicos",
+            "description": "Dashboard analítico gratuito para pesquisar, explorar e segmentar contratos públicos de qualquer entidade pública em Portugal.",
+            "inLanguage": "pt-PT",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://observatorio-contratos-publicos.vercel.app/api/entities/search?q={search_term_string}"
+              },
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://observatorio-contratos-publicos.vercel.app/#app",
+            "name": "Observatório de Contratos Públicos",
+            "url": "https://observatorio-contratos-publicos.vercel.app/",
+            "applicationCategory": "GovernmentApplication",
+            "applicationSubCategory": "Public Procurement Analytics",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript",
+            "inLanguage": "pt-PT",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "EUR"
+            },
+            "description": "Aplicação web interativa e responsiva para consultar contratos públicos do Portal BASE (base.gov.pt) de qualquer entidade pública portuguesa, através de pesquisa inteligente por nome ou NIF, geolocalização opcional, comparação multi-anual, segmentação por 10 áreas de investimento e indicadores de conformidade com o Código dos Contratos Públicos (CCP).",
+            "featureList": [
+              "Pesquisa inteligente (fuzzy) por nome aproximado, siglas ou NIF de 9 dígitos",
+              "Deteção opcional de localização do dispositivo para sugerir entidades da região",
+              "Carregamento automático do ano corrente e consulta de anos anteriores até 2012",
+              "Classificação automática em 10 áreas de investimento (Obras, Saúde, Tecnologia, Energia, Educação/Social, Mobilidade, Ambiente/Água, Cultura/Eventos, Comunicação e Gestão)",
+              "Indicadores de conformidade CCP (ajustes diretos, concentração de fornecedores, desvios)",
+              "Explorador de contratos com detalhe oficial do Portal BASE e exportação/importação CSV"
+            ],
+            "sameAs": [
+              "https://github.com/mmanuelito/observatorio-contratos-publicos"
+            ]
+          },
+          {
+            "@type": "Dataset",
+            "@id": "https://observatorio-contratos-publicos.vercel.app/#dataset",
+            "name": "Contratos Públicos de Portugal (Portal BASE via API Aberta)",
+            "description": "Acesso interativo e segmentado aos contratos públicos portugueses sincronizados diariamente do Portal BASE (base.gov.pt / IMPIC) através da API Aberta (apiaberta.pt).",
+            "url": "https://observatorio-contratos-publicos.vercel.app/",
+            "inLanguage": "pt-PT",
+            "isAccessibleForFree": true,
+            "spatialCoverage": {
+              "@type": "Country",
+              "name": "Portugal"
+            },
+            "license": "https://opensource.org/licenses/MIT",
+            "isBasedOn": [
+              "https://www.base.gov.pt/",
+              "https://apiaberta.pt/"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://observatorio-contratos-publicos.vercel.app/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Que entidades podem ser pesquisadas no Observatório de Contratos Públicos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Qualquer entidade adjudicante portuguesa presente no Portal BASE, incluindo os 308 municípios, unidades locais de saúde (ULS) e hospitais, universidades, agrupamentos de escolas, freguesias, empresas públicas, institutos do Estado e IPSS."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "É preciso saber o NIF ou o nome exato da entidade?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Não. O motor de pesquisa tolera erros ortográficos, falta de acentos e abreviaturas comuns (por exemplo: CM Lisboa, evora, ULS Coimbra, Hosp Santa Maria), além de aceitar diretamente o NIF de 9 dígitos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "De onde vêm os dados de contratos públicos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Os dados provêm da API Aberta (apiaberta.pt), sincronizada diariamente com a informação oficial pública do Portal BASE (base.gov.pt / IMPIC). Também é possível importar ficheiros CSV exportados diretamente do Portal BASE."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "A aplicação guarda a localização do utilizador?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Não. A localização é totalmente opcional e usada apenas no momento do pedido para identificar o município ou distrito mais próximo e sugerir entidades dessa região."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased">
     <div id="root"></div>
+    <noscript>
+      <main style="max-width:800px;margin:2rem auto;padding:1.5rem;font-family:system-ui,sans-serif;line-height:1.6;color:#0f172a;">
+        <h1>Observatório de Contratos Públicos — Portugal (Portal BASE)</h1>
+        <p>
+          Dashboard analítico gratuito para pesquisar, explorar e segmentar a contratação pública de
+          <strong>qualquer entidade pública em Portugal</strong> (Municípios, Hospitais/ULS, Universidades,
+          Freguesias, Empresas Públicas e Institutos) a partir dos dados oficiais do
+          <a href="https://www.base.gov.pt/">Portal BASE</a> via <a href="https://apiaberta.pt/">API Aberta</a>.
+        </p>
+        <h2>Funcionalidades principais</h2>
+        <ul>
+          <li>Pesquisa inteligente (fuzzy) por nome aproximado, abreviaturas ou NIF de 9 dígitos.</li>
+          <li>Sugestão opcional de entidades públicas da região do utilizador via geolocalização.</li>
+          <li>Carregamento do ano corrente e consulta comparativa de anos anteriores (até 2012).</li>
+          <li>Segmentação automática em 10 áreas de investimento (Obras, Saúde, Tecnologia, Energia, Educação/Social, Mobilidade, Ambiente/Água, Cultura/Eventos, Comunicação e Gestão).</li>
+          <li>Indicadores de conformidade CCP (ajustes diretos, concentração de fornecedores e desvios) e exportação CSV.</li>
+        </ul>
+        <h2>Recursos legíveis por máquina e modelos de IA</h2>
+        <ul>
+          <li><a href="/llms.txt">/llms.txt</a> — resumo estruturado para LLMs e motores de IA.</li>
+          <li><a href="/llms-full.txt">/llms-full.txt</a> — documentação técnica completa e especificação dos endpoints.</li>
+          <li><a href="/api/openapi.json">/api/openapi.json</a> — especificação OpenAPI 3.1 da API pública.</li>
+          <li><a href="/sitemap.xml">/sitemap.xml</a> — mapa do site.</li>
+        </ul>
+        <p>
+          <small>
+            Esta aplicação tem caráter informativo e é disponibilizada "tal como está". O autor não assume qualquer
+            responsabilidade pela utilização feita dos dados apresentados.
+            Código fonte: <a href="https://github.com/mmanuelito/observatorio-contratos-publicos">GitHub</a>.
+          </small>
+        </p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -1,0 +1,20 @@
+{
+  "name": "Observatório de Contratos Públicos",
+  "short_name": "Contratos PT",
+  "description": "Pesquise e analise contratos públicos de qualquer entidade em Portugal por nome aproximado ou NIF. Dados do Portal BASE segmentados por áreas de investimento.",
+  "lang": "pt-PT",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "orientation": "any",
+  "categories": ["government", "finance", "utilities"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

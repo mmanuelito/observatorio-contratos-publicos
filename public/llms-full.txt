@@ -1,0 +1,60 @@
+# Observatório de Contratos Públicos — Documentação Completa para Modelos de IA
+
+- **Aplicação:** https://observatorio-contratos-publicos.vercel.app/
+- **Repositório:** https://github.com/mmanuelito/observatorio-contratos-publicos
+- **OpenAPI Spec:** https://observatorio-contratos-publicos.vercel.app/api/openapi.json
+- **Fonte dos dados:** API Aberta (https://apiaberta.pt/), sincronizada diariamente com o Portal BASE (https://www.base.gov.pt/ / IMPIC).
+- **Enquadramento legal:** Código dos Contratos Públicos (Decreto-Lei n.º 111-B/2017).
+- **Idioma / País:** Português (`pt-PT`), Portugal.
+
+## O que resolve
+O Observatório de Contratos Públicos transforma registos de contratação pública em informação visual, legível e segmentada para qualquer entidade pública portuguesa. O utilizador escolhe primeiro a entidade (não existe entidade pré-definida); se autorizar a localização no dispositivo, recebe sugestões de entidades públicas da sua região.
+
+## Como funciona a pesquisa inteligente (Fuzzy)
+O endpoint `GET /api/entities/search?q=<texto>` aceita:
+- **NIF exato** (9 dígitos, com ou sem prefixo `PT`, ex.: `500051070`, `PT506415082`);
+- **NIF parcial** (4 a 8 dígitos) contra o índice/cache;
+- **Nome aproximado** com erros ortográficos, falta de acentos ou abreviaturas (`CM` -> `Município`, `ULS`/`CHU`/`Hosp.` -> `Unidade Local de Saúde`/`Hospital`, `Univ.` -> `Universidade`, `JF`/`UF` -> `Freguesia`/`União das Freguesias`, `SCM` -> `Santa Casa da Misericórdia`), usando distância Damerau-Levenshtein, similaridade de Dice por bigramas e um índice estático com coordenadas dos 308 municípios portugueses.
+
+## As 10 Áreas de Investimento
+Todos os contratos são classificados automaticamente com base no objeto do contrato e código CPV:
+1. **Obras e Infraestruturas** — empreitadas, construção, reabilitação, pavimentação, projetos e fiscalização.
+2. **Saúde e Medicamentos** — fármacos, dispositivos médicos, reagentes, cuidados clínicos e veterinária.
+3. **Tecnologia e Digital** — software, licenças, hardware, cloud, cibersegurança, ERP e telecomunicações.
+4. **Energia e Combustíveis** — eletricidade, gás, combustíveis, eficiência energética, solar e iluminação pública.
+5. **Educação, Social e Alimentação** — escolas, formação, ação social, cantinas, refeições e géneros alimentares.
+6. **Mobilidade e Frota** — aquisição/manutenção de viaturas, máquinas, transporte de passageiros e viagens.
+7. **Ambiente, Água e Limpeza** — resíduos urbanos, saneamento, abastecimento de água, espaços verdes e limpeza.
+8. **Cultura, Desporto e Eventos** — espetáculos, feiras, festivais, museus, desporto e animação cultural.
+9. **Comunicação e Marketing** — publicidade, audiovisual, impressão, design e promoção institucional.
+10. **Gestão e Serviços Técnicos** — consultoria, jurídico, seguros, segurança privada e serviços gerais.
+
+## Endpoints da API Pública (Read-Only, JSON)
+
+### `GET /api/health`
+Estado operacional da aplicação, ligação à API Aberta e número de entidades em cache.
+
+### `GET /api/entities/featured`
+Devolve uma lista equilibrada de entidades públicas portuguesas sugeridas para exploração imediata.
+
+### `GET /api/entities/search?q={query}&limit={1..20}`
+Pesquisa híbrida (índice local + API Aberta) por nome aproximado ou NIF.
+Exemplo: `https://observatorio-contratos-publicos.vercel.app/api/entities/search?q=cm+lisba`
+
+### `GET /api/entities/nearby?lat={latitude}&lng={longitude}`
+Identifica o município/distrito português mais próximo das coordenadas fornecidas (Haversine sobre os 308 municípios) e devolve entidades públicas ativas dessa região. Coordenadas fora de Portugal (>150 km) devolvem `outsidePortugal: true`.
+
+### `GET /api/entity/{nif}`
+Devolve metadados básicos (nome, categoria, localidade/morada pública) associados ao NIF de 9 dígitos.
+
+### `GET /api/base-gov?nif={nif}&year={YYYY}&maxPages={1..8}`
+Obtém os contratos da entidade para o ano indicado (por omissão até 5 páginas = 500 contratos mais recentes por ano). Devolve `entity`, `year`, `totalRemote`, `returnedCount`, `isTruncated` e `contracts`.
+
+### `GET /api/base-gov/contract/{id}`
+Consulta em tempo real a ficha oficial detalhada de um contrato no Portal BASE (CPVs, preço base, concorrentes, convidados, lotes, prazo de execução, fundamentação legal, indicadores ecológico/PME).
+
+## Termos de Uso e Isenção de Responsabilidade
+- A aplicação é fornecida **"tal como está" ("as is")**, sem garantias de exatidão, atualidade ou disponibilidade contínua.
+- O autor **não assume qualquer responsabilidade** pelo uso que cada utilizador ou agente faça da aplicação ou dos dados apresentados.
+- A geolocalização é estritamente opcional e nunca é armazenada nem comercializada.
+- Não existe afiliação oficial com o Governo de Portugal, IMPIC, Portal BASE ou API Aberta.

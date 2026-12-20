@@ -155,6 +155,29 @@ export default function App() {
     });
   }, []);
 
+  // Dynamically update page title & meta description for better SPA SEO & browser history
+  useEffect(() => {
+    const defaultTitle = 'Observatório de Contratos Públicos — Pesquisa Portal BASE em Portugal';
+    const defaultDesc =
+      'Pesquise e analise contratos públicos de qualquer entidade em Portugal (Municípios, Hospitais/ULS, Universidades, Freguesias e Empresas Públicas) por nome ou NIF.';
+    const metaDesc = document.querySelector('meta[name="description"]');
+
+    if (activeEntity?.name) {
+      document.title = `${activeEntity.name} — Contratos Públicos | Observatório`;
+      if (metaDesc) {
+        metaDesc.setAttribute(
+          'content',
+          `Análise de contratos públicos de ${activeEntity.name}${
+            activeEntity.nif && activeEntity.nif !== 'CSV' ? ` (NIF ${activeEntity.nif})` : ''
+          }: despesa por área de investimento, ajustes diretos, fornecedores e histórico anual do Portal BASE.`
+        );
+      }
+    } else {
+      document.title = defaultTitle;
+      if (metaDesc) metaDesc.setAttribute('content', defaultDesc);
+    }
+  }, [activeEntity]);
+
   // Load balanced national featured entities for the start screen
   useEffect(() => {
     fetch('/api/entities/featured')

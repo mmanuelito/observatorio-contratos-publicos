@@ -228,6 +228,87 @@ export function createApiApp() {
     }
   });
 
+  // ── Especificação OpenAPI 3.1 (descoberta por modelos de IA e ferramentas) ──
+  app.get("/api/openapi.json", (_req, res) => {
+    res.setHeader("Cache-Control", "public, max-age=3600");
+    res.json({
+      openapi: "3.1.0",
+      info: {
+        title: "Observatório de Contratos Públicos — API",
+        version: "2.0.0",
+        description:
+          "API pública de leitura para pesquisar entidades públicas portuguesas (por nome aproximado/fuzzy, NIF ou localização) e consultar contratos públicos do Portal BASE (base.gov.pt) via API Aberta.",
+        license: { name: "MIT", url: "https://opensource.org/licenses/MIT" },
+      },
+      servers: [
+        { url: "https://observatorio-contratos-publicos.vercel.app", description: "Produção (Vercel)" },
+      ],
+      paths: {
+        "/api/health": {
+          get: {
+            summary: "Estado operacional e metadados da API Aberta",
+            responses: { "200": { description: "OK" } },
+          },
+        },
+        "/api/entities/featured": {
+          get: {
+            summary: "Lista de entidades públicas de referência em Portugal",
+            responses: { "200": { description: "Lista de entidades sugeridas" } },
+          },
+        },
+        "/api/entities/search": {
+          get: {
+            summary: "Pesquisa inteligente (fuzzy) de entidades por nome ou NIF",
+            parameters: [
+              { name: "q", in: "query", required: true, schema: { type: "string" }, description: "Nome aproximado, sigla (ex: CM Lisboa, ULS Coimbra) ou NIF (9 dígitos)." },
+              { name: "limit", in: "query", required: false, schema: { type: "integer", minimum: 1, maximum: 20, default: 12 } },
+            ],
+            responses: { "200": { description: "Lista ordenada de entidades correspondentes" } },
+          },
+        },
+        "/api/entities/nearby": {
+          get: {
+            summary: "Entidades públicas da região mais próxima das coordenadas fornecidas",
+            parameters: [
+              { name: "lat", in: "query", required: true, schema: { type: "number" } },
+              { name: "lng", in: "query", required: true, schema: { type: "number" } },
+            ],
+            responses: { "200": { description: "Município/distrito mais próximo e entidades públicas regionais" } },
+          },
+        },
+        "/api/entity/{nif}": {
+          get: {
+            summary: "Perfil básico de uma entidade pública por NIF",
+            parameters: [
+              { name: "nif", in: "path", required: true, schema: { type: "string", pattern: "^\\d{9}$" } },
+            ],
+            responses: { "200": { description: "Perfil da entidade" } },
+          },
+        },
+        "/api/base-gov": {
+          get: {
+            summary: "Contratos públicos de uma entidade (NIF) num determinado ano",
+            parameters: [
+              { name: "nif", in: "query", required: true, schema: { type: "string", pattern: "^\\d{9}$" } },
+              { name: "year", in: "query", required: false, schema: { type: "string", example: "2026" } },
+              { name: "maxPages", in: "query", required: false, schema: { type: "integer", minimum: 1, maximum: 8, default: 5 } },
+            ],
+            responses: { "200": { description: "Lista de contratos e metadados de paginação" } },
+          },
+        },
+        "/api/base-gov/contract/{id}": {
+          get: {
+            summary: "Detalhe oficial completo de um contrato no Portal BASE",
+            parameters: [
+              { name: "id", in: "path", required: true, schema: { type: "string", pattern: "^\\d+$" } },
+            ],
+            responses: { "200": { description: "Detalhe do contrato (CPVs, preço base, concorrentes, prazo, fundamentação)" } },
+          },
+        },
+      },
+    });
+  });
+
   // Health & upstream API check
   app.get("/api/health", async (_req, res) => {
     try {

@@ -1,0 +1,32 @@
+# Observatório de Contratos Públicos
+
+> Dashboard analítico gratuito e interativo para pesquisar, explorar e segmentar a contratação pública de qualquer entidade pública em Portugal, com dados do Portal BASE (base.gov.pt) via API Aberta (apiaberta.pt).
+
+- **URL oficial:** https://observatorio-contratos-publicos.vercel.app/
+- **Código fonte:** https://github.com/mmanuelito/observatorio-contratos-publicos
+- **Idioma:** Português (pt-PT)
+- **Cobertura geográfica:** Portugal (308 municípios, saúde/ULS, universidades, freguesias, empresas públicas, Estado e IPSS)
+- **Licença:** MIT
+
+## Objetivo
+Democratizar o acesso e a leitura da contratação pública portuguesa. Em vez de consultar registos dispersos, qualquer cidadão, jornalista, investigador ou gestor pode pesquisar uma entidade por nome aproximado ou NIF, visualizar automaticamente os contratos do ano corrente, puxar anos anteriores e segmentar toda a despesa por 10 áreas de investimento.
+
+## Funcionalidades principais
+- Pesquisa inteligente (fuzzy) por nome com erros ortográficos, sem acentos ou com abreviaturas (`CM Lisboa`, `evora`, `ULS Coimbra`, `Hosp Santa Maria`) ou NIF de 9 dígitos.
+- Geolocalização opcional no dispositivo para sugerir entidades públicas da região do utilizador (não armazena coordenadas).
+- Carregamento automático do ano corrente e consulta comparativa de anos anteriores até 2012.
+- Classificação automática em 10 áreas de investimento: Obras e Infraestruturas, Saúde e Medicamentos, Tecnologia e Digital, Energia e Combustíveis, Educação/Social e Alimentação, Mobilidade e Frota, Ambiente/Água e Limpeza, Cultura/Desporto e Eventos, Comunicação e Marketing, Gestão e Serviços Técnicos.
+- Indicadores de conformidade CCP (proporção de ajustes diretos, concentração de fornecedores, desvios preço contratual vs. efetivo).
+- Explorador de contratos com enriquecimento em tempo real (CPV, preço base, concorrentes, prazo, fundamentação) e importação/exportação CSV.
+
+## Endpoints públicos de consulta (JSON)
+- [OpenAPI 3.1 Spec](https://observatorio-contratos-publicos.vercel.app/api/openapi.json): especificação completa legível por máquina.
+- [Pesquisa de entidades](https://observatorio-contratos-publicos.vercel.app/api/entities/search?q=Coimbra): pesquisa fuzzy por nome ou NIF.
+- [Entidades sugeridas](https://observatorio-contratos-publicos.vercel.app/api/entities/featured): lista de entidades de referência em Portugal.
+- [Entidades por localização](https://observatorio-contratos-publicos.vercel.app/api/entities/nearby?lat=38.7223&lng=-9.1393): entidades próximas de coordenadas em Portugal.
+- [Contratos por NIF e ano](https://observatorio-contratos-publicos.vercel.app/api/base-gov?nif=506415082&year=2026): contratos públicos de uma entidade num dado ano.
+- [Detalhe de contrato](https://observatorio-contratos-publicos.vercel.app/api/base-gov/contract/16127519): ficha oficial detalhada do Portal BASE.
+
+## Documentação detalhada
+- [Versão completa para LLMs](https://observatorio-contratos-publicos.vercel.app/llms-full.txt)
+- [Termos de Uso](https://github.com/mmanuelito/observatorio-contratos-publicos/blob/main/TERMOS_DE_USO.md): aplicação informativa fornecida "tal como está"; o autor não assume responsabilidade pela utilização feita por terceiros.

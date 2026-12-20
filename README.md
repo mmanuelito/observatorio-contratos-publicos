@@ -66,6 +66,7 @@ Este projeto tem como objetivo:
 | **Deploy** | Pronto para deploy gratuito na [Vercel](https://vercel.com) via [vercel.json](vercel.json) |
 
 ### Endpoints Internos (`/api`)
+- `GET /api/openapi.json` — especificação OpenAPI 3.1 da API pública para ferramentas e modelos de IA.
 - `GET /api/health` — estado da ligação à API Aberta e total de entidades em cache.
 - `GET /api/entities/featured` — sugestões rápidas de entidades públicas.
 - `GET /api/entities/nearby?lat=<lat>&lng=<lng>` — entidades públicas da região do utilizador (com base nas coordenadas opcionais do dispositivo).
@@ -73,6 +74,17 @@ Este projeto tem como objetivo:
 - `GET /api/entity/:nif` — perfil oficial de uma entidade (morada/localidade via NIF).
 - `GET /api/base-gov?nif=<nif>&year=<ano>` — contratos da entidade para o ano indicado (até 500 por pedido por defeito, para respeitar o rate limit anónimo de 30 req/min).
 - `GET /api/base-gov/contract/:id` — detalhe oficial completo de um contrato no Portal BASE.
+
+---
+
+## 🔎 Indexação Google (SEO) e Descoberta por Modelos de IA
+
+A aplicação está preparada para ser indexada pelo Google e consultada por modelos/motores de IA (ChatGPT, Claude, Perplexity, Gemini, etc.):
+- **`index.html`**: metadados SEO completos (`pt-PT`), `canonical`, Open Graph (`og-image.png`), Twitter Card, **JSON-LD** (`WebSite` com `SearchAction`, `WebApplication`, `Dataset` e `FAQPage`) e conteúdo `<noscript>` para crawlers sem JavaScript.
+- **`public/robots.txt`**: permite explicitamente indexação por `Googlebot`, `Bingbot`, `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, `ClaudeBot`, `PerplexityBot`, `Google-Extended` e outros.
+- **`public/sitemap.xml`**: mapa do site para submissão no Google Search Console.
+- **`public/llms.txt` e `public/llms-full.txt`**: resumo e documentação completa no padrão `llms.txt`.
+- **`GET /api/openapi.json`**: especificação OpenAPI 3.1 dos endpoints públicos de consulta.
 
 ---
 
