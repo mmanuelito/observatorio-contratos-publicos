@@ -21,6 +21,29 @@
     <meta name="geo.region" content="PT" />
     <meta name="geo.placename" content="Portugal" />
 
+    <meta name="google-site-verification" content="8A5HPxK9fzZgrdj0E3KU4bg-pyaNniasobk90Msmw3o" />
+
+    <!-- Google Analytics 4 (com consentimento prévio — Consent Mode v2) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ELNEE82Y3Y"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        wait_for_update: 500
+      });
+      try {
+        if (localStorage.getItem('ocp-analytics-consent') === 'granted') {
+          gtag('consent', 'update', { analytics_storage: 'granted' });
+        }
+      } catch (e) {}
+      gtag('js', new Date());
+      gtag('config', 'G-ELNEE82Y3Y');
+    </script>
+
     <!-- Canonical & AI / Machine-readable Discovery -->
     <link rel="canonical" href="https://observatorio-contratos-publicos.vercel.app/" />
     <link rel="alternate" type="text/plain" title="LLMs.txt — Guia para Modelos de IA" href="https://observatorio-contratos-publicos.vercel.app/llms.txt" />
@@ -201,5 +224,36 @@
       </main>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      // Aviso de consentimento para cookies de análise (Google Analytics)
+      (function () {
+        var KEY = 'ocp-analytics-consent';
+        var choice = null;
+        try { choice = localStorage.getItem(KEY); } catch (e) {}
+        if (choice === 'granted' || choice === 'denied') return;
+        function show() {
+          var bar = document.createElement('div');
+          bar.setAttribute('role', 'dialog');
+          bar.setAttribute('aria-label', 'Consentimento para cookies de análise');
+          bar.style.cssText = 'position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:9999;max-width:42rem;margin:0 auto;background:#0f172a;color:#f8fafc;border-radius:0.75rem;padding:1rem 1.25rem;font-family:system-ui,sans-serif;font-size:0.9rem;line-height:1.5;box-shadow:0 10px 30px rgba(0,0,0,0.35)';
+          bar.innerHTML = '<p style="margin:0 0 0.75rem">Usamos o Google Analytics para perceber quantas pessoas visitam o Observatório e que páginas consultam. Os cookies de análise só são ativados se aceitar.</p>' +
+            '<div style="display:flex;gap:0.5rem;flex-wrap:wrap">' +
+            '<button id="ocp-consent-accept" style="background:#38bdf8;color:#0f172a;border:0;border-radius:0.5rem;padding:0.5rem 1rem;font-weight:600;cursor:pointer">Aceitar</button>' +
+            '<button id="ocp-consent-reject" style="background:transparent;color:#f8fafc;border:1px solid #475569;border-radius:0.5rem;padding:0.5rem 1rem;cursor:pointer">Recusar</button></div>';
+          document.body.appendChild(bar);
+          function decide(value) {
+            try { localStorage.setItem(KEY, value); } catch (e) {}
+            if (value === 'granted' && typeof gtag === 'function') {
+              gtag('consent', 'update', { analytics_storage: 'granted' });
+            }
+            bar.remove();
+          }
+          document.getElementById('ocp-consent-accept').addEventListener('click', function(){ decide('granted'); });
+          document.getElementById('ocp-consent-reject').addEventListener('click', function(){ decide('denied'); });
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show);
+        else show();
+      })();
+    </script>
   </body>
 </html>
